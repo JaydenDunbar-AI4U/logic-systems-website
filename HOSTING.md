@@ -14,16 +14,14 @@ left are the domain name and which host to press the button on.
 
 ## Before launch (do these, in order)
 
-1. **Buy the domain.** Nobody can do this but you (it's a purchase). `logic-systems.co`
-   is the name used as a placeholder throughout; check availability, or pick any
-   variant. Cloudflare Registrar, Porkbun, or Namecheap are all fine (~$10-30/yr).
-2. **Make the contact email real.** The site's contact link is `hello@logic-systems.co`,
-   which DOES NOT EXIST yet. Either set up free email forwarding on your new domain
-   (Cloudflare Email Routing or ImprovMX: hello@yourdomain -> your Gmail) or edit the
-   `mailto:` in `index.html` to an address you actually check.
-3. **Update the domain in three files** (search for `logic-systems.co`):
-   `index.html` (canonical + og:url + og:image + twitter:image), `robots.txt`, `sitemap.xml`.
-4. Optional but nice: drop the founder photo and demo videos into a `media/` folder
+1. **Domain: DONE — `logicsystems.tech` is owned.** It is already wired into
+   `index.html` (canonical + OG tags), `robots.txt`, and `sitemap.xml`.
+2. **Make the contact email real.** The site's contact link is `hello@logicsystems.tech`,
+   which does not receive mail until you set up forwarding on the domain. Free and
+   5 minutes: Cloudflare Email Routing (if DNS is on Cloudflare) or ImprovMX
+   (hello@logicsystems.tech -> your Gmail). Until then, clicking Contact sends mail
+   into the void.
+3. Optional but nice: drop the founder photo and demo videos into a `media/` folder
    and wire up the placeholders (instructions are in comments in `index.html`).
 
 ## Recommended: GitHub Pages (free, auto-deploys)
@@ -47,8 +45,8 @@ gh api repos/{owner}/logic-systems-website/pages -X POST -f build_type=workflow
 Push to `main` after that and the included workflow deploys automatically. The site
 goes live at `https://<your-username>.github.io/logic-systems-website/` immediately.
 
-**Custom domain:** repo Settings -> Pages -> Custom domain -> enter your domain and
-check "Enforce HTTPS". At your DNS provider add:
+**Custom domain (`logicsystems.tech`):** at your DNS provider (wherever the domain
+is registered) add:
 
 | Type | Name | Value |
 |---|---|---|
@@ -57,6 +55,20 @@ check "Enforce HTTPS". At your DNS provider add:
 | A | @ | 185.199.110.153 |
 | A | @ | 185.199.111.153 |
 | CNAME | www | `<your-username>.github.io` |
+
+Then attach the domain to Pages and enforce HTTPS (or use repo Settings -> Pages ->
+Custom domain -> `logicsystems.tech` + check "Enforce HTTPS"):
+
+```bash
+gh api repos/{owner}/logic-systems-website/pages -X PUT -f cname=logicsystems.tech
+```
+
+```bash
+gh api repos/{owner}/logic-systems-website/pages -X PUT -F https_enforced=true
+```
+
+DNS + the HTTPS certificate can take up to an hour to settle; after that the site
+lives at https://logicsystems.tech and https://www.logicsystems.tech.
 
 (Prefer keeping the repo private? GitHub Pages from a private repo requires a paid
 plan; the code of a marketing site is public anyway once served, so public is fine.)
