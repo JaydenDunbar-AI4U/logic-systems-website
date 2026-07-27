@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found | Logic Systems</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0b0d08; color: #ece7da;
+    font-family: "Instrument Sans", system-ui, sans-serif;
+    min-height: 100vh; display: grid; place-items: center;
+    text-align: center; overflow: hidden;
+  }
+  .wrap { padding: 2rem; position: relative; z-index: 2; }
+  .code {
+    font-family: "Fraunces", Georgia, serif; font-weight: 300;
+    font-size: clamp(6rem, 22vw, 13rem); line-height: 1;
+    color: #d4b483; font-style: italic;
+  }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: clamp(1.4rem, 3.5vw, 2rem); margin-top: 0.6rem; }
+  p { color: #b5b1a3; margin-top: 0.8rem; }
+  a {
+    display: inline-block; margin-top: 2rem; color: #ece7da; text-decoration: none;
+    font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.2em;
+    border-bottom: 1px solid #c8a24a; padding-bottom: 0.35rem;
+  }
+  a:hover { color: #d4b483; }
+  svg.blades { position: fixed; bottom: -4px; left: 50%; transform: translateX(-50%); opacity: 0.9; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="code">404</div>
+    <h1>This bed hasn't been planted.</h1>
+    <p>The page you're looking for doesn't exist or was moved.</p>
+    <a href="/">Back to the garden</a>
+  </div>
+  <svg class="blades" width="220" height="130" viewBox="0 0 220 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path fill="#7d8f56" d="M84,128 Q80,95 72,64 Q78,94 90,126 Z"/>
+    <path fill="#c8a24a" d="M108,128 Q110,70 116,24 Q118,72 116,128 Z"/>
+    <path fill="#4a5c2e" d="M132,128 Q140,90 152,50 Q142,92 138,128 Z"/>
+  </svg>
+</body>
+</html>

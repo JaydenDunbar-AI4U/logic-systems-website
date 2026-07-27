@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logic Systems | AI Automation for Landscape Architects</title>
+<meta name="description" content="Logic Systems builds AI automation that lives inside the landscape architecture workflow. Planting plans, labeling, site research, and sun studies, drafted in minutes.">
+<!-- Set the final domain here before launch (also in sitemap.xml and robots.txt) -->
+<link rel="canonical" href="https://logic-systems.co/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Logic Systems | AI Automation for Landscape Architects">
+<meta property="og:description" content="Grow more. Draft less. AI automation that lives inside the landscape architecture workflow.">
+<meta property="og:url" content="https://logic-systems.co/">
+<meta property="og:image" content="https://logic-systems.co/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Logic Systems | AI Automation for Landscape Architects">
+<meta name="twitter:description" content="Grow more. Draft less. AI automation that lives inside the landscape architecture workflow.">
+<meta name="twitter:image" content="https://logic-systems.co/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+
+<!-- ===== intro loader ===== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mark">
+    <span>l</span><span>o</span><span>g</span><span>i</span><span>c</span><span class="loader__space"></span><span>s</span><span>y</span><span>s</span><span>t</span><span>e</span><span>m</span><span>s</span>
+  </div>
+</div>
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="#top" data-magnet>
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="#systems" data-magnet>Systems</a></li>
+      <li><a href="#showcase" data-magnet>Showcase</a></li>
+      <li><a href="#numbers" data-magnet>Numbers</a></li>
+      <li><a href="#story" data-magnet>Story</a></li>
+      <li><a href="#about" data-magnet>About</a></li>
+      <li><a href="#contact" data-magnet>Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ===== hero ===== -->
+  <section class="hero">
+    <canvas id="blobCanvas" class="hero__blobs" aria-hidden="true"></canvas>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="hero__kicker reveal">AI automation for landscape architecture firms</p>
+      <h1 class="hero__title">
+        <span class="hero__line"><span>Grow more.</span></span>
+        <span class="hero__line"><span><em>Draft</em> less.</span></span>
+      </h1>
+      <p class="hero__sub reveal">We build systems that read your sketches, place your plants,<br class="br-desk">
+      label your sheets, and research your sites, right inside the tools you already use.</p>
+    </div>
+
+    <a class="scroll-badge" href="#systems" aria-label="Scroll down" data-magnet>
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <path id="circlePath" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"/>
+        </defs>
+        <text>
+          <textPath href="#circlePath">SCROLL DOWN&#160;&#160;·&#160;&#160;SCROLL DOWN&#160;&#160;·&#160;&#160;</textPath>
+        </text>
+      </svg>
+      <span class="scroll-badge__leaf">❧</span>
+    </a>
+
+    <canvas id="grassHero" class="grass grass--hero" aria-hidden="true"></canvas>
+  </section>
+
+  <!-- ===== marquee ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Plant Placement&nbsp;&nbsp;❧&nbsp;&nbsp;Auto-Labeling&nbsp;&nbsp;❧&nbsp;&nbsp;Site Discovery&nbsp;&nbsp;❧&nbsp;&nbsp;Sun &amp; Shade Studies&nbsp;&nbsp;❧&nbsp;&nbsp;CAD Automation&nbsp;&nbsp;❧&nbsp;&nbsp;DD&nbsp;to&nbsp;CD in Minutes&nbsp;&nbsp;❧&nbsp;&nbsp;</span>
+      <span>Plant Placement&nbsp;&nbsp;❧&nbsp;&nbsp;Auto-Labeling&nbsp;&nbsp;❧&nbsp;&nbsp;Site Discovery&nbsp;&nbsp;❧&nbsp;&nbsp;Sun &amp; Shade Studies&nbsp;&nbsp;❧&nbsp;&nbsp;CAD Automation&nbsp;&nbsp;❧&nbsp;&nbsp;DD&nbsp;to&nbsp;CD in Minutes&nbsp;&nbsp;❧&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ===== systems (work grid) ===== -->
+  <section class="work" id="systems">
+    <p class="section-label reveal"><span class="arrow">→</span> Selected systems</p>
+
+    <div class="work__grid">
+
+      <article class="card reveal" data-parallax="0.06">
+        <a class="card__media" href="#contact" data-cursor="Take a look">
+          <svg viewBox="0 0 520 640" class="card__art" aria-hidden="true">
+            <path class="draw" pathLength="1" d="M60,520 C40,380 90,300 180,270 C150,180 220,90 320,110 C420,130 470,240 430,330 C500,380 480,500 380,540 C280,580 120,590 60,520 Z" fill="none"/>
+            <g class="plants">
+              <circle class="draw" pathLength="1" cx="180" cy="330" r="42" fill="none"/>
+              <circle class="draw" pathLength="1" cx="270" cy="290" r="34" fill="none"/>
+              <circle class="draw" pathLength="1" cx="340" cy="360" r="48" fill="none"/>
+              <circle class="draw" pathLength="1" cx="230" cy="430" r="38" fill="none"/>
+              <circle class="draw" pathLength="1" cx="330" cy="470" r="28" fill="none"/>
+              <circle class="draw" pathLength="1" cx="150" cy="450" r="26" fill="none"/>
+              <circle cx="180" cy="330" r="3.5" class="dot"/>
+              <circle cx="270" cy="290" r="3.5" class="dot"/>
+              <circle cx="340" cy="360" r="3.5" class="dot"/>
+              <circle cx="230" cy="430" r="3.5" class="dot"/>
+              <circle cx="330" cy="470" r="3.5" class="dot"/>
+              <circle cx="150" cy="450" r="3.5" class="dot"/>
+            </g>
+            <g class="hatch">
+              <path class="draw thin" pathLength="1" d="M250,170 l30,-30 M280,180 l40,-40 M310,190 l40,-40 M340,205 l35,-35"/>
+            </g>
+          </svg>
+        </a>
+        <h3 class="card__title"><a href="#contact">Auto Plant Placer</a></h3>
+        <p class="card__tags">Vision AI, AutoCAD, Planting Plans</p>
+        <p class="card__desc">A designer's colored sketch goes in. A hatched, bed-by-bed CD planting plan comes out, matched to your plant palette and drawn the way your office draws.</p>
+      </article>
+
+      <article class="card card--push reveal" data-parallax="-0.05">
+        <a class="card__media" href="#contact" data-cursor="Take a look">
+          <svg viewBox="0 0 520 640" class="card__art" aria-hidden="true">
+            <path class="draw" pathLength="1" d="M70,420 C60,320 140,260 240,280 C340,300 400,260 440,320 C480,380 420,470 320,480 C220,490 90,510 70,420 Z" fill="none"/>
+            <path class="draw thin" pathLength="1" d="M300,330 L420,180 L505,180"/>
+            <circle cx="300" cy="330" r="4" class="dot"/>
+            <rect class="draw thin" pathLength="1" x="418" y="140" width="90" height="30" fill="none"/>
+            <path class="draw thin" pathLength="1" d="M180,430 L110,560 L20,560"/>
+            <circle cx="180" cy="430" r="4" class="dot"/>
+            <rect class="draw thin" pathLength="1" x="14" y="568" width="104" height="30" fill="none"/>
+            <path class="draw thin" pathLength="1" d="M380,440 L440,540 L512,540"/>
+            <circle cx="380" cy="440" r="4" class="dot"/>
+            <g class="hatch">
+              <path class="draw thin" pathLength="1" d="M150,360 l26,-26 M180,370 l30,-30 M212,378 l32,-32 M245,385 l34,-34 M280,392 l34,-34 M315,398 l32,-32"/>
+            </g>
+          </svg>
+        </a>
+        <h3 class="card__title"><a href="#contact">Auto-Label</a></h3>
+        <p class="card__tags">MLeaders, Work Areas, Calibration</p>
+        <p class="card__desc">One command labels the whole sheet. Leaders never cross, callouts stack in tidy columns, and the plant counts match how your office actually counts.</p>
+      </article>
+
+      <article class="card reveal" data-parallax="0.05">
+        <a class="card__media" href="#contact" data-cursor="Take a look">
+          <svg viewBox="0 0 520 640" class="card__art" aria-hidden="true">
+            <path class="draw thin" pathLength="1" d="M40,480 C140,430 180,470 260,430 C340,390 380,420 480,370" fill="none"/>
+            <path class="draw thin" pathLength="1" d="M40,420 C130,380 190,410 265,370 C345,330 390,360 480,315" fill="none"/>
+            <path class="draw thin" pathLength="1" d="M40,360 C120,330 200,350 270,310 C350,270 400,300 480,260" fill="none"/>
+            <path class="draw thin" pathLength="1" d="M40,300 C115,280 210,290 275,255 C355,215 410,245 480,205" fill="none"/>
+            <path class="draw" pathLength="1" d="M260,320 C230,290 230,250 260,222 C290,250 290,290 260,320 Z" fill="none"/>
+            <circle class="draw" pathLength="1" cx="260" cy="256" r="12" fill="none"/>
+            <path class="draw thin" pathLength="1" d="M260,320 L260,360"/>
+            <circle cx="260" cy="360" r="4" class="dot"/>
+            <path class="draw thin" pathLength="1" d="M330,150 h140 M330,175 h100 M330,200 h120"/>
+          </svg>
+        </a>
+        <h3 class="card__title"><a href="#contact">Site Discovery</a></h3>
+        <p class="card__tags">Ecoregion, Soils, Planning &amp; Zoning</p>
+        <p class="card__desc">Type an address and get back a real discovery outline: ecoregion, USDA zone, soil series, neighborhood context, and planning research, all sourced and cited.</p>
+      </article>
+
+      <article class="card card--push reveal" data-parallax="-0.06">
+        <a class="card__media" href="#contact" data-cursor="Take a look">
+          <svg viewBox="0 0 520 640" class="card__art" aria-hidden="true">
+            <path class="draw" pathLength="1" d="M60,470 A200,200 0 0 1 460,470" fill="none"/>
+            <circle class="draw" pathLength="1" cx="150" cy="330" r="26" fill="none"/>
+            <g class="rays">
+              <path class="draw thin" pathLength="1" d="M150,286 v-24 M150,374 v14 M106,330 h-24 M194,330 h14 M119,299 l-16,-16 M181,299 l16,-16 M119,361 l-12,12"/>
+            </g>
+            <path class="draw" pathLength="1" d="M330,470 v-90 M330,380 C300,380 290,340 315,325 C305,290 345,270 365,290 C395,280 415,315 395,335 C415,355 390,385 330,380 Z" fill="none"/>
+            <ellipse class="draw thin" pathLength="1" cx="400" cy="472" rx="85" ry="14" fill="none"/>
+            <g class="hatch">
+              <path class="draw thin" pathLength="1" d="M340,470 l16,-10 M365,472 l18,-11 M392,474 l18,-11 M420,474 l16,-10 M445,472 l12,-8"/>
+            </g>
+          </svg>
+        </a>
+        <h3 class="card__title"><a href="#contact">Thrive Check</a></h3>
+        <p class="card__tags">Shadow Simulation, Plant Data, Reports</p>
+        <p class="card__desc">We simulate a full year of shadows across your site, then check every specified plant against it. You learn what will thrive, and what will sulk, before install day.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== showcase / demo films =====
+       To drop a video into any slot below:
+         · local file : set data-video="media/your-demo.mp4"  (create a media/ folder next to index.html)
+         · YouTube    : set data-youtube="VIDEO_ID"
+       The play button then loads it in place. Leave both empty for the "coming soon" placeholder state.
+  -->
+  <section class="showcase" id="showcase">
+    <p class="section-label reveal"><span class="arrow">→</span> See them run</p>
+
+    <figure class="media-slot media-slot--feature reveal" data-video="" data-youtube="">
+      <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play feature reel">
+        <span class="media-slot__play" aria-hidden="true"></span>
+        <span class="media-slot__hint">Feature reel · drop your film here</span>
+      </div>
+      <figcaption>Logic Systems in 90 seconds: sketch in, CD sheet out</figcaption>
+    </figure>
+
+    <div class="showcase__grid">
+      <figure class="media-slot reveal" data-video="" data-youtube="">
+        <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Auto Plant Placer demo">
+          <span class="media-slot__play" aria-hidden="true"></span>
+          <span class="media-slot__hint">Demo film slot</span>
+        </div>
+        <figcaption><strong>Auto Plant Placer</strong> · a colored sketch becomes a hatched planting plan, in real time</figcaption>
+      </figure>
+      <figure class="media-slot reveal" data-video="" data-youtube="">
+        <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Auto-Label demo">
+          <span class="media-slot__play" aria-hidden="true"></span>
+          <span class="media-slot__hint">Demo film slot</span>
+        </div>
+        <figcaption><strong>Auto-Label</strong> · one command, 260 callouts, zero crossed leaders</figcaption>
+      </figure>
+      <figure class="media-slot reveal" data-video="" data-youtube="">
+        <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Site Discovery demo">
+          <span class="media-slot__play" aria-hidden="true"></span>
+          <span class="media-slot__hint">Demo film slot</span>
+        </div>
+        <figcaption><strong>Site Discovery</strong> · an address becomes a sourced project outline</figcaption>
+      </figure>
+      <figure class="media-slot reveal" data-video="" data-youtube="">
+        <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Thrive Check demo">
+          <span class="media-slot__play" aria-hidden="true"></span>
+          <span class="media-slot__hint">Demo film slot</span>
+        </div>
+        <figcaption><strong>Thrive Check</strong> · a year of shadows across the site, plant by plant</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== numbers ===== -->
+  <section class="stats" id="numbers">
+    <div class="stat reveal">
+      <span class="stat__num"><span data-count="97">0</span>%</span>
+      <span class="stat__label">placement accuracy on first-draft planting plans</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__num"><span data-count="260">0</span>+</span>
+      <span class="stat__label">labels placed on a sheet in a single command</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__num"><span data-count="10">0</span>×</span>
+      <span class="stat__label">faster from DD sketch to CD-ready drawing</span>
+    </div>
+  </section>
+
+  <!-- ===== story / garrison jones ===== -->
+  <section class="story" id="story">
+    <div class="story__text">
+      <p class="section-label reveal"><span class="arrow">→</span> Proven in practice</p>
+      <h2 class="story__title reveal">Grown inside<br><em>Garrison Jones</em></h2>
+      <p class="story__body reveal">Every Logic Systems tool grows up inside Garrison Jones, a working Texas landscape architecture studio. Live projects, real deadlines, real construction documents. Nothing here was born in a demo environment. These are the same native AutoCAD commands their production team leans on every day.</p>
+      <ul class="story__points">
+        <li class="reveal"><span class="story__point-marker">01</span>Auto-Label proved itself on active CD sheets, placing 260 callouts in one run and matching the office's own annotation style.</li>
+        <li class="reveal"><span class="story__point-marker">02</span>The Plant Placer gets graded against the studio's finished CD sets. The answer key is a drawing their team already stamped.</li>
+        <li class="reveal"><span class="story__point-marker">03</span>Calibration comes from real drawings, not defaults. Label counts, text heights, and hatch densities are measured from the office's plotted work.</li>
+      </ul>
+      <blockquote class="story__quote reveal">"If it doesn't look like our best drafter did it, it doesn't ship."<cite>the bar every tool is held to</cite></blockquote>
+    </div>
+    <div class="story__media">
+      <figure class="media-slot media-slot--tall reveal" data-video="" data-youtube="">
+        <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Garrison Jones working session">
+          <span class="media-slot__play" aria-hidden="true"></span>
+          <span class="media-slot__hint">Working-session film slot</span>
+        </div>
+        <figcaption>In the studio: auto-labeling a live Garrison Jones CD sheet</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== manifesto ===== -->
+  <section class="manifesto" id="manifesto">
+    <p class="section-label reveal"><span class="arrow">→</span> Manifesto</p>
+    <p class="manifesto__text" id="manifestoText">
+      Landscape architects shouldn't spend their evenings placing labels. So we build AI that lives inside your CAD workflow. It reads sketches, places plants, labels sheets, and researches sites. Your team gets its hours back for designing places people love. The machine handles the drudgery it was born for.
+    </p>
+  </section>
+
+  <!-- ===== process ===== -->
+  <section class="process" id="process">
+    <p class="section-label reveal"><span class="arrow">→</span> How we work</p>
+    <ol class="process__list">
+      <li class="process__step reveal">
+        <span class="process__num">01</span>
+        <h3>Take root</h3>
+        <p>We start by sitting with your team and learning how your firm actually drafts: layer standards, text styles, hatch conventions, all the little details no spec sheet ever captures.</p>
+      </li>
+      <li class="process__step reveal">
+        <span class="process__num">02</span>
+        <h3>Cultivate</h3>
+        <p>Then we build automation that drafts like your best production person. It runs as native AutoCAD commands, not another app your team has to learn.</p>
+      </li>
+      <li class="process__step reveal">
+        <span class="process__num">03</span>
+        <h3>Harvest</h3>
+        <p>We calibrate against your real construction documents until you honestly can't tell the output from hand work. And we keep tuning as your standards evolve.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===== about / founder =====
+       To add your photo: replace the .portrait__frame contents with
+       <img src="media/jayden.jpg" alt="Jayden Dunbar">
+  -->
+  <section class="about" id="about">
+    <p class="section-label reveal"><span class="arrow">→</span> Behind the systems</p>
+    <div class="about__grid">
+      <figure class="portrait reveal">
+        <div class="portrait__frame">
+          <span class="portrait__monogram">JD</span>
+          <span class="portrait__hint">Your photo here</span>
+        </div>
+        <figcaption>Jayden Dunbar · Founder</figcaption>
+      </figure>
+      <div class="about__text">
+        <h2 class="about__title reveal">One builder,<br>embedded with <em>your drafters.</em></h2>
+        <p class="reveal">Logic Systems is Jayden Dunbar, a Dallas-raised builder who spends his days inside a working landscape architecture studio. He watches where the drafting hours actually go, then builds the automation that gives them back.</p>
+        <p class="reveal">That seat in the studio is the whole method. These tools aren't designed in a vacuum and demoed later. They grow up next to the people who use them, get corrected daily, and are held to a drafter's standard of done. If a sheet doesn't look hand-drafted, it goes back in the shop.</p>
+        <p class="reveal">There's no enterprise sales team here, and no six-month rollout. Just one builder who speaks fluent AutoCAD, shipping working tools in weeks, then tuning them against your plotted drawings until they disappear into your workflow.</p>
+        <dl class="about__facts reveal">
+          <div><dt>Based</dt><dd>Dallas, Texas</dd></div>
+          <div><dt>Founded</dt><dd>2026</dd></div>
+          <div><dt>Craft</dt><dd>AI × CAD automation</dd></div>
+          <div><dt>Field</dt><dd>Landscape architecture</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== contact / footer ===== -->
+  <footer class="contact" id="contact">
+    <div class="contact__inner">
+      <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+      <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+      <a class="contact__email reveal" href="mailto:hello@logic-systems.co" data-magnet>hello@logic-systems.co</a>
+      <div class="contact__meta reveal">
+        <span>Logic Systems</span>
+        <span>Dallas, Texas</span>
+        <span>© <span id="year">2026</span></span>
+      </div>
+    </div>
+    <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+  </footer>
+
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
