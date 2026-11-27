@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code Exhibit | Logic Systems</title>
+<meta name="description" content="Code Exhibit researches a city&#x27;s landscape code for an address and composes a requirements exhibit with citations, source links, and numbered callouts on the site plan graphic.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/code-exhibit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Code Exhibit | Logic Systems">
+<meta property="og:description" content="Code Exhibit researches a city&#x27;s landscape code for an address and composes a requirements exhibit with citations, source links, and numbered callouts on the site plan graphic.">
+<meta property="og:url" content="https://logicsystems.tech/tools/code-exhibit/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Code Exhibit | Logic Systems">
+<meta name="twitter:description" content="Code Exhibit researches a city&#x27;s landscape code for an address and composes a requirements exhibit with citations, source links, and numbered callouts on the site plan graphic.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Code Exhibit", "description": "Code Exhibit researches a city's landscape code for an address and composes a requirements exhibit with citations, source links, and numbered callouts on the site plan graphic.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/code-exhibit/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Code Exhibit", "item": "https://logicsystems.tech/tools/code-exhibit/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 2 · Concept and Schematic Design · In the desktop app </p>
+  <h1 class="page-head__title reveal">Code Exhibit</h1>
+  <p class="page-head__tags reveal">Landscape code · Citations · Annotated site plan</p>
+  <p class="page-head__lede reveal">A landscape code requirements exhibit for the entitlement conversation: eight requirement categories with code-section citations and source links, and numbered callouts anchored on your site plan.</p>
+  
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>Code Exhibit reads the site plan graphic with a vision model (streets, features, parking) while a second pass researches the municipal landscape code across eight categories: sidewalks, street buffers and trees, site trees, site landscape area, parking lot landscape, screening, tree mitigation, and thoroughfare classification.</p><p>The two are composed into one exhibit: an outline per category with the code section and a link to the source, the arithmetic applied to your site's numbers where the code gives a formula, assumptions stated, and eight to fourteen numbered callouts placed on the plan. Deliverables are a PNG of the annotated plan, a printable HTML exhibit, and JSON.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>A property address, plus optional project type, zoning, acreage, and parking count</li>
+<li>A site plan graphic (PNG, JPG, or PDF page)</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>An annotated site plan PNG with a legend and numbered callouts</li>
+<li>A printable HTML exhibit with the requirements outline, citations, and source links</li>
+<li>JSON for anything downstream</li></ul>
+      </div>
+    </div>
+
+    <h2 class="h-section reveal">How a run goes</h2>
+    <ol class="steps reveal"><li>Open Code Exhibit on the project, confirm the address, and upload the site plan graphic.</li>
+<li>Add what you know (zoning, acreage, spaces) so the arithmetic uses real numbers.</li>
+<li>Click Run and wait; this is the slowest research in the kit.</li>
+<li>Review the outline against the code yourself before it goes to a client or a city.</li></ol>
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>Currently unreliable. The research step is timing out on recent runs and is being reworked; the film and timing numbers are withheld until it is fixed.</li>
+<li>Code research is web research: a city whose code is only in a PDF scan or behind a portal comes back thin, with the gap stated.</li>
+<li>An exhibit is a research aid for a licensed professional, not a compliance determination.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>An internet connection; research runs on Claude with web search</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot media-slot--pending reveal" data-video="" data-youtube="">
+  <div class="media-slot__frame" role="button" tabindex="0" aria-label="Film not available yet">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Not filmed yet</span>
+  </div>
+  <figcaption>Withheld while the research step is reworked. We don&#x27;t film tools that aren&#x27;t passing their own runs.</figcaption>
+</figure>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">8</span><span class="stat__label">requirement categories researched for every address</span></div><div class="stat reveal"><span class="stat__num">8–14</span><span class="stat__label">numbered callouts anchored on the plan per exhibit</span></div>
+  <p class="stats__note reveal">No run-count claims for this tool until it is back to passing reliably.</p>
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/site-discovery/">Site Discovery</a><span>Type an address on day one and get back a sourced project-discovery outline.</span></li><li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a><span>Claude Vision reads the planting sketch into a reviewed plant list, then exports the schedule in the office&#x27;s formats.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/site-discovery/">← Site Discovery</a><a class="pager__next" href="/tools/plant-imagery/">Plant Palette Imagery →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

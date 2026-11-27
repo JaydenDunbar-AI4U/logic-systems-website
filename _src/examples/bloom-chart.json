@@ -1,0 +1,968 @@
+{
+  "_about": "Bloom Chart result shown in full on /tools/bloom-chart/. Rows, skipped lines and counts are copied from the JSON the app wrote. The project's name and number are deliberately not included here; they do still appear inside the chart image and the SVG.",
+  "gate": {
+    "cleared": false,
+    "notes": [
+      "the chart image and the downloadable SVG print the client project's name and number",
+      "the plant schedule is a studio client's",
+      "walkthrough step 4 is a recording frame that shows the same chart header"
+    ]
+  },
+  "meta": {
+    "title": "SEASONAL INTEREST",
+    "subtitle": "Bloom periods & foliage color across the year",
+    "generated": "2026-09-02",
+    "peak_month": "July",
+    "plant_count": 37
+  },
+  "schedule_lines": 44,
+  "chart": {
+    "page": {
+      "src": "/media/bloom-chart/chart-1560.png",
+      "width": 1560,
+      "height": 1716
+    },
+    "full": {
+      "src": "/media/bloom-chart/chart.png",
+      "width": 3120,
+      "height": 3432
+    },
+    "svg": "/media/bloom-chart/chart.svg"
+  },
+  "sections": [
+    {
+      "key": "canopy_tree",
+      "label": "CANOPY TREES",
+      "rows": [
+        {
+          "code": "MAG CLA",
+          "db_code": "MAG CLA",
+          "common_name": "Claudia Wannamaker Magnolia Field Grown",
+          "botanical_name": "Magnolia grandiflora `Claudia Wannamaker`",
+          "category": "canopy_tree",
+          "qty": 10,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#4f8349",
+          "bloom_start_month": 5,
+          "bloom_end_month": 7,
+          "bloom_segments": [
+            [
+              5,
+              7
+            ]
+          ],
+          "bloom_hex": "#eae1c2",
+          "bloom_color": "Creamy white",
+          "bloom_notes": "fragrant; heaviest flush May-June",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "QUE VSP",
+          "db_code": "QUE VSP",
+          "common_name": "Southern Live Oak",
+          "botanical_name": "Quercus virginiana",
+          "category": "canopy_tree",
+          "qty": 1,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#5d8551",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "brief late-winter leaf exchange",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "ULM CRA",
+          "db_code": "ULM CRA",
+          "common_name": "Cedar Elm",
+          "botanical_name": "Ulmus crassifolia",
+          "category": "canopy_tree",
+          "qty": 14,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "cedar elm; yellow fall color",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "foliage_only",
+          "needs_review": false
+        },
+        {
+          "code": "TAX ASE",
+          "db_code": "TAX ASC",
+          "common_name": "Pond Cypress",
+          "botanical_name": "Taxodium ascendens",
+          "category": "canopy_tree",
+          "qty": 12,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "deciduous conifer; rust fall color",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "foliage_only",
+          "needs_review": false
+        },
+        {
+          "code": "ULM PRI",
+          "db_code": "ULM PRI",
+          "common_name": "Princeton American Elm",
+          "botanical_name": "Ulmus americana 'Princeton'",
+          "category": "canopy_tree",
+          "qty": 9,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "'Princeton' American elm",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "foliage_only",
+          "needs_review": false
+        },
+        {
+          "code": "QUE SHU",
+          "db_code": "QUE SHU",
+          "common_name": "Shumard Oak",
+          "botanical_name": "Quercus shumardii",
+          "category": "canopy_tree",
+          "qty": 11,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "red fall color",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "foliage_only",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "key": "ornamental_tree",
+      "label": "ORNAMENTAL TREES",
+      "rows": [
+        {
+          "code": "CER TXA",
+          "db_code": "CER TXA",
+          "common_name": "Texas Redbud",
+          "botanical_name": "Cercis canadensis texensis",
+          "category": "ornamental_tree",
+          "qty": 5,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": 3,
+          "bloom_end_month": 4,
+          "bloom_segments": [
+            [
+              3,
+              4
+            ]
+          ],
+          "bloom_hex": "#c04a7d",
+          "bloom_color": "Magenta-pink",
+          "bloom_notes": "Texas redbud; blooms on bare wood",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "LAG WHI",
+          "db_code": "LAG WHI",
+          "common_name": "Natchez Crape Myrtle Multi-Trunk",
+          "botanical_name": "Lagerstroemia indica x fauriei 'Natchez'",
+          "category": "ornamental_tree",
+          "qty": 10,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": 6,
+          "bloom_end_month": 9,
+          "bloom_segments": [
+            [
+              6,
+              9
+            ]
+          ],
+          "bloom_hex": "#e7dec6",
+          "bloom_color": "White",
+          "bloom_notes": "'Natchez'; smooth cinnamon bark",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "ILE VO2",
+          "db_code": "ILE VO2",
+          "common_name": "Yaupon Holly",
+          "botanical_name": "Ilex vomitoria",
+          "category": "ornamental_tree",
+          "qty": 4,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#6b8f5e",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "yaupon; translucent red berries on females",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "BET NIG",
+          "db_code": "BET NIG",
+          "common_name": "Dura Heat® River Birch Field Grown",
+          "botanical_name": "Betula nigra `BNMTF`",
+          "category": "ornamental_tree",
+          "qty": 7,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "exfoliating cinnamon bark is the winter interest",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "foliage_only",
+          "needs_review": false
+        },
+        {
+          "code": "ILE DEC",
+          "db_code": "ILE DEC",
+          "common_name": "Possumhaw",
+          "botanical_name": "Ilex decidua",
+          "category": "ornamental_tree",
+          "qty": 12,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "possumhaw — red winter berries are the show",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "foliage_only",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "key": "shrub",
+      "label": "SHRUBS",
+      "rows": [
+        {
+          "code": "ROS UPW",
+          "db_code": "ROS UPW",
+          "common_name": "Upright White Rosemary",
+          "botanical_name": "Rosmarinus officinalis 'Upright White'",
+          "category": "shrub",
+          "qty": 31,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#7d9474",
+          "bloom_start_month": 11,
+          "bloom_end_month": 3,
+          "bloom_segments": [
+            [
+              11,
+              12
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "bloom_hex": "#cad5e3",
+          "bloom_color": "Pale blue-white",
+          "bloom_notes": "'Upright White'; winter-into-spring bloom (wraps the year)",
+          "source": "ai",
+          "confidence": 0.7,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "MAH AQU",
+          "db_code": "MAH AQU",
+          "common_name": "Oregon Grape",
+          "botanical_name": "Mahonia aquifolium",
+          "category": "shrub",
+          "qty": 54,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#4f7d57",
+          "bloom_start_month": 2,
+          "bloom_end_month": 3,
+          "bloom_segments": [
+            [
+              2,
+              3
+            ]
+          ],
+          "bloom_hex": "#e5c93e",
+          "bloom_color": "Bright yellow",
+          "bloom_notes": "late-winter bloom, then powder-blue berries",
+          "source": "ai",
+          "confidence": 0.75,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "LOR UNI",
+          "db_code": "LOR UNI",
+          "common_name": "Purple Daydream® Dwarf Loropetalum",
+          "botanical_name": "Loropetalum chinense rubrum 'PIILC-III'",
+          "category": "shrub",
+          "qty": 68,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#74586a",
+          "bloom_start_month": 2,
+          "bloom_end_month": 4,
+          "bloom_segments": [
+            [
+              2,
+              4
+            ]
+          ],
+          "bloom_hex": "#d94f9e",
+          "bloom_color": "Vivid pink fringe",
+          "bloom_notes": "'Purple Daydream' - burgundy foliage year-round; scattered rebloom",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "LOR GRE",
+          "db_code": "LOR CHI",
+          "common_name": "Chinese Fringe Flower",
+          "botanical_name": "Loropetalum chinense",
+          "category": "shrub",
+          "qty": 373,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#5d8551",
+          "bloom_start_month": 2,
+          "bloom_end_month": 4,
+          "bloom_segments": [
+            [
+              2,
+              4
+            ]
+          ],
+          "bloom_hex": "#e6dec7",
+          "bloom_color": "White fringe",
+          "bloom_notes": "REVIEW: charted as the green-leaf/white-fringe species (schedule 'Chinese Fringe Flower'); the library's LOR CHI remark describes a purple-leaf pink-flower form - confirm which was specified",
+          "source": "ai",
+          "confidence": 0.6,
+          "kind": "evergreen_bloomer",
+          "needs_review": true
+        },
+        {
+          "code": "DIE NOL",
+          "db_code": "DIE NOL",
+          "common_name": "Katrina® African Iris",
+          "botanical_name": "Dietes x 'Nola Alba'",
+          "category": "shrub",
+          "qty": 186,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#6f9a58",
+          "bloom_start_month": 4,
+          "bloom_end_month": 10,
+          "bloom_segments": [
+            [
+              4,
+              10
+            ]
+          ],
+          "bloom_hex": "#e4e3c8",
+          "bloom_color": "White iris",
+          "bloom_notes": "'Katrina' African iris; flushes after rains — protect in hard freezes",
+          "source": "ai",
+          "confidence": 0.7,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "LAN CH9",
+          "db_code": "LAN CH",
+          "common_name": "Chapel Hill Yellow Lantana",
+          "botanical_name": "Lantana x 'Chapel Hill Yellow'",
+          "category": "shrub",
+          "qty": 76,
+          "foliage_habit": "herbaceous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": 5,
+          "bloom_end_month": 10,
+          "bloom_segments": [
+            [
+              5,
+              10
+            ]
+          ],
+          "bloom_hex": "#ebc84c",
+          "bloom_color": "Golden yellow",
+          "bloom_notes": "'Chapel Hill Yellow' - root-hardy in DFW, blooms to frost",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "SAL PBL",
+          "db_code": "SAL PBL",
+          "common_name": "Purple and Bloom Sage",
+          "botanical_name": "Salvia guaranitica 'Purple and Bloom'",
+          "category": "shrub",
+          "qty": 339,
+          "foliage_habit": "herbaceous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": 5,
+          "bloom_end_month": 10,
+          "bloom_segments": [
+            [
+              5,
+              10
+            ]
+          ],
+          "bloom_hex": "#4f5bb5",
+          "bloom_color": "Deep violet-blue",
+          "bloom_notes": "'Purple and Bloom'; hummingbird magnet, blooms to frost",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "MAL DRU",
+          "db_code": "MAL DRU",
+          "common_name": "Turk's Cap",
+          "botanical_name": "Malvaviscus drummondii",
+          "category": "shrub",
+          "qty": 135,
+          "foliage_habit": "herbaceous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": 5,
+          "bloom_end_month": 11,
+          "bloom_segments": [
+            [
+              5,
+              11
+            ]
+          ],
+          "bloom_hex": "#c53030",
+          "bloom_color": "Bright red",
+          "bloom_notes": "Turk's cap; shade tolerant, blooms to frost",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "HYD J23",
+          "db_code": "HYD J2",
+          "common_name": "Little Lime® Panicle Hydrangea",
+          "botanical_name": "Hydrangea paniculata 'Jane'",
+          "category": "shrub",
+          "qty": 70,
+          "foliage_habit": "deciduous",
+          "foliage_shade": null,
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": 6,
+          "bloom_end_month": 9,
+          "bloom_segments": [
+            [
+              6,
+              9
+            ]
+          ],
+          "bloom_hex": "#dfe4bd",
+          "bloom_color": "Lime-white aging pink",
+          "bloom_notes": "Little Lime panicle hydrangea - blooms on new wood",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "FAT JPN",
+          "db_code": "FAT JPN",
+          "common_name": "Japanese Fatsia",
+          "botanical_name": "Fatsia japonica",
+          "category": "shrub",
+          "qty": 7,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#4a8251",
+          "bloom_start_month": 10,
+          "bloom_end_month": 11,
+          "bloom_segments": [
+            [
+              10,
+              11
+            ]
+          ],
+          "bloom_hex": "#e4e0c8",
+          "bloom_color": "Creamy white orbs",
+          "bloom_notes": "late-fall flower umbels in shade",
+          "source": "ai",
+          "confidence": 0.75,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "FAR JAP",
+          "db_code": "FAR JAP",
+          "common_name": "Leopard Plant",
+          "botanical_name": "Farfugium japonicum",
+          "category": "shrub",
+          "qty": 148,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#44884c",
+          "bloom_start_month": 10,
+          "bloom_end_month": 11,
+          "bloom_segments": [
+            [
+              10,
+              11
+            ]
+          ],
+          "bloom_hex": "#e7c944",
+          "bloom_color": "Yellow daisies",
+          "bloom_notes": "leopard plant; bold shade foliage",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "CYR FAL",
+          "db_code": "CYR FAL",
+          "common_name": "Holly Fern",
+          "botanical_name": "Cyrtomium falcatum",
+          "category": "shrub",
+          "qty": 72,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#557d4f",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "holly fern; evergreen in zone 8 shade",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "CYR FA2",
+          "db_code": "CYR FAL",
+          "common_name": "Holly Fern",
+          "botanical_name": "Cyrtomium falcatum",
+          "category": "shrub",
+          "qty": 65,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#557d4f",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "holly fern; evergreen in zone 8 shade",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "ILE NEL",
+          "db_code": "ILE NEL",
+          "common_name": "Nellie R. Stevens Holly",
+          "botanical_name": "Ilex x 'Nellie R. Stevens'",
+          "category": "shrub",
+          "qty": 27,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#4a8251",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "'Nellie R. Stevens'; heavy red winter berries",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "CEP PRO",
+          "db_code": "CEP PRO",
+          "common_name": "Prostrate Plum Yew",
+          "botanical_name": "Cephalotaxus harringtonia 'Prostrata'",
+          "category": "shrub",
+          "qty": 43,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#557d4f",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "prostrate plum yew; shade-tough",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "POD MAC",
+          "db_code": "POD MAC",
+          "common_name": "Yew Podocarpus",
+          "botanical_name": "Podocarpus macrophyllus",
+          "category": "shrub",
+          "qty": 25,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#4d8547",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "yew podocarpus",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "MYR PUS",
+          "db_code": "MYR PUS",
+          "common_name": "Dwarf Southern Wax Myrtle",
+          "botanical_name": "Myrica pusilla",
+          "category": "shrub",
+          "qty": 181,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "dwarf wax myrtle",
+          "source": "ai",
+          "confidence": 0.8,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "ILE NAN",
+          "db_code": "ILE VOM",
+          "common_name": "Dwarf Yaupon Holly",
+          "botanical_name": "Ilex vomitoria 'Nana'",
+          "category": "shrub",
+          "qty": 260,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#6b8f5e",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "yaupon; translucent red berries on females",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "BUX WGN",
+          "db_code": "BUX WGN",
+          "common_name": "Wintergreen Korean Boxwood",
+          "botanical_name": "Buxus sinica insularis 'Wintergreen'",
+          "category": "shrub",
+          "qty": 97,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#74a35c",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "'Wintergreen' Korean boxwood",
+          "source": "ai",
+          "confidence": 0.9,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "SAB MIN",
+          "db_code": "SAB MIN",
+          "common_name": "Dwarf Palmetto",
+          "botanical_name": "Sabal minor",
+          "category": "shrub",
+          "qty": 202,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "light",
+          "foliage_hex": "#9fb98a",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "silver-green fans; flower spikes not showy",
+          "source": "ai",
+          "confidence": 0.75,
+          "kind": "evergreen",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "key": "groundcover",
+      "label": "GROUNDCOVERS & PERENNIALS",
+      "rows": [
+        {
+          "code": "AJU CAT",
+          "db_code": "AJU CAT",
+          "common_name": "Catlin's Giant Carpet Bugle",
+          "botanical_name": "Ajuga reptans 'Catlin's Giant'",
+          "category": "groundcover",
+          "qty": 76,
+          "foliage_habit": "semi_evergreen",
+          "foliage_shade": "dark",
+          "foliage_hex": "#6d5f65",
+          "bloom_start_month": 4,
+          "bloom_end_month": 5,
+          "bloom_segments": [
+            [
+              4,
+              5
+            ]
+          ],
+          "bloom_hex": "#5f6fbf",
+          "bloom_color": "Blue spikes",
+          "bloom_notes": "'Catlin's Giant'; bronze-purple foliage",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "SCU WRI",
+          "db_code": "SCU WRI",
+          "common_name": "Bushy Skullcap",
+          "botanical_name": "Scutellaria wrightii",
+          "category": "groundcover",
+          "qty": 1031,
+          "foliage_habit": "semi_evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#8aa07a",
+          "bloom_start_month": 5,
+          "bloom_end_month": 9,
+          "bloom_segments": [
+            [
+              5,
+              9
+            ]
+          ],
+          "bloom_hex": "#7b68c8",
+          "bloom_color": "Violet-blue",
+          "bloom_notes": "bushy skullcap; native, heat-proof",
+          "source": "ai",
+          "confidence": 0.75,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "LIR GIA",
+          "db_code": "LIR GIA",
+          "common_name": "Evergreen Giant Lilyturf",
+          "botanical_name": "Liriope muscari 'Evergreen Giant'",
+          "category": "groundcover",
+          "qty": 1727,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#5f8f52",
+          "bloom_start_month": 7,
+          "bloom_end_month": 8,
+          "bloom_segments": [
+            [
+              7,
+              8
+            ]
+          ],
+          "bloom_hex": "#b493c9",
+          "bloom_color": "Pale lilac spikes",
+          "bloom_notes": "'Evergreen Giant' lilyturf",
+          "source": "ai",
+          "confidence": 0.7,
+          "kind": "evergreen_bloomer",
+          "needs_review": false
+        },
+        {
+          "code": "PAC TER",
+          "db_code": "PAC TER",
+          "common_name": "Japanese Pachysandra",
+          "botanical_name": "Pachysandra terminalis",
+          "category": "groundcover",
+          "qty": 240,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#6f9a58",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "shade groundcover; spring flower spikes inconspicuous",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "EUO COL",
+          "db_code": "EUO COL",
+          "common_name": "Purple-leaf Wintercreeper",
+          "botanical_name": "Euonymus fortunei 'Colorata'",
+          "category": "groundcover",
+          "qty": 1114,
+          "foliage_habit": "evergreen",
+          "foliage_shade": "medium",
+          "foliage_hex": "#67955b",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "'Colorata'; foliage turns plum-purple in winter",
+          "source": "ai",
+          "confidence": 0.85,
+          "kind": "evergreen",
+          "needs_review": false
+        },
+        {
+          "code": "LYS NUM",
+          "db_code": "LYS NUM",
+          "common_name": "Creeping Jenny",
+          "botanical_name": "Lysimachia nummularia",
+          "category": "groundcover",
+          "qty": 34,
+          "foliage_habit": "semi_evergreen",
+          "foliage_shade": "light",
+          "foliage_hex": "#c4cf7a",
+          "bloom_start_month": null,
+          "bloom_end_month": null,
+          "bloom_segments": [],
+          "bloom_hex": null,
+          "bloom_color": "",
+          "bloom_notes": "creeping Jenny — chartreuse foliage is the show",
+          "source": "ai",
+          "confidence": 0.75,
+          "kind": "evergreen",
+          "needs_review": false
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "code": "SEA SAC",
+      "reason": "planting mix"
+    },
+    {
+      "code": "PLN MX1",
+      "reason": "planting mix"
+    },
+    {
+      "code": "PLN MX2",
+      "reason": "planting mix"
+    },
+    {
+      "code": "PLN MX3",
+      "reason": "planting mix"
+    },
+    {
+      "code": "PLN MX4",
+      "reason": "planting mix"
+    },
+    {
+      "code": "IRI CRI",
+      "reason": "planting mix"
+    },
+    {
+      "code": "ZOY PAL",
+      "reason": "sod/lawn"
+    }
+  ],
+  "coverage": {
+    "total": 37,
+    "with_data": 37,
+    "no_data": 0,
+    "needs_review": 1,
+    "skipped": 7
+  },
+  "research": {
+    "skipped": 43,
+    "mixes": [],
+    "errors": [],
+    "researched": 0
+  },
+  "unresolved": []
+}

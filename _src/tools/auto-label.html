@@ -1,0 +1,85 @@
+<!-- Long-form sections for /tools/auto-label/. No example block yet: before and after
+     captures of a labeled sheet are the studio's to make in AutoCAD. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">Two commands, <em>on the sheet you have open.</em></h2>
+  <p class="feature__lede reveal">The app never opens or drives AutoCAD. You open the planting sheet, you press the button, and you can watch it work.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Install the ribbon once</h3>
+        <p>From the app, install the AutoCAD plugin on the workstation. After a restart, AutoCAD has a <strong>GJ Auto</strong> ribbon tab.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open the planting sheet</h3>
+        <p>Open the finished CD planting plan in AutoCAD yourself, with its plant blocks and Land F/X plant areas placed.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Press Label All</h3>
+        <p>Press <strong>Label All</strong> on the ribbon, or type LABELALL. If the drawing has no scale set, it asks you which scale to label at. A progress window advances label by label, and each stage is echoed on the AutoCAD command line.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Review, and move what you like</h3>
+        <p>The labels are ordinary AutoCAD leaders. Move or edit any of them. Run Label All again and it clears its own earlier labels first, so you never get doubles.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">05</span>
+        <h3>Take them back out</h3>
+        <p><strong>Remove Labels</strong>, or LABELREMOVE, deletes only the labels this tool placed. The office's own callouts stay.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> The rules it labels by</p>
+  <h2 class="feature__title reveal">Labeled the way <em>the office labels.</em></h2>
+  <p class="feature__lede reveal">The rules below were measured from Garrison Jones' own plotted sheets and tuned on its live CD sets. On your drawings they would be measured from yours. <a href="/customers/">How the tools get built</a>.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>What goes on a label</h3>
+      <dl class="source-rows">
+        <div><dt>Plants</dt><dd>Counted, and labeled with the count and the plant code.</dd></div>
+        <div><dt>Seed and sod</dt><dd>Labeled by square feet, in the office's number format.</dd></div>
+        <div><dt>Text size</dt><dd>Set by the drawing's own scale. It is read from AutoCAD and never guessed. If none is set, you are asked.</dd></div>
+        <div><dt>Work areas</dt><dd>Each work area on the sheet is found on its own, and labels inside it are sized to that area's scale.</dd></div>
+        <div><dt>A marker</dt><dd>Every label it places carries a hidden marker, which is how Remove Labels knows which ones are its own.</dd></div>
+      </dl>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>Where a label goes</h3>
+      <ol class="steps">
+        <li><strong>One callout for each group.</strong> Plants of one kind that sit together share a callout.</li>
+        <li><strong>Leaders never cross.</strong> That is a hard rule in the layout, not a cleanup pass afterwards.</li>
+        <li><strong>Labels stack in columns.</strong> They share an x position with even spacing, the way a drafter lines them up.</li>
+        <li><strong>Matchlines are kept clear.</strong> Including matchlines that live inside an xref.</li>
+        <li><strong>It writes down what it did.</strong> Every run saves a log of what was placed, skipped, and removed.</li>
+      </ol>
+      <p class="prose-note">Before-and-after pictures of a labeled sheet are not on this page yet. The numbers at the bottom of the page come from the tool's own run logs.</p>
+    </div>
+  </div>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Send a sheet you'd like labeled.</h2>
+      <p class="band__text">Or bring it to a 30-minute call and watch the labels go on.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,34 @@
+<!-- meta {"title": "FAQ", "description": "Answers about Logic Systems tools: AutoCAD and Land F/X requirements, what runs where, offline use, data handling, cancellation, and what the tools can't do.", "path": "/faq/", "nav": "faq"} -->
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> FAQ</p>
+  <h1 class="page-head__title reveal">Asked before.</h1>
+  <p class="page-head__lede reveal">The questions studios ask on a first call, answered the same way we'd answer them in the room.</p>
+</section>
+
+<section class="faq">
+  <h2 class="h-section reveal">Fit</h2>
+  <details class="faq__item reveal"><summary>What do we need to run the tools?</summary><p>Windows workstations. The two AutoCAD tools need AutoCAD with Land F/X installed. The other nine run in a small desktop app we install on each workstation. All of it needs an internet connection; see <a href="/security/">Security &amp; data</a> for why.</p></details>
+  <details class="faq__item reveal"><summary>Which AutoCAD versions?</summary><p>The plugin is built for current AutoCAD releases on Windows. Tell us your version on the call and we'll confirm before anything is signed.</p></details>
+  <details class="faq__item reveal"><summary>We don't use Land F/X. Can we still use Auto-Label and the Placer?</summary><p>Not today. Both read Land F/X plant blocks, plant areas, and palettes, and write Land F/X-style callouts. The browser tools don't depend on Land F/X.</p></details>
+  <details class="faq__item reveal"><summary>Is there a Mac or cloud version?</summary><p>No. The tools run on Windows, inside AutoCAD or in a local app. There's no browser-hosted version and no Mac build.</p></details>
+  <details class="faq__item reveal"><summary>Does the app open AutoCAD for us?</summary><p>No, and that's deliberate. You open the drawing, you run the command from the ribbon. The app never launches or drives AutoCAD on its own.</p></details>
+
+  <h2 class="h-section reveal">Output</h2>
+  <details class="faq__item reveal"><summary>Can we issue what the tools produce?</summary><p>Only after your licensed professional reviews it, the same as anything a drafter produces. Outputs are drafts. The agreement says this in plain language and your review is the step we design for, not around.</p></details>
+  <details class="faq__item reveal"><summary>Will the labels look like ours?</summary><p>That's the point of calibration. Text heights, label spacing, count format, and layer names are measured from your plotted sheets during onboarding. If something still looks off, you tell us and we tune it.</p></details>
+  <details class="faq__item reveal"><summary>What if the Placer assigns the wrong plant to a bed?</summary><p>You correct it, which is why we call it a first draft. The geometry is reliable; the plant assignment is a strong first guess that a drafter confirms. Unresolved labels are listed in the summary, never silently mapped to something similar.</p></details>
+  <details class="faq__item reveal"><summary>What happens when a tool can't find something?</summary><p>It tells you. Site Discovery lists data gaps. The Sun &amp; Shade check reports unchecked sheets with the reason. Plant Palette Imagery renders an IMAGE NEEDED tile. Every tool page has a "where it stops" section.</p></details>
+
+  <h2 class="h-section reveal">Data</h2>
+  <details class="faq__item reveal"><summary>Do our drawings get uploaded?</summary><p>No. DWGs never leave the workstation. Some tools send a specific input, like a sketch image or an address, to an AI model for that job. The full table is on the <a href="/security/">Security &amp; data</a> page.</p></details>
+  <details class="faq__item reveal"><summary>Does the AI train on our data?</summary><p>No. The tools use Anthropic's commercial API under terms that don't allow training on your inputs. The agreement commits us to that in writing.</p></details>
+  <details class="faq__item reveal"><summary>Who owns the outputs?</summary><p>You do. Drawings in, drawings out, both yours. Written into the agreement.</p></details>
+  <details class="faq__item reveal"><summary>Why does it need to be online?</summary><p>Licenses check in with our license server per seat, and the AI calls go through that server so no API credentials sit on your computers. No connection, no run. There's no offline mode.</p></details>
+
+  <h2 class="h-section reveal">Buying</h2>
+  <details class="faq__item reveal"><summary>How is it priced?</summary><p>Per tool, per month, for a number of workstations, on an order form under one signed agreement. The full model is on the <a href="/pricing/">pricing page</a>.</p></details>
+  <details class="faq__item reveal"><summary>Is there a trial?</summary><p>Not a self-serve one. What we do instead: bring a real sheet to a call and watch the tool run on it. If it's close, onboarding starts with your drawings and the first month is prorated.</p></details>
+  <details class="faq__item reveal"><summary>How do we cancel?</summary><p>Thirty days' written notice, any time, any tool. Subscriptions are month to month.</p></details>
+  <details class="faq__item reveal"><summary>Who do we talk to when something breaks?</summary><p>Jayden, who built it. Email support with one-business-day response, and scheduled remote sessions when it needs a screen.</p></details>
+  <details class="faq__item reveal"><summary>Who else uses this?</summary><p>One studio so far, the one the tools were built inside. We'd rather say that than imply otherwise. <a href="/customers/">Here's the story.</a></p></details>
+</section>

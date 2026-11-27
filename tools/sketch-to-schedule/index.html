@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sketch to Schedule | Logic Systems</title>
+<meta name="description" content="Sketch to Schedule extracts a plant list from a planting sketch with Claude Vision, matches it against the office plant library for review, and exports Land F/X, CSV, Excel, and AutoLISP schedule files.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/sketch-to-schedule/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Sketch to Schedule | Logic Systems">
+<meta property="og:description" content="Sketch to Schedule extracts a plant list from a planting sketch with Claude Vision, matches it against the office plant library for review, and exports Land F/X, CSV, Excel, and AutoLISP schedule files.">
+<meta property="og:url" content="https://logicsystems.tech/tools/sketch-to-schedule/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sketch to Schedule | Logic Systems">
+<meta name="twitter:description" content="Sketch to Schedule extracts a plant list from a planting sketch with Claude Vision, matches it against the office plant library for review, and exports Land F/X, CSV, Excel, and AutoLISP schedule files.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sketch to Schedule", "description": "Sketch to Schedule extracts a plant list from a planting sketch with Claude Vision, matches it against the office plant library for review, and exports Land F/X, CSV, Excel, and AutoLISP schedule files.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/sketch-to-schedule/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Sketch to Schedule", "item": "https://logicsystems.tech/tools/sketch-to-schedule/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 3 · Design Development · In the desktop app </p>
+  <h1 class="page-head__title reveal">Sketch to Schedule</h1>
+  <p class="page-head__tags reveal">Claude Vision · Plant library match · Land F/X entry · Excel · AutoLISP</p>
+  <p class="page-head__lede reveal">The sketch becomes a plant list you review and approve, then a Land F/X entry sheet, a CSV, an Excel schedule, and an AutoLISP table ready to drop on the sheet.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">What it writes</a><a href="#example">Why no example</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>Upload the planting sketch and an optional palette image sheet. The vision pass lists the plant labels and quantities it can read, then each one is fuzzy-matched against the master plant library by botanical name, common name, and code. Hits are marked as library matches; misses get a generated code and are flagged for you.</p><p>The list lands on a review page, and the exports are built from the list a person approved. The app also has an Auto-Pilot switch that approves the list for you; leave it off until you trust the read on your own sketches. From the approved list the app writes the Land F/X plant CSV and manual-entry sheet (Land F/X has no import API on cloud installs, so the entry sheet is the honest path), an Excel schedule in the office's layout with trees showing spread and shrubs showing spacing, and an AutoLISP schedule table a drafter loads onto the sheet.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>The planting sketch as a JPG or PDF, any resolution</li>
+<li>Optional: the palette image sheet, which improves label matching</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>A reviewed and approved plant list, with library matches and generated codes marked</li>
+<li>Land F/X plant CSV and manual-entry sheet</li>
+<li>An Excel plant schedule and an AutoLISP schedule table for AutoCAD</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>A sketch with hand lettering the model cannot read can come back with gaps for you to fill.</li>
+<li>Land F/X cloud installs cannot be written directly, so the Land F/X step produces entry files rather than a silent database write.</li>
+<li>On a large hand-lettered sketch the read can list plants that are not on the drawing. That happened on the studio's own sketch and it is the open defect on this tool. The review page is where it is caught.</li>
+<li>A reply cut short by the model can come back as an empty list. Running the read again is the fix today.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>An internet connection for the vision read</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot media-slot--pending reveal" data-video="" data-youtube="">
+  <div class="media-slot__frame" role="button" tabindex="0" aria-label="Film not available yet">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Not filmed yet</span>
+  </div>
+  <figcaption>Withheld. In the recorded run the plant list did not match the lettering on the sketch, and we don&#x27;t show a tool that isn&#x27;t passing its own run.</figcaption>
+</figure>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A sketch in, <em>a schedule you approved out.</em></h2>
+  <p class="feature__lede reveal">The read is a first pass. The step that matters is the one where a person checks the list.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Make a project</h3>
+        <p>On the dashboard, give the job a name, a project code, and a location, then press <strong>Initialize Project</strong>. Everything a tool produces for that job is filed under it. If the job is already on your project list from an earlier tool, open it and skip this step.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Dashboard</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-1-create-project.png" width="1365" height="445" loading="lazy" alt="The app dashboard: a Projects list holding one project, The Park at Legacy, beside a Create New Project form with Project Name, Project Code, and Location fields and an Initialize Project button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Upload the sketch</h3>
+        <p>In the project's step 3, Design Development, upload the planting sketch as a PDF, JPG, or PNG. You can add the palette image sheet as a reference. Press <strong>Run AI Plant Extraction</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Check every row</h3>
+        <p>Each plant it read lands on a review page with its code, names, category, quantity, size, where it was seen, and a confidence score. Rows under 75 percent, and rows that did not match the plant library, are marked in gold. Fix names, add what is missing, then press <strong>Approve &amp; Save List</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Build the schedule</h3>
+        <p><strong>Open Outputs</strong> builds the Land F/X setup package and the plant schedule from the list you approved. <strong>Preview Schedule</strong> shows it in the office's schedule layout: symbol, code, quantity, botanical and common name, size, minimum height, minimum spread, and remarks.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> What it writes</p>
+  <h2 class="feature__title reveal">One approved list, <em>every file the schedule needs.</em></h2>
+  <p class="feature__lede reveal">Once the list is approved, the files are plain bookkeeping. They all come from the same rows, so they cannot disagree with each other.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>The files</h3>
+      <dl class="source-rows">
+        <div><dt>Plant list</dt><dd>The reviewed list as JSON, the file the other tools on the project read.</dd></div>
+        <div><dt>Land F/X CSV</dt><dd>One row per plant: code, category, names, size, layer, quantity.</dd></div>
+        <div><dt>Entry sheet</dt><dd>A plain-text sheet to work down in Land F/X Plant Manager, plant by plant. Land F/X has no import on cloud installs, so this is the honest path.</dd></div>
+        <div><dt>Excel</dt><dd>The plant schedule in the office's layout, trees with spread and shrubs with spacing.</dd></div>
+        <div><dt>AutoLISP</dt><dd>The same schedule as a table a drafter loads onto the sheet in AutoCAD.</dd></div>
+      </dl>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>How a name is matched</h3>
+      <ol class="steps">
+        <li><strong>The read lists what it sees.</strong> Plant labels, quantities, and where on the sheet they sit.</li>
+        <li><strong>Each one is looked up.</strong> By botanical name, common name, and code, against the plant library.</li>
+        <li><strong>A hit is marked as a library match.</strong> A miss gets a generated code and a flag.</li>
+        <li><strong>A match is not a verdict.</strong> It means the name exists in the library. It does not mean the plant is on your drawing. Only the review settles that.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> No example yet</p>
+  <h2 class="feature__title reveal">Why there is no <em>sample run here.</em></h2>
+  <p class="feature__lede reveal">Every other finished tool page on this site shows a full run. This one does not, and here is why. On the studio's own sketch, a large sheet with hand lettering, the list the read produced did not match the lettering on the drawing. We don't show a tool that isn't passing its own run, so the example and the film are held back until the read is fixed.</p>
+  <p class="feature__lede reveal">The review page, the matching, and the schedule files all work as described above. If you want to see where the read stands today, bring a sketch to a call and we'll run it in front of you.</p>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a planting sketch.</h2>
+      <p class="band__text">On a 30-minute call we'll run it and go through the review page together.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">75%</span><span class="stat__label">confidence under which a row is marked for your review</span></div><div class="stat reveal"><span class="stat__num">5</span><span class="stat__label">kinds of file written from one approved list: plant list, Land F/X CSV, entry sheet, Excel, AutoLISP table</span></div>
+  
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/plant-imagery/">Plant Palette Imagery</a><span>Turns the plant list into the office&#x27;s preliminary plant palette sheets, one labeled photo per species.</span></li><li><a href="/tools/bloom-chart/">Bloom Chart</a><span>A seasonal-interest graphic from the approved palette: color by month and a species-by-month matrix.</span></li><li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a><span>Reads the colored planting sketch and re-hatches every bed in the open DD drawing. A first draft you correct.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/seasonal-plans/">← Seasonal Color Plans</a><a class="pager__next" href="/tools/auto-label/">Auto-Label →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

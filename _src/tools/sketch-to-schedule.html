@@ -1,0 +1,80 @@
+<!-- Long-form sections for /tools/sketch-to-schedule/. No example block on purpose:
+     the recorded run's plant list did not match the lettering on the sketch. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A sketch in, <em>a schedule you approved out.</em></h2>
+  <p class="feature__lede reveal">The read is a first pass. The step that matters is the one where a person checks the list.</p>
+
+  <ol class="tour">
+{{include:step-make-project}}
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Upload the sketch</h3>
+        <p>In the project's step 3, Design Development, upload the planting sketch as a PDF, JPG, or PNG. You can add the palette image sheet as a reference. Press <strong>Run AI Plant Extraction</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Check every row</h3>
+        <p>Each plant it read lands on a review page with its code, names, category, quantity, size, where it was seen, and a confidence score. Rows under 75 percent, and rows that did not match the plant library, are marked in gold. Fix names, add what is missing, then press <strong>Approve &amp; Save List</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Build the schedule</h3>
+        <p><strong>Open Outputs</strong> builds the Land F/X setup package and the plant schedule from the list you approved. <strong>Preview Schedule</strong> shows it in the office's schedule layout: symbol, code, quantity, botanical and common name, size, minimum height, minimum spread, and remarks.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> What it writes</p>
+  <h2 class="feature__title reveal">One approved list, <em>every file the schedule needs.</em></h2>
+  <p class="feature__lede reveal">Once the list is approved, the files are plain bookkeeping. They all come from the same rows, so they cannot disagree with each other.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>The files</h3>
+      <dl class="source-rows">
+        <div><dt>Plant list</dt><dd>The reviewed list as JSON, the file the other tools on the project read.</dd></div>
+        <div><dt>Land F/X CSV</dt><dd>One row per plant: code, category, names, size, layer, quantity.</dd></div>
+        <div><dt>Entry sheet</dt><dd>A plain-text sheet to work down in Land F/X Plant Manager, plant by plant. Land F/X has no import on cloud installs, so this is the honest path.</dd></div>
+        <div><dt>Excel</dt><dd>The plant schedule in the office's layout, trees with spread and shrubs with spacing.</dd></div>
+        <div><dt>AutoLISP</dt><dd>The same schedule as a table a drafter loads onto the sheet in AutoCAD.</dd></div>
+      </dl>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>How a name is matched</h3>
+      <ol class="steps">
+        <li><strong>The read lists what it sees.</strong> Plant labels, quantities, and where on the sheet they sit.</li>
+        <li><strong>Each one is looked up.</strong> By botanical name, common name, and code, against the plant library.</li>
+        <li><strong>A hit is marked as a library match.</strong> A miss gets a generated code and a flag.</li>
+        <li><strong>A match is not a verdict.</strong> It means the name exists in the library. It does not mean the plant is on your drawing. Only the review settles that.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> No example yet</p>
+  <h2 class="feature__title reveal">Why there is no <em>sample run here.</em></h2>
+  <p class="feature__lede reveal">Every other finished tool page on this site shows a full run. This one does not, and here is why. On the studio's own sketch, a large sheet with hand lettering, the list the read produced did not match the lettering on the drawing. We don't show a tool that isn't passing its own run, so the example and the film are held back until the read is fixed.</p>
+  <p class="feature__lede reveal">The review page, the matching, and the schedule files all work as described above. If you want to see where the read stands today, bring a sketch to a call and we'll run it in front of you.</p>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a planting sketch.</h2>
+      <p class="band__text">On a 30-minute call we'll run it and go through the review page together.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>

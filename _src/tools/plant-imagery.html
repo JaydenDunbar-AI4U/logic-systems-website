@@ -1,0 +1,92 @@
+<!-- Long-form sections for /tools/plant-imagery/. Poured into tool.html at its feature slot.
+     {{example_sheets}} is rendered by build.py from _src/examples/plant-imagery.json. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A plant list in, <em>palette sheets out.</em></h2>
+  <p class="feature__lede reveal">There is nothing to lay out and no photos to go hunting for. You name the project, open the tool, and point it at the plants. These are the real screens.</p>
+
+  <ol class="tour">
+{{include:step-make-project}}
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open Plant Palette Imagery</h3>
+        <p>Open the project and choose Plant Palette Imagery from its tools. The top of the screen is three buttons. <strong>Sheets from planting-plan PDF</strong> and <strong>Generate sheets</strong> are the two ways to start, and <strong>Re-render</strong> redraws the sheets later from the photos already on disk.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Plant Palette Imagery</div>
+        <div class="shot__scroll"><img src="/media/plant-imagery/step-2-open-tool.png" width="1384" height="310" loading="lazy" alt="The Plant Palette Imagery screen for The Park at Legacy: a short description of the concept plant palette pages, and three buttons reading Sheets from planting-plan PDF, Generate sheets, and Re-render offline."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Point it at the plants</h3>
+        <p>If the project already has a plant list, press <strong>Generate sheets</strong>. If it does not, press <strong>Sheets from planting-plan PDF</strong> and hand it the planting plan: it reads the plant schedule straight out of the set and pictures exactly those plants. The three footer fields are optional. Client, client location, and sheet title print on every sheet and are remembered for the project.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Plant Palette Imagery</div>
+        <div class="shot__scroll"><img src="/media/plant-imagery/step-3-plant-source.png" width="1384" height="428" loading="lazy" alt="Two cards on the Plant Palette Imagery screen. Sheet footer has optional Client, Client Location, and Sheet Title fields. No sheets yet explains the two ways to build them and that photos are found automatically, with an IMAGE NEEDED tile where the web has none."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step tour__step--last">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Check it, swap what you like</h3>
+        <p>Page through the sheets. Under them is a review table with one row per plant. Paste an image link or choose a file on any row and press <strong>Swap</strong>, then <strong>Re-render</strong>. Your photo goes into the office library and is used on every sheet after that. The sheets save as JPGs, with a JSON file beside them listing where every photo came from.</p>
+        <p><a class="tour__more" href="#example">See a full set <span aria-hidden="true">↓</span></a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> Where it looks</p>
+  <h2 class="feature__title reveal">The office's own page, <em>filled in for you.</em></h2>
+  <p class="feature__lede reveal">The sheet is not our design. It was measured from a palette page the landscape architects at Garrison Jones already send to clients, down to the typeface, and the tool rebuilds that page from the plant list. Where it looks for photos, and what it refuses to place, is the same on every run. <a href="/customers/">How the tools get built</a>.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>Where a photo comes from, in order</h3>
+      <dl class="source-rows">
+        <div><dt>Your library</dt><dd>Photos the office has saved or swapped in. These always win.</dd></div>
+        <div><dt>Wikipedia</dt><dd>The lead photo of the plant's own article, looked up by botanical name.</dd></div>
+        <div><dt>Commons</dt><dd>A Wikimedia Commons file search, when Wikipedia has no photo to give.</dd></div>
+        <div><dt>iNaturalist</dt><dd>The plant's photos there, when the first two come up empty.</dd></div>
+        <div><dt>No photo</dt><dd>An IMAGE NEEDED tile. You fill it by swapping in a photo of your own.</dd></div>
+      </dl>
+      <p class="prose-note">The source page, author, and license of every fetched photo are saved in the JSON beside the sheets. Nothing is printed on the sheet face.</p>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>The routine it follows</h3>
+      <ol class="steps">
+        <li><strong>Start from the plants on the plan.</strong> The project's own plant list, or the schedule read out of a planting-plan PDF. Sod and seed mixes are left off the sheets.</li>
+        <li><strong>Lay them out the office's way.</strong> Fifteen plants to a sheet, five across and three down. Trees first, then grasses, then shrubs and groundcover. The plant's name sits under its photo, and the firm's mark, project, client, and date go in the footer.</li>
+        <li><strong>Look each plant up the way a person would.</strong> A schedule name often carries a cultivar or trade name that no photo source files a page under. So each source is tried with the full botanical name, then without the cultivar, then with genus and species alone, then with the common name.</li>
+        <li><strong>Turn down a photo that does not check out.</strong> A Wikipedia page has to read as a page about a plant. A Commons file has to carry a distinctive word from the plant's name in its own title. An iNaturalist result has to be a plant, with a photo under a Creative Commons license.</li>
+        <li><strong>Keep your corrections.</strong> A photo you swap in is saved to the office library and outranks every fetched source from then on.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full set</p>
+  <h2 class="feature__title reveal">What goes in <em>the client package.</em></h2>
+  <p class="feature__lede reveal">This is a complete set, made from the plant schedule of a Garrison Jones planting plan in Plano, Texas. Nothing is trimmed. All three sheets are here as the tool rendered them, followed by the photo record it saved. Open any sheet to see it at full size.</p>
+
+  {{example_sheets}}
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a planting plan.</h2>
+      <p class="band__text">On a 30-minute call we'll run it and you can watch the sheets build.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>

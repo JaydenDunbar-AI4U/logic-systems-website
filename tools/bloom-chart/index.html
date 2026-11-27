@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloom Chart | Logic Systems</title>
+<meta name="description" content="Bloom Chart turns an approved plant palette into a seasonal-interest graphic: a garden-color-by-month strip weighted by quantity and a species-by-month matrix of bloom windows and evergreen tones.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/bloom-chart/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Bloom Chart | Logic Systems">
+<meta property="og:description" content="Bloom Chart turns an approved plant palette into a seasonal-interest graphic: a garden-color-by-month strip weighted by quantity and a species-by-month matrix of bloom windows and evergreen tones.">
+<meta property="og:url" content="https://logicsystems.tech/tools/bloom-chart/">
+<meta property="og:image" content="https://logicsystems.tech/media/bloom-chart/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bloom Chart | Logic Systems">
+<meta name="twitter:description" content="Bloom Chart turns an approved plant palette into a seasonal-interest graphic: a garden-color-by-month strip weighted by quantity and a species-by-month matrix of bloom windows and evergreen tones.">
+<meta name="twitter:image" content="https://logicsystems.tech/media/bloom-chart/share.jpg">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Bloom Chart", "description": "Bloom Chart turns an approved plant palette into a seasonal-interest graphic: a garden-color-by-month strip weighted by quantity and a species-by-month matrix of bloom windows and evergreen tones.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/bloom-chart/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}, "image": "https://logicsystems.tech/media/bloom-chart/share.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Bloom Chart", "item": "https://logicsystems.tech/tools/bloom-chart/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 2 · Concept and Schematic Design · In the desktop app </p>
+  <h1 class="page-head__title reveal">Bloom Chart</h1>
+  <p class="page-head__tags reveal">Seasonal interest · Garden color by month · Species matrix</p>
+  <p class="page-head__lede reveal">One composite sheet that answers the client's question: what does this garden look like in March, and in October? Built from the approved palette, with missing data shown as missing.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">Where the dates come from</a><a href="#example">A full chart</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>The top of the sheet is a twelve-column spectrum strip. Each month stacks the flower colors actually showing that month, with segment height weighted by the square root of the plant quantity so massing reads without a 300-count groundcover erasing the trees, over a base band of the evergreen tones.</p><p>Below it, a rows-by-months matrix in schedule-group order: bloom windows as bars in the flower color with soft fade ends, evergreens as year-round light, medium, or dark green bands, flowering evergreens as both, deciduous plants with a pale in-leaf band. A plant with no researched data gets a dashed "needs bloom data" pill. A blank row always means missing data, never "no interest".</p><p>Bloom data is researched once per species and then reviewed in a table where the office can correct the window, the color, and the habit and mark it validated.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>The project's approved plant list or a planting plan PDF schedule</li>
+<li>Bloom data per species: researched by the app, then corrected and validated by the office</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>The composite chart as SVG, PNG, and a printable self-contained HTML</li>
+<li>A review table of every species' bloom window, color, habit, and validation status</li>
+<li>JSON</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>Research is a starting point. Bloom timing varies by cultivar and region; the validation column exists so a horticulturist's correction wins.</li>
+<li>Mixes are skipped: there is no honest single bloom window for a seed mix.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>An internet connection the first time a species is researched</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot reveal" data-video="/media/bloom-chart.mp4" data-youtube="">
+  <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Bloom Chart demo">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Screen recording · 27 s</span>
+  </div>
+  <figcaption><strong>37 plants from a 44-line schedule as a seasonal-interest graphic.</strong></figcaption>
+</figure>
+<ul class="film-facts reveal"><li>Real run on a Garrison Jones planting plan&#x27;s schedule: 6 canopy trees, 5 ornamental trees, 20 shrubs, 6 groundcovers; 7 mix and sod lines skipped</li><li>37 of 37 with data, 1 flagged for review</li><li>Under a second, because bloom data had been researched earlier. Shown uncut</li></ul>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A plant schedule in, <em>the year at a glance out.</em></h2>
+  <p class="feature__lede reveal">You point it at the plants. It finds when each one blooms and in what color, draws the chart, and hands you the table it drew from so you can correct it.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Make a project</h3>
+        <p>On the dashboard, give the job a name, a project code, and a location, then press <strong>Initialize Project</strong>. Everything a tool produces for that job is filed under it. If the job is already on your project list from an earlier tool, open it and skip this step.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Dashboard</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-1-create-project.png" width="1365" height="445" loading="lazy" alt="The app dashboard: a Projects list holding one project, The Park at Legacy, beside a Create New Project form with Project Name, Project Code, and Location fields and an Initialize Project button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open the Bloom Chart</h3>
+        <p>Open the project. The chart sits in step 2, Concept and Schematic Design, where the app lists it as Seasonal Interest / Bloom Chart. Press <strong>Open Tool</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Choose where the plants come from</h3>
+        <p><strong>Chart from planting-plan PDF</strong> reads the plant schedule sheet straight out of a CD set and charts exactly those plants. <strong>Generate chart</strong> uses the plant list the project already has from Sketch to Schedule. <strong>Re-render</strong> redraws the chart from saved data with no new research.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Seasonal Interest / Bloom Chart</div>
+        <div class="shot__scroll"><img src="/media/bloom-chart/step-3-source.png" width="1368" height="136" loading="lazy" alt="The Bloom Chart screen: a short description of the chart above three buttons, Chart from planting-plan PDF, Generate chart, and Re-render (no AI)."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Read the chart</h3>
+        <p>The chart appears on the page with four downloads: SVG, PNG, a self-contained HTML page, and the data as JSON. The plant list it was drawn from is printed on the sheet, so nobody has to ask which schedule this was.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Chart preview</div>
+        <div class="shot__scroll"><img src="/media/bloom-chart/step-4-chart.png" width="1336" height="488" loading="lazy" alt="The chart preview panel with download buttons for SVG, PNG, HTML, and JSON, above the top of the seasonal interest chart: the garden color by month strip and the first rows of canopy and ornamental trees."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">05</span>
+        <h3>Check the dates</h3>
+        <p>Under the chart is a table of every plant: habit, evergreen shade, bloom window, flower color. A dot marks rows that are still AI-researched. Correct anything that looks off and press <strong>Save</strong>, which marks the row as validated by you, then <strong>Re-render</strong>.</p>
+        <p><a class="tour__more" href="#example">See a full chart <span aria-hidden="true">↓</span></a></p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Review and validate</div>
+        <div class="shot__scroll"><img src="/media/bloom-chart/step-5-review.png" width="1336" height="748" loading="lazy" alt="The review table: one row per plant with drop-downs for habit and evergreen shade, a blooms checkbox, bloom window months, a flower color swatch and name, a status chip reading AI with a confidence score, and a Save button."></div>
+      </figure>
+    </li>
+  </ol>
+  <p class="tour__note reveal">Screens 3 to 5 are frames from the screen recording on this page, which was filmed in the app's light theme.</p>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> Where the dates come from</p>
+  <h2 class="feature__title reveal">Researched once, <em>then yours to correct.</em></h2>
+  <p class="feature__lede reveal">A bloom chart is only as good as its dates. The app researches them once for each plant, says how sure it is, and never overwrites a row you have corrected.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>Where a row's data comes from</h3>
+      <dl class="source-rows">
+        <div><dt>The plant</dt><dd>Each schedule line is matched to the plant library by its code, then its botanical name, then a strict species match. A plant the library has not met is added, so its research is kept.</dd></div>
+        <div><dt>The research</dt><dd>One AI lookup for each plant, given what the library already holds on it: category, zones, and the schedule's own remarks.</dd></div>
+        <div><dt>The score</dt><dd>Every researched row carries its source, a confidence score, and a date. A row under 0.7 is flagged for review on the chart.</dd></div>
+        <div><dt>Your fixes</dt><dd>A row you save is marked validated. Validated rows are never researched again and never overwritten.</dd></div>
+        <div><dt>Left out</dt><dd>Seed and planting mixes, and sod. There is no honest single bloom window for a mix.</dd></div>
+      </dl>
+      <p class="prose-note">There is no public database behind these dates. The check on the research is your review, which is why the table sits on the same page as the chart.</p>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>How the chart is drawn</h3>
+      <ol class="steps">
+        <li><strong>Color by month.</strong> Each month stacks the flower colors showing that month. A band's height follows the square root of the plant's quantity, so a mass planting reads stronger without a large groundcover count erasing the trees.</li>
+        <li><strong>Evergreens as structure.</strong> Evergreens run all year as a light, medium, or dark green band, and sit under every month as its base.</li>
+        <li><strong>Bloom windows as bars.</strong> Each bar is drawn in the flower's color and fades at both ends. A flowering evergreen gets both the band and the bar.</li>
+        <li><strong>A blank row means missing data.</strong> A deciduous plant with no showy bloom still gets a pale in-leaf band, so an empty row is never mistaken for nothing to show.</li>
+        <li><strong>One drawing, two files.</strong> The SVG and the PNG are painted from the same instructions, so they cannot drift apart.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full chart</p>
+  <h2 class="feature__title reveal">Thirty-seven plants, <em>twelve months.</em></h2>
+  <p class="feature__lede reveal">The plant schedule of a Garrison Jones planting plan in Plano, Texas, charted on September 2, 2026. The chart is the tool's own drawing. Under it is every row of data it was drawn from. All 37 rows are AI-researched and none had been validated yet, which is how a chart arrives before anyone has reviewed it.</p>
+
+  <article class="outline outline--bloom">
+  <header class="outline__head">
+    <p class="outline__eyebrow">Seasonal interest · bloom chart</p>
+    <h3 class="outline__title">37 plants, month by month</h3>
+    <p class="outline__meta">Generated 2026-09-02 · Peak bloom: July</p>
+    <ul class="outline__counts"><li><b>37</b>plants charted</li><li><b>17</b>with a bloom window</li><li><b>44</b>lines on the plant schedule</li><li><b>7</b>lines left off</li><li><b>1</b>flagged for review</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Parts of this chart"><ol><li><a href="#outline-chart">The chart</a></li><li><a href="#outline-by-month">In bloom, by month</a></li><li><a href="#outline-rows-canopy_tree">Canopy trees</a></li><li><a href="#outline-rows-ornamental_tree">Ornamental trees</a></li><li><a href="#outline-rows-shrub">Shrubs</a></li><li><a href="#outline-rows-groundcover">Groundcovers &amp; perennials</a></li><li><a href="#outline-skipped">Left off the chart</a></li><li><a href="#outline-status">Where the data stands</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-chart"><h4>The chart</h4><figure class="sheet"><a class="sheet__page" href="/media/bloom-chart/chart.png" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the chart at full size"><img src="/media/bloom-chart/chart-1560.png" width="1560" height="1716" loading="lazy" alt="The seasonal interest chart: a strip of garden color by month over a matrix of 37 plants, each with its bloom window drawn as a bar in the flower color and evergreens as year-round green bands. Every row is listed in the tables below."></a><figcaption>3,120 × 3,432 px · <a href="/media/bloom-chart/chart.png" target="_blank" rel="noopener">Open at full size</a> · <a href="/media/bloom-chart/chart.svg" download>Download the SVG</a></figcaption></figure></section><section class="outline__sec" id="outline-by-month"><h4>In bloom, by month</h4><p class="outline__label">How many of the charted plants are in their bloom window each month</p><div class="table-wrap"><table class="data-table bloom__months"><thead><tr><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th></tr></thead><tbody><tr><td>1</td><td>4</td><td>5</td><td>5</td><td>7</td><td>8</td><td>9</td><td>8</td><td>7</td><td>6</td><td>4</td><td>1</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-rows-canopy_tree"><h4>Canopy trees</h4><div class="table-wrap"><table class="data-table bloom__rows"><thead><tr><th>Plant</th><th>Code</th><th>Qty</th><th>Foliage</th><th>Bloom window</th><th>Flower color</th><th>Status</th></tr></thead><tbody><tr><td>Claudia Wannamaker Magnolia Field Grown<i>Magnolia grandiflora `Claudia Wannamaker`</i><span class="bloom__note">fragrant; heaviest flush May-June</span></td><td>MAG CLA</td><td>10</td><td>Evergreen, dark</td><td>May to Jul</td><td><i class="swatch" style="background:#eae1c2"></i>Creamy white</td><td>AI · 0.85</td></tr><tr><td>Southern Live Oak<i>Quercus virginiana</i><span class="bloom__note">brief late-winter leaf exchange</span></td><td>QUE VSP</td><td>1</td><td>Evergreen, medium</td><td>No bloom charted</td><td></td><td>AI · 0.85</td></tr><tr><td>Cedar Elm<i>Ulmus crassifolia</i><span class="bloom__note">cedar elm; yellow fall color</span></td><td>ULM CRA</td><td>14</td><td>Deciduous</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Pond Cypress<i>Taxodium ascendens</i><span class="bloom__note">deciduous conifer; rust fall color</span></td><td>TAX ASE</td><td>12</td><td>Deciduous</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Princeton American Elm<i>Ulmus americana &#x27;Princeton&#x27;</i><span class="bloom__note">&#x27;Princeton&#x27; American elm</span></td><td>ULM PRI</td><td>9</td><td>Deciduous</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Shumard Oak<i>Quercus shumardii</i><span class="bloom__note">red fall color</span></td><td>QUE SHU</td><td>11</td><td>Deciduous</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-rows-ornamental_tree"><h4>Ornamental trees</h4><div class="table-wrap"><table class="data-table bloom__rows"><thead><tr><th>Plant</th><th>Code</th><th>Qty</th><th>Foliage</th><th>Bloom window</th><th>Flower color</th><th>Status</th></tr></thead><tbody><tr><td>Texas Redbud<i>Cercis canadensis texensis</i><span class="bloom__note">Texas redbud; blooms on bare wood</span></td><td>CER TXA</td><td>5</td><td>Deciduous</td><td>Mar to Apr</td><td><i class="swatch" style="background:#c04a7d"></i>Magenta-pink</td><td>AI · 0.9</td></tr><tr><td>Natchez Crape Myrtle Multi-Trunk<i>Lagerstroemia indica x fauriei &#x27;Natchez&#x27;</i><span class="bloom__note">&#x27;Natchez&#x27;; smooth cinnamon bark</span></td><td>LAG WHI</td><td>10</td><td>Deciduous</td><td>Jun to Sep</td><td><i class="swatch" style="background:#e7dec6"></i>White</td><td>AI · 0.9</td></tr><tr><td>Yaupon Holly<i>Ilex vomitoria</i><span class="bloom__note">yaupon; translucent red berries on females</span></td><td>ILE VO2</td><td>4</td><td>Evergreen, medium</td><td>No bloom charted</td><td></td><td>AI · 0.85</td></tr><tr><td>Dura Heat® River Birch Field Grown<i>Betula nigra `BNMTF`</i><span class="bloom__note">exfoliating cinnamon bark is the winter interest</span></td><td>BET NIG</td><td>7</td><td>Deciduous</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Possumhaw<i>Ilex decidua</i><span class="bloom__note">possumhaw — red winter berries are the show</span></td><td>ILE DEC</td><td>12</td><td>Deciduous</td><td>No bloom charted</td><td></td><td>AI · 0.85</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-rows-shrub"><h4>Shrubs</h4><div class="table-wrap"><table class="data-table bloom__rows"><thead><tr><th>Plant</th><th>Code</th><th>Qty</th><th>Foliage</th><th>Bloom window</th><th>Flower color</th><th>Status</th></tr></thead><tbody><tr><td>Upright White Rosemary<i>Rosmarinus officinalis &#x27;Upright White&#x27;</i><span class="bloom__note">&#x27;Upright White&#x27;; winter-into-spring bloom (wraps the year)</span></td><td>ROS UPW</td><td>31</td><td>Evergreen, medium</td><td>Nov to Dec, Jan to Mar</td><td><i class="swatch" style="background:#cad5e3"></i>Pale blue-white</td><td>AI · 0.7</td></tr><tr><td>Oregon Grape<i>Mahonia aquifolium</i><span class="bloom__note">late-winter bloom, then powder-blue berries</span></td><td>MAH AQU</td><td>54</td><td>Evergreen, dark</td><td>Feb to Mar</td><td><i class="swatch" style="background:#e5c93e"></i>Bright yellow</td><td>AI · 0.75</td></tr><tr><td>Purple Daydream® Dwarf Loropetalum<i>Loropetalum chinense rubrum &#x27;PIILC-III&#x27;</i><span class="bloom__note">&#x27;Purple Daydream&#x27; - burgundy foliage year-round; scattered rebloom</span></td><td>LOR UNI</td><td>68</td><td>Evergreen, dark</td><td>Feb to Apr</td><td><i class="swatch" style="background:#d94f9e"></i>Vivid pink fringe</td><td>AI · 0.85</td></tr><tr><td>Chinese Fringe Flower<i>Loropetalum chinense</i><span class="bloom__note">REVIEW: charted as the green-leaf/white-fringe species (schedule &#x27;Chinese Fringe Flower&#x27;); the library&#x27;s LOR CHI remark describes a purple-leaf pink-flower form - confirm which was specified</span></td><td>LOR GRE</td><td>373</td><td>Evergreen, medium</td><td>Feb to Apr</td><td><i class="swatch" style="background:#e6dec7"></i>White fringe</td><td>AI · 0.6<b class="bloom__flag">review</b></td></tr><tr><td>Katrina® African Iris<i>Dietes x &#x27;Nola Alba&#x27;</i><span class="bloom__note">&#x27;Katrina&#x27; African iris; flushes after rains — protect in hard freezes</span></td><td>DIE NOL</td><td>186</td><td>Evergreen, medium</td><td>Apr to Oct</td><td><i class="swatch" style="background:#e4e3c8"></i>White iris</td><td>AI · 0.7</td></tr><tr><td>Chapel Hill Yellow Lantana<i>Lantana x &#x27;Chapel Hill Yellow&#x27;</i><span class="bloom__note">&#x27;Chapel Hill Yellow&#x27; - root-hardy in DFW, blooms to frost</span></td><td>LAN CH9</td><td>76</td><td>Herbaceous</td><td>May to Oct</td><td><i class="swatch" style="background:#ebc84c"></i>Golden yellow</td><td>AI · 0.85</td></tr><tr><td>Purple and Bloom Sage<i>Salvia guaranitica &#x27;Purple and Bloom&#x27;</i><span class="bloom__note">&#x27;Purple and Bloom&#x27;; hummingbird magnet, blooms to frost</span></td><td>SAL PBL</td><td>339</td><td>Herbaceous</td><td>May to Oct</td><td><i class="swatch" style="background:#4f5bb5"></i>Deep violet-blue</td><td>AI · 0.85</td></tr><tr><td>Turk&#x27;s Cap<i>Malvaviscus drummondii</i><span class="bloom__note">Turk&#x27;s cap; shade tolerant, blooms to frost</span></td><td>MAL DRU</td><td>135</td><td>Herbaceous</td><td>May to Nov</td><td><i class="swatch" style="background:#c53030"></i>Bright red</td><td>AI · 0.9</td></tr><tr><td>Little Lime® Panicle Hydrangea<i>Hydrangea paniculata &#x27;Jane&#x27;</i><span class="bloom__note">Little Lime panicle hydrangea - blooms on new wood</span></td><td>HYD J23</td><td>70</td><td>Deciduous</td><td>Jun to Sep</td><td><i class="swatch" style="background:#dfe4bd"></i>Lime-white aging pink</td><td>AI · 0.85</td></tr><tr><td>Japanese Fatsia<i>Fatsia japonica</i><span class="bloom__note">late-fall flower umbels in shade</span></td><td>FAT JPN</td><td>7</td><td>Evergreen, dark</td><td>Oct to Nov</td><td><i class="swatch" style="background:#e4e0c8"></i>Creamy white orbs</td><td>AI · 0.75</td></tr><tr><td>Leopard Plant<i>Farfugium japonicum</i><span class="bloom__note">leopard plant; bold shade foliage</span></td><td>FAR JAP</td><td>148</td><td>Evergreen, dark</td><td>Oct to Nov</td><td><i class="swatch" style="background:#e7c944"></i>Yellow daisies</td><td>AI · 0.85</td></tr><tr><td>Holly Fern<i>Cyrtomium falcatum</i><span class="bloom__note">holly fern; evergreen in zone 8 shade</span></td><td>CYR FAL</td><td>72</td><td>Evergreen, dark</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Holly Fern<i>Cyrtomium falcatum</i><span class="bloom__note">holly fern; evergreen in zone 8 shade</span></td><td>CYR FA2</td><td>65</td><td>Evergreen, dark</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Nellie R. Stevens Holly<i>Ilex x &#x27;Nellie R. Stevens&#x27;</i><span class="bloom__note">&#x27;Nellie R. Stevens&#x27;; heavy red winter berries</span></td><td>ILE NEL</td><td>27</td><td>Evergreen, dark</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Prostrate Plum Yew<i>Cephalotaxus harringtonia &#x27;Prostrata&#x27;</i><span class="bloom__note">prostrate plum yew; shade-tough</span></td><td>CEP PRO</td><td>43</td><td>Evergreen, dark</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Yew Podocarpus<i>Podocarpus macrophyllus</i><span class="bloom__note">yew podocarpus</span></td><td>POD MAC</td><td>25</td><td>Evergreen, dark</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Dwarf Southern Wax Myrtle<i>Myrica pusilla</i><span class="bloom__note">dwarf wax myrtle</span></td><td>MYR PUS</td><td>181</td><td>Evergreen, medium</td><td>No bloom charted</td><td></td><td>AI · 0.8</td></tr><tr><td>Dwarf Yaupon Holly<i>Ilex vomitoria &#x27;Nana&#x27;</i><span class="bloom__note">yaupon; translucent red berries on females</span></td><td>ILE NAN</td><td>260</td><td>Evergreen, medium</td><td>No bloom charted</td><td></td><td>AI · 0.85</td></tr><tr><td>Wintergreen Korean Boxwood<i>Buxus sinica insularis &#x27;Wintergreen&#x27;</i><span class="bloom__note">&#x27;Wintergreen&#x27; Korean boxwood</span></td><td>BUX WGN</td><td>97</td><td>Evergreen, medium</td><td>No bloom charted</td><td></td><td>AI · 0.9</td></tr><tr><td>Dwarf Palmetto<i>Sabal minor</i><span class="bloom__note">silver-green fans; flower spikes not showy</span></td><td>SAB MIN</td><td>202</td><td>Evergreen, light</td><td>No bloom charted</td><td></td><td>AI · 0.75</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-rows-groundcover"><h4>Groundcovers &amp; perennials</h4><div class="table-wrap"><table class="data-table bloom__rows"><thead><tr><th>Plant</th><th>Code</th><th>Qty</th><th>Foliage</th><th>Bloom window</th><th>Flower color</th><th>Status</th></tr></thead><tbody><tr><td>Catlin&#x27;s Giant Carpet Bugle<i>Ajuga reptans &#x27;Catlin&#x27;s Giant&#x27;</i><span class="bloom__note">&#x27;Catlin&#x27;s Giant&#x27;; bronze-purple foliage</span></td><td>AJU CAT</td><td>76</td><td>Semi-evergreen, dark</td><td>Apr to May</td><td><i class="swatch" style="background:#5f6fbf"></i>Blue spikes</td><td>AI · 0.85</td></tr><tr><td>Bushy Skullcap<i>Scutellaria wrightii</i><span class="bloom__note">bushy skullcap; native, heat-proof</span></td><td>SCU WRI</td><td>1031</td><td>Semi-evergreen, medium</td><td>May to Sep</td><td><i class="swatch" style="background:#7b68c8"></i>Violet-blue</td><td>AI · 0.75</td></tr><tr><td>Evergreen Giant Lilyturf<i>Liriope muscari &#x27;Evergreen Giant&#x27;</i><span class="bloom__note">&#x27;Evergreen Giant&#x27; lilyturf</span></td><td>LIR GIA</td><td>1727</td><td>Evergreen, medium</td><td>Jul to Aug</td><td><i class="swatch" style="background:#b493c9"></i>Pale lilac spikes</td><td>AI · 0.7</td></tr><tr><td>Japanese Pachysandra<i>Pachysandra terminalis</i><span class="bloom__note">shade groundcover; spring flower spikes inconspicuous</span></td><td>PAC TER</td><td>240</td><td>Evergreen, medium</td><td>No bloom charted</td><td></td><td>AI · 0.85</td></tr><tr><td>Purple-leaf Wintercreeper<i>Euonymus fortunei &#x27;Colorata&#x27;</i><span class="bloom__note">&#x27;Colorata&#x27;; foliage turns plum-purple in winter</span></td><td>EUO COL</td><td>1114</td><td>Evergreen, medium</td><td>No bloom charted</td><td></td><td>AI · 0.85</td></tr><tr><td>Creeping Jenny<i>Lysimachia nummularia</i><span class="bloom__note">creeping Jenny — chartreuse foliage is the show</span></td><td>LYS NUM</td><td>34</td><td>Semi-evergreen, light</td><td>No bloom charted</td><td></td><td>AI · 0.75</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-skipped"><h4>Left off the chart</h4><p class="outline__label">Schedule lines the tool did not chart, and why</p><ul class="limits outline__gaps"><li>SEA SAC: planting mix</li><li>PLN MX1: planting mix</li><li>PLN MX2: planting mix</li><li>PLN MX3: planting mix</li><li>PLN MX4: planting mix</li><li>IRI CRI: planting mix</li><li>ZOY PAL: sod/lawn</li></ul></section><section class="outline__sec" id="outline-status"><h4>Where the data stands</h4><dl class="outline__facts"><dt>Plants charted</dt><dd>37</dd><dt>With bloom or foliage data</dt><dd>37</dd><dt>Missing data</dt><dd>0</dd><dt>AI-researched</dt><dd>37</dd><dt>Validated by the office</dt><dd>0</dd><dt>Flagged for review</dt><dd>LOR GRE</dd><dt>Researched in this run</dt><dd>0</dd></dl></section></div>
+  </div>
+</article>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a plant schedule.</h2>
+      <p class="band__text">On a 30-minute call we'll chart it, and you can check the dates against what you know.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">37 / 37</span><span class="stat__label">species charted with data in the filmed run</span></div><div class="stat reveal"><span class="stat__num">12</span><span class="stat__label">months in the color strip, each weighted by what is actually in bloom</span></div>
+  
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/plant-imagery/">Plant Palette Imagery</a><span>Turns the plant list into the office&#x27;s preliminary plant palette sheets, one labeled photo per species.</span></li><li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a><span>Four illustrative color plans and a year-long GIF, painted from what each species looks like on that day.</span></li><li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a><span>Upload the finished planting plan and get a per-plant report of what will thrive and what will sulk.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/plant-imagery/">← Plant Palette Imagery</a><a class="pager__next" href="/tools/seasonal-plans/">Seasonal Color Plans →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

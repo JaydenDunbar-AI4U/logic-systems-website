@@ -1,0 +1,418 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1716" viewBox="0 0 1560 1716">
+<defs><linearGradient id="g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eae1c2" stop-opacity="0.22"/><stop offset="0.10" stop-color="#eae1c2" stop-opacity="1"/><stop offset="0.90" stop-color="#eae1c2" stop-opacity="1"/><stop offset="1" stop-color="#eae1c2" stop-opacity="0.22"/></linearGradient><linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9e0d0" stop-opacity="0.22"/><stop offset="0.10" stop-color="#d9e0d0" stop-opacity="1"/><stop offset="0.90" stop-color="#d9e0d0" stop-opacity="1"/><stop offset="1" stop-color="#d9e0d0" stop-opacity="0.22"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c04a7d" stop-opacity="0.22"/><stop offset="0.10" stop-color="#c04a7d" stop-opacity="1"/><stop offset="0.90" stop-color="#c04a7d" stop-opacity="1"/><stop offset="1" stop-color="#c04a7d" stop-opacity="0.22"/></linearGradient><linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e7dec6" stop-opacity="0.22"/><stop offset="0.10" stop-color="#e7dec6" stop-opacity="1"/><stop offset="0.90" stop-color="#e7dec6" stop-opacity="1"/><stop offset="1" stop-color="#e7dec6" stop-opacity="0.22"/></linearGradient><linearGradient id="g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cad5e3" stop-opacity="0.22"/><stop offset="0.10" stop-color="#cad5e3" stop-opacity="1"/><stop offset="0.90" stop-color="#cad5e3" stop-opacity="1"/><stop offset="1" stop-color="#cad5e3" stop-opacity="1"/></linearGradient><linearGradient id="g5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cad5e3" stop-opacity="1"/><stop offset="0.10" stop-color="#cad5e3" stop-opacity="1"/><stop offset="0.90" stop-color="#cad5e3" stop-opacity="1"/><stop offset="1" stop-color="#cad5e3" stop-opacity="0.22"/></linearGradient><linearGradient id="g6" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e5c93e" stop-opacity="0.22"/><stop offset="0.10" stop-color="#e5c93e" stop-opacity="1"/><stop offset="0.90" stop-color="#e5c93e" stop-opacity="1"/><stop offset="1" stop-color="#e5c93e" stop-opacity="0.22"/></linearGradient><linearGradient id="g7" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d94f9e" stop-opacity="0.22"/><stop offset="0.10" stop-color="#d94f9e" stop-opacity="1"/><stop offset="0.90" stop-color="#d94f9e" stop-opacity="1"/><stop offset="1" stop-color="#d94f9e" stop-opacity="0.22"/></linearGradient><linearGradient id="g8" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6dec7" stop-opacity="0.22"/><stop offset="0.10" stop-color="#e6dec7" stop-opacity="1"/><stop offset="0.90" stop-color="#e6dec7" stop-opacity="1"/><stop offset="1" stop-color="#e6dec7" stop-opacity="0.22"/></linearGradient><linearGradient id="g9" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e4e3c8" stop-opacity="0.22"/><stop offset="0.10" stop-color="#e4e3c8" stop-opacity="1"/><stop offset="0.90" stop-color="#e4e3c8" stop-opacity="1"/><stop offset="1" stop-color="#e4e3c8" stop-opacity="0.22"/></linearGradient><linearGradient id="g10" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ebc84c" stop-opacity="0.22"/><stop offset="0.10" stop-color="#ebc84c" stop-opacity="1"/><stop offset="0.90" stop-color="#ebc84c" stop-opacity="1"/><stop offset="1" stop-color="#ebc84c" stop-opacity="0.22"/></linearGradient><linearGradient id="g11" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f5bb5" stop-opacity="0.22"/><stop offset="0.10" stop-color="#4f5bb5" stop-opacity="1"/><stop offset="0.90" stop-color="#4f5bb5" stop-opacity="1"/><stop offset="1" stop-color="#4f5bb5" stop-opacity="0.22"/></linearGradient><linearGradient id="g12" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c53030" stop-opacity="0.22"/><stop offset="0.10" stop-color="#c53030" stop-opacity="1"/><stop offset="0.90" stop-color="#c53030" stop-opacity="1"/><stop offset="1" stop-color="#c53030" stop-opacity="0.22"/></linearGradient><linearGradient id="g13" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe4bd" stop-opacity="0.22"/><stop offset="0.10" stop-color="#dfe4bd" stop-opacity="1"/><stop offset="0.90" stop-color="#dfe4bd" stop-opacity="1"/><stop offset="1" stop-color="#dfe4bd" stop-opacity="0.22"/></linearGradient><linearGradient id="g14" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e4e0c8" stop-opacity="0.22"/><stop offset="0.10" stop-color="#e4e0c8" stop-opacity="1"/><stop offset="0.90" stop-color="#e4e0c8" stop-opacity="1"/><stop offset="1" stop-color="#e4e0c8" stop-opacity="0.22"/></linearGradient><linearGradient id="g15" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e7c944" stop-opacity="0.22"/><stop offset="0.10" stop-color="#e7c944" stop-opacity="1"/><stop offset="0.90" stop-color="#e7c944" stop-opacity="1"/><stop offset="1" stop-color="#e7c944" stop-opacity="0.22"/></linearGradient><linearGradient id="g16" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5f6fbf" stop-opacity="0.22"/><stop offset="0.10" stop-color="#5f6fbf" stop-opacity="1"/><stop offset="0.90" stop-color="#5f6fbf" stop-opacity="1"/><stop offset="1" stop-color="#5f6fbf" stop-opacity="0.22"/></linearGradient><linearGradient id="g17" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b68c8" stop-opacity="0.22"/><stop offset="0.10" stop-color="#7b68c8" stop-opacity="1"/><stop offset="0.90" stop-color="#7b68c8" stop-opacity="1"/><stop offset="1" stop-color="#7b68c8" stop-opacity="0.22"/></linearGradient><linearGradient id="g18" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b493c9" stop-opacity="0.22"/><stop offset="0.10" stop-color="#b493c9" stop-opacity="1"/><stop offset="0.90" stop-color="#b493c9" stop-opacity="1"/><stop offset="1" stop-color="#b493c9" stop-opacity="0.22"/></linearGradient><linearGradient id="g19" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d16ba5" stop-opacity="0.22"/><stop offset="0.10" stop-color="#d16ba5" stop-opacity="1"/><stop offset="0.90" stop-color="#d16ba5" stop-opacity="1"/><stop offset="1" stop-color="#d16ba5" stop-opacity="0.22"/></linearGradient></defs>
+<rect x="0.0" y="0.0" width="1560.0" height="1716.0" fill="#ffffff"/>
+<text x="30.0" y="40.0" font-size="26" fill="#1e293b" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:3px">SEASONAL INTEREST</text>
+<text x="30.0" y="66.0" font-size="13" fill="#64748b" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Bloom periods &amp; foliage color across the year</text>
+<text x="1530.0" y="40.0" font-size="16" fill="#334155" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">SLR Legacy Park at JCPenney</text>
+<text x="1530.0" y="62.0" font-size="12" fill="#64748b" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">GJ24073  ·  37 plants  ·  peak bloom: July</text>
+<line x1="30.0" y1="82.0" x2="1530.0" y2="82.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30.0" y="128.0" font-size="15" fill="#334155" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:1.2px">GARDEN COLOR</text>
+<text x="30.0" y="148.0" font-size="15" fill="#334155" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:1.2px">BY MONTH</text>
+<text x="30.0" y="168.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Each column stacks the flower colors</text>
+<text x="30.0" y="182.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">showing that month — band height =</text>
+<text x="30.0" y="196.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">share of the planting (by quantity).</text>
+<text x="30.0" y="210.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Green base = the evergreen structure.</text>
+<rect x="362.0" y="102.0" width="93.5" height="81.0" fill="#cad5e3" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="362.0" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="386.1" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="449.7" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="459.5" y="102.0" width="93.5" height="38.1" fill="#e6dec7" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="459.5" y="141.1" width="93.5" height="15.7" fill="#d94f9e" rx="1.5"/>
+<rect x="459.5" y="157.8" width="93.5" height="13.9" fill="#e5c93e" rx="1.5"/>
+<rect x="459.5" y="172.7" width="93.5" height="10.3" fill="#cad5e3" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="459.5" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="483.6" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="547.2" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="557.0" y="102.0" width="93.5" height="3.3" fill="#c04a7d" rx="1.5"/>
+<rect x="557.0" y="106.3" width="93.5" height="36.1" fill="#e6dec7" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="557.0" y="143.4" width="93.5" height="14.8" fill="#d94f9e" rx="1.5"/>
+<rect x="557.0" y="159.2" width="93.5" height="13.1" fill="#e5c93e" rx="1.5"/>
+<rect x="557.0" y="173.3" width="93.5" height="9.7" fill="#cad5e3" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="557.0" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="581.1" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="644.7" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="654.5" y="102.0" width="93.5" height="2.5" fill="#c04a7d" rx="1.5"/>
+<rect x="654.5" y="105.5" width="93.5" height="20.4" fill="#e4e3c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="654.5" y="127.0" width="93.5" height="29.4" fill="#e6dec7" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="654.5" y="157.3" width="93.5" height="12.0" fill="#d94f9e" rx="1.5"/>
+<rect x="654.5" y="170.3" width="93.5" height="12.7" fill="#5f6fbf" rx="1.5"/>
+<rect x="654.5" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="678.6" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="742.2" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="752.0" y="102.0" width="93.5" height="1.7" fill="#eae1c2" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="752.0" y="104.7" width="93.5" height="6.4" fill="#ebc84c" rx="1.5"/>
+<rect x="752.0" y="112.1" width="93.5" height="8.9" fill="#c53030" rx="1.5"/>
+<rect x="752.0" y="122.0" width="93.5" height="14.7" fill="#4f5bb5" rx="1.5"/>
+<rect x="752.0" y="137.7" width="93.5" height="10.6" fill="#e4e3c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="752.0" y="149.3" width="93.5" height="6.4" fill="#5f6fbf" rx="1.5"/>
+<rect x="752.0" y="156.7" width="93.5" height="26.3" fill="#7b68c8" rx="1.5"/>
+<rect x="752.0" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="776.1" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="839.7" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="849.5" y="102.0" width="93.5" height="1.6" fill="#eae1c2" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="849.5" y="104.6" width="93.5" height="1.6" fill="#e7dec6" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="849.5" y="107.2" width="93.5" height="5.9" fill="#dfe4bd" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="849.5" y="114.1" width="93.5" height="6.2" fill="#ebc84c" rx="1.5"/>
+<rect x="849.5" y="121.4" width="93.5" height="8.6" fill="#c53030" rx="1.5"/>
+<rect x="849.5" y="131.0" width="93.5" height="14.2" fill="#4f5bb5" rx="1.5"/>
+<rect x="849.5" y="146.2" width="93.5" height="10.3" fill="#e4e3c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="849.5" y="157.5" width="93.5" height="25.5" fill="#7b68c8" rx="1.5"/>
+<rect x="849.5" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="873.6" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="937.2" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="947.0" y="102.0" width="93.5" height="0.8" fill="#eae1c2" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="947.0" y="103.8" width="93.5" height="0.8" fill="#e7dec6" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="947.0" y="105.7" width="93.5" height="3.9" fill="#dfe4bd" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="947.0" y="110.6" width="93.5" height="4.1" fill="#ebc84c" rx="1.5"/>
+<rect x="947.0" y="115.6" width="93.5" height="5.8" fill="#c53030" rx="1.5"/>
+<rect x="947.0" y="122.4" width="93.5" height="9.7" fill="#4f5bb5" rx="1.5"/>
+<rect x="947.0" y="133.1" width="93.5" height="6.9" fill="#e4e3c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="947.0" y="141.1" width="93.5" height="23.2" fill="#b493c9" rx="1.5"/>
+<rect x="947.0" y="165.3" width="93.5" height="17.7" fill="#7b68c8" rx="1.5"/>
+<rect x="947.0" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="971.1" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="1034.7" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="1044.5" y="102.0" width="93.5" height="0.9" fill="#e7dec6" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1044.5" y="103.9" width="93.5" height="4.0" fill="#dfe4bd" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1044.5" y="108.9" width="93.5" height="4.2" fill="#ebc84c" rx="1.5"/>
+<rect x="1044.5" y="114.1" width="93.5" height="5.9" fill="#c53030" rx="1.5"/>
+<rect x="1044.5" y="121.0" width="93.5" height="10.0" fill="#4f5bb5" rx="1.5"/>
+<rect x="1044.5" y="132.0" width="93.5" height="7.1" fill="#e4e3c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1044.5" y="140.1" width="93.5" height="23.8" fill="#b493c9" rx="1.5"/>
+<rect x="1044.5" y="164.9" width="93.5" height="18.1" fill="#7b68c8" rx="1.5"/>
+<rect x="1044.5" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="1068.6" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="1132.2" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="1142.0" y="102.0" width="93.5" height="1.7" fill="#e7dec6" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1142.0" y="104.7" width="93.5" height="6.1" fill="#dfe4bd" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1142.0" y="111.8" width="93.5" height="6.4" fill="#ebc84c" rx="1.5"/>
+<rect x="1142.0" y="119.3" width="93.5" height="8.9" fill="#c53030" rx="1.5"/>
+<rect x="1142.0" y="129.2" width="93.5" height="14.7" fill="#4f5bb5" rx="1.5"/>
+<rect x="1142.0" y="144.9" width="93.5" height="10.6" fill="#e4e3c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1142.0" y="156.6" width="93.5" height="26.4" fill="#7b68c8" rx="1.5"/>
+<rect x="1142.0" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="1166.1" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="1229.7" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="1239.5" y="102.0" width="93.5" height="9.6" fill="#ebc84c" rx="1.5"/>
+<rect x="1239.5" y="112.6" width="93.5" height="13.2" fill="#c53030" rx="1.5"/>
+<rect x="1239.5" y="126.8" width="93.5" height="21.5" fill="#4f5bb5" rx="1.5"/>
+<rect x="1239.5" y="149.3" width="93.5" height="15.6" fill="#e4e3c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1239.5" y="165.9" width="93.5" height="13.8" fill="#e7c944" rx="1.5"/>
+<rect x="1239.5" y="180.8" width="93.5" height="2.2" fill="#e4e0c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1239.5" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="1263.6" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="1327.2" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="1337.0" y="102.0" width="93.5" height="28.8" fill="#c53030" rx="1.5"/>
+<rect x="1337.0" y="131.8" width="93.5" height="30.2" fill="#e7c944" rx="1.5"/>
+<rect x="1337.0" y="163.0" width="93.5" height="5.8" fill="#e4e0c8" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1337.0" y="169.7" width="93.5" height="13.3" fill="#cad5e3" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1337.0" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="1361.1" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="1424.7" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<rect x="1434.5" y="102.0" width="93.5" height="81.0" fill="#cad5e3" rx="1.5" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="1434.5" y="186.0" width="23.6" height="20.0" fill="#3f6b3a" rx="1.5"/>
+<rect x="1458.6" y="186.0" width="63.0" height="20.0" fill="#74a35c" rx="1.5"/>
+<rect x="1522.2" y="186.0" width="5.3" height="20.0" fill="#b3c98a" rx="1.5"/>
+<text x="408.8" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">JAN</text>
+<text x="506.2" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">FEB</text>
+<text x="603.8" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MAR</text>
+<text x="701.2" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">APR</text>
+<text x="798.8" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MAY</text>
+<text x="896.2" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">JUN</text>
+<text x="993.8" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">JUL</text>
+<text x="1091.2" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">AUG</text>
+<text x="1188.8" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">SEP</text>
+<text x="1286.2" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">OCT</text>
+<text x="1383.8" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">NOV</text>
+<text x="1481.2" y="222.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">DEC</text>
+<rect x="457.5" y="232.0" width="97.5" height="1362.0" fill="#0f172a" opacity="0.022"/>
+<rect x="652.5" y="232.0" width="97.5" height="1362.0" fill="#0f172a" opacity="0.022"/>
+<rect x="847.5" y="232.0" width="97.5" height="1362.0" fill="#0f172a" opacity="0.022"/>
+<rect x="1042.5" y="232.0" width="97.5" height="1362.0" fill="#0f172a" opacity="0.022"/>
+<rect x="1237.5" y="232.0" width="97.5" height="1362.0" fill="#0f172a" opacity="0.022"/>
+<rect x="1432.5" y="232.0" width="97.5" height="1362.0" fill="#0f172a" opacity="0.022"/>
+<line x1="360.0" y1="232.0" x2="360.0" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="457.5" y1="232.0" x2="457.5" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="555.0" y1="232.0" x2="555.0" y2="1594.0" stroke="#d3dce6" stroke-width="1"/>
+<line x1="652.5" y1="232.0" x2="652.5" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="750.0" y1="232.0" x2="750.0" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="847.5" y1="232.0" x2="847.5" y2="1594.0" stroke="#d3dce6" stroke-width="1"/>
+<line x1="945.0" y1="232.0" x2="945.0" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="1042.5" y1="232.0" x2="1042.5" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="1140.0" y1="232.0" x2="1140.0" y2="1594.0" stroke="#d3dce6" stroke-width="1"/>
+<line x1="1237.5" y1="232.0" x2="1237.5" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="1335.0" y1="232.0" x2="1335.0" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<line x1="1432.5" y1="232.0" x2="1432.5" y2="1594.0" stroke="#d3dce6" stroke-width="1"/>
+<line x1="1530.0" y1="232.0" x2="1530.0" y2="1594.0" stroke="#eaeff5" stroke-width="1"/>
+<rect x="30.0" y="235.0" width="1500.0" height="20.0" fill="#f4f6f9" rx="4"/>
+<text x="40.0" y="249.0" font-size="10.5" fill="#64748b" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:1.5px">CANOPY TREES</text>
+<line x1="30.0" y1="292.0" x2="1530.0" y2="292.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="273.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Claudia Wannamaker Mag…  (10)</text>
+<text x="30.0" y="287.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Magnolia grandiflora `Claudia Wannamaker`</text>
+<rect x="291.2" y="267.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="278.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MAG CLA</text>
+<rect x="362.5" y="270.0" width="1165.0" height="10.0" rx="5.0" fill="#4f8349"/>
+<rect x="752.5" y="266.0" width="287.5" height="18.0" rx="9.0" fill="url(#g0)" stroke="#cbd5e1" stroke-width="0.75"/>
+<line x1="30.0" y1="326.0" x2="1530.0" y2="326.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="307.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Southern Live Oak</text>
+<text x="30.0" y="321.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Quercus virginiana</text>
+<rect x="291.2" y="301.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="312.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">QUE VSP</text>
+<rect x="362.5" y="304.0" width="1165.0" height="10.0" rx="5.0" fill="#5d8551"/>
+<line x1="30.0" y1="360.0" x2="1530.0" y2="360.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="341.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Cedar Elm  (14)</text>
+<text x="30.0" y="355.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Ulmus crassifolia</text>
+<rect x="291.2" y="335.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="346.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">ULM CRA</text>
+<rect x="557.5" y="339.0" width="872.5" height="8.0" rx="4.0" fill="url(#g1)"/>
+<line x1="30.0" y1="394.0" x2="1530.0" y2="394.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="375.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Pond Cypress  (12)</text>
+<text x="30.0" y="389.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Taxodium ascendens</text>
+<rect x="291.2" y="369.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="380.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">TAX ASE</text>
+<rect x="557.5" y="373.0" width="872.5" height="8.0" rx="4.0" fill="url(#g1)"/>
+<line x1="30.0" y1="428.0" x2="1530.0" y2="428.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="409.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Princeton American Elm  (9)</text>
+<text x="30.0" y="423.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Ulmus americana &#x27;Princeton&#x27;</text>
+<rect x="291.2" y="403.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="414.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">ULM PRI</text>
+<rect x="557.5" y="407.0" width="872.5" height="8.0" rx="4.0" fill="url(#g1)"/>
+<line x1="30.0" y1="462.0" x2="1530.0" y2="462.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="443.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Shumard Oak  (11)</text>
+<text x="30.0" y="457.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Quercus shumardii</text>
+<rect x="291.2" y="437.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="448.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">QUE SHU</text>
+<rect x="557.5" y="441.0" width="872.5" height="8.0" rx="4.0" fill="url(#g1)"/>
+<rect x="30.0" y="465.0" width="1500.0" height="20.0" fill="#f4f6f9" rx="4"/>
+<text x="40.0" y="479.0" font-size="10.5" fill="#64748b" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:1.5px">ORNAMENTAL TREES</text>
+<line x1="30.0" y1="522.0" x2="1530.0" y2="522.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="503.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Texas Redbud  (5)</text>
+<text x="30.0" y="517.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Cercis canadensis texensis</text>
+<rect x="291.2" y="497.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="508.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">CER TXA</text>
+<rect x="557.5" y="496.0" width="190.0" height="18.0" rx="9.0" fill="url(#g2)"/>
+<line x1="30.0" y1="556.0" x2="1530.0" y2="556.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="537.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Natchez Crape Myrtle M…  (10)</text>
+<text x="30.0" y="551.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Lagerstroemia indica x fauriei &#x27;Natchez&#x27;</text>
+<rect x="291.2" y="531.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="542.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">LAG WHI</text>
+<rect x="850.0" y="530.0" width="385.0" height="18.0" rx="9.0" fill="url(#g3)" stroke="#cbd5e1" stroke-width="0.75"/>
+<line x1="30.0" y1="590.0" x2="1530.0" y2="590.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="571.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Yaupon Holly  (4)</text>
+<text x="30.0" y="585.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Ilex vomitoria</text>
+<rect x="291.2" y="565.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="576.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">ILE VO2</text>
+<rect x="362.5" y="568.0" width="1165.0" height="10.0" rx="5.0" fill="#6b8f5e"/>
+<line x1="30.0" y1="624.0" x2="1530.0" y2="624.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="605.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Dura Heat® River Birch…  (7)</text>
+<text x="30.0" y="619.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Betula nigra `BNMTF`</text>
+<rect x="291.2" y="599.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="610.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">BET NIG</text>
+<rect x="557.5" y="603.0" width="872.5" height="8.0" rx="4.0" fill="url(#g1)"/>
+<line x1="30.0" y1="658.0" x2="1530.0" y2="658.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="639.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Possumhaw  (12)</text>
+<text x="30.0" y="653.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Ilex decidua</text>
+<rect x="291.2" y="633.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="644.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">ILE DEC</text>
+<rect x="557.5" y="637.0" width="872.5" height="8.0" rx="4.0" fill="url(#g1)"/>
+<rect x="30.0" y="661.0" width="1500.0" height="20.0" fill="#f4f6f9" rx="4"/>
+<text x="40.0" y="675.0" font-size="10.5" fill="#64748b" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:1.5px">SHRUBS</text>
+<line x1="30.0" y1="718.0" x2="1530.0" y2="718.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="699.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Upright White Rosemary  (31)</text>
+<text x="30.0" y="713.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Rosmarinus officinalis &#x27;Upright White&#x27;</text>
+<rect x="291.2" y="693.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="704.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">ROS UPW</text>
+<rect x="362.5" y="696.0" width="1165.0" height="10.0" rx="5.0" fill="#7d9474"/>
+<rect x="1337.5" y="692.0" width="190.0" height="18.0" rx="9.0" fill="url(#g4)" stroke="#cbd5e1" stroke-width="0.75"/>
+<rect x="362.5" y="692.0" width="287.5" height="18.0" rx="9.0" fill="url(#g5)" stroke="#cbd5e1" stroke-width="0.75"/>
+<line x1="30.0" y1="752.0" x2="1530.0" y2="752.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="733.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Oregon Grape  (54)</text>
+<text x="30.0" y="747.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Mahonia aquifolium</text>
+<rect x="291.2" y="727.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="738.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MAH AQU</text>
+<rect x="362.5" y="730.0" width="1165.0" height="10.0" rx="5.0" fill="#4f7d57"/>
+<rect x="460.0" y="726.0" width="190.0" height="18.0" rx="9.0" fill="url(#g6)"/>
+<line x1="30.0" y1="786.0" x2="1530.0" y2="786.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="767.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Purple Daydream® Dwarf…  (68)</text>
+<text x="30.0" y="781.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Loropetalum chinense rubrum &#x27;PIILC-III&#x27;</text>
+<rect x="291.2" y="761.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="772.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">LOR UNI</text>
+<rect x="362.5" y="764.0" width="1165.0" height="10.0" rx="5.0" fill="#74586a"/>
+<rect x="460.0" y="760.0" width="287.5" height="18.0" rx="9.0" fill="url(#g7)"/>
+<line x1="30.0" y1="820.0" x2="1530.0" y2="820.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="801.0" font-size="12.5" fill="#334155" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Chinese Fringe Flower  (373)</text>
+<text x="30.0" y="815.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Loropetalum chinense</text>
+<rect x="291.2" y="795.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="806.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">LOR GRE</text>
+<circle cx="276.4" cy="803.0" r="3" fill="#f59e0b"/>
+<rect x="362.5" y="798.0" width="1165.0" height="10.0" rx="5.0" fill="#5d8551"/>
+<rect x="460.0" y="794.0" width="287.5" height="18.0" rx="9.0" fill="url(#g8)" stroke="#cbd5e1" stroke-width="0.75"/>
+<line x1="30.0" y1="854.0" x2="1530.0" y2="854.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="835.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Katrina® African Iris  (186)</text>
+<text x="30.0" y="849.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Dietes x &#x27;Nola Alba&#x27;</text>
+<rect x="291.2" y="829.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="840.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">DIE NOL</text>
+<rect x="362.5" y="832.0" width="1165.0" height="10.0" rx="5.0" fill="#6f9a58"/>
+<rect x="655.0" y="828.0" width="677.5" height="18.0" rx="9.0" fill="url(#g9)" stroke="#cbd5e1" stroke-width="0.75"/>
+<line x1="30.0" y1="888.0" x2="1530.0" y2="888.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="869.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Chapel Hill Yellow Lan…  (76)</text>
+<text x="30.0" y="883.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Lantana x &#x27;Chapel Hill Yellow&#x27;</text>
+<rect x="291.2" y="863.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="874.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">LAN CH9</text>
+<rect x="752.5" y="862.0" width="580.0" height="18.0" rx="9.0" fill="url(#g10)"/>
+<line x1="30.0" y1="922.0" x2="1530.0" y2="922.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="903.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Purple and Bloom Sage  (339)</text>
+<text x="30.0" y="917.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Salvia guaranitica &#x27;Purple and Bloom&#x27;</text>
+<rect x="291.2" y="897.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="908.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">SAL PBL</text>
+<rect x="752.5" y="896.0" width="580.0" height="18.0" rx="9.0" fill="url(#g11)"/>
+<line x1="30.0" y1="956.0" x2="1530.0" y2="956.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="937.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Turk&#x27;s Cap  (135)</text>
+<text x="30.0" y="951.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Malvaviscus drummondii</text>
+<rect x="291.2" y="931.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="942.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MAL DRU</text>
+<rect x="752.5" y="930.0" width="677.5" height="18.0" rx="9.0" fill="url(#g12)"/>
+<line x1="30.0" y1="990.0" x2="1530.0" y2="990.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="971.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Little Lime® Panicle H…  (70)</text>
+<text x="30.0" y="985.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Hydrangea paniculata &#x27;Jane&#x27;</text>
+<rect x="291.2" y="965.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="976.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">HYD J23</text>
+<rect x="850.0" y="964.0" width="385.0" height="18.0" rx="9.0" fill="url(#g13)" stroke="#cbd5e1" stroke-width="0.75"/>
+<line x1="30.0" y1="1024.0" x2="1530.0" y2="1024.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1005.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Japanese Fatsia  (7)</text>
+<text x="30.0" y="1019.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Fatsia japonica</text>
+<rect x="291.2" y="999.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1010.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">FAT JPN</text>
+<rect x="362.5" y="1002.0" width="1165.0" height="10.0" rx="5.0" fill="#4a8251"/>
+<rect x="1240.0" y="998.0" width="190.0" height="18.0" rx="9.0" fill="url(#g14)" stroke="#cbd5e1" stroke-width="0.75"/>
+<line x1="30.0" y1="1058.0" x2="1530.0" y2="1058.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1039.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Leopard Plant  (148)</text>
+<text x="30.0" y="1053.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Farfugium japonicum</text>
+<rect x="291.2" y="1033.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1044.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">FAR JAP</text>
+<rect x="362.5" y="1036.0" width="1165.0" height="10.0" rx="5.0" fill="#44884c"/>
+<rect x="1240.0" y="1032.0" width="190.0" height="18.0" rx="9.0" fill="url(#g15)"/>
+<line x1="30.0" y1="1092.0" x2="1530.0" y2="1092.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1073.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Holly Fern  (72)</text>
+<text x="30.0" y="1087.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Cyrtomium falcatum</text>
+<rect x="291.2" y="1067.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1078.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">CYR FAL</text>
+<rect x="362.5" y="1070.0" width="1165.0" height="10.0" rx="5.0" fill="#557d4f"/>
+<line x1="30.0" y1="1126.0" x2="1530.0" y2="1126.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1107.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Holly Fern  (65)</text>
+<text x="30.0" y="1121.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Cyrtomium falcatum</text>
+<rect x="291.2" y="1101.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1112.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">CYR FA2</text>
+<rect x="362.5" y="1104.0" width="1165.0" height="10.0" rx="5.0" fill="#557d4f"/>
+<line x1="30.0" y1="1160.0" x2="1530.0" y2="1160.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1141.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Nellie R. Stevens Holly  (27)</text>
+<text x="30.0" y="1155.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Ilex x &#x27;Nellie R. Stevens&#x27;</text>
+<rect x="291.2" y="1135.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1146.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">ILE NEL</text>
+<rect x="362.5" y="1138.0" width="1165.0" height="10.0" rx="5.0" fill="#4a8251"/>
+<line x1="30.0" y1="1194.0" x2="1530.0" y2="1194.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1175.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Prostrate Plum Yew  (43)</text>
+<text x="30.0" y="1189.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Cephalotaxus harringtonia &#x27;Prostrata&#x27;</text>
+<rect x="291.2" y="1169.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1180.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">CEP PRO</text>
+<rect x="362.5" y="1172.0" width="1165.0" height="10.0" rx="5.0" fill="#557d4f"/>
+<line x1="30.0" y1="1228.0" x2="1530.0" y2="1228.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1209.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Yew Podocarpus  (25)</text>
+<text x="30.0" y="1223.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Podocarpus macrophyllus</text>
+<rect x="291.2" y="1203.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1214.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">POD MAC</text>
+<rect x="362.5" y="1206.0" width="1165.0" height="10.0" rx="5.0" fill="#4d8547"/>
+<line x1="30.0" y1="1262.0" x2="1530.0" y2="1262.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1243.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Dwarf Southern Wax My…  (181)</text>
+<text x="30.0" y="1257.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Myrica pusilla</text>
+<rect x="291.2" y="1237.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1248.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MYR PUS</text>
+<rect x="362.5" y="1240.0" width="1165.0" height="10.0" rx="5.0" fill="#74a35c"/>
+<line x1="30.0" y1="1296.0" x2="1530.0" y2="1296.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1277.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Dwarf Yaupon Holly  (260)</text>
+<text x="30.0" y="1291.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Ilex vomitoria &#x27;Nana&#x27;</text>
+<rect x="291.2" y="1271.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1282.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">ILE NAN</text>
+<rect x="362.5" y="1274.0" width="1165.0" height="10.0" rx="5.0" fill="#6b8f5e"/>
+<line x1="30.0" y1="1330.0" x2="1530.0" y2="1330.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1311.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Wintergreen Korean Box…  (97)</text>
+<text x="30.0" y="1325.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Buxus sinica insularis &#x27;Wintergreen&#x27;</text>
+<rect x="291.2" y="1305.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1316.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">BUX WGN</text>
+<rect x="362.5" y="1308.0" width="1165.0" height="10.0" rx="5.0" fill="#74a35c"/>
+<line x1="30.0" y1="1364.0" x2="1530.0" y2="1364.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1345.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Dwarf Palmetto  (202)</text>
+<text x="30.0" y="1359.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Sabal minor</text>
+<rect x="291.2" y="1339.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1350.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">SAB MIN</text>
+<rect x="362.5" y="1342.0" width="1165.0" height="10.0" rx="5.0" fill="#9fb98a"/>
+<rect x="30.0" y="1367.0" width="1500.0" height="20.0" fill="#f4f6f9" rx="4"/>
+<text x="40.0" y="1381.0" font-size="10.5" fill="#64748b" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:1.5px">GROUNDCOVERS &amp; PERENNIALS</text>
+<line x1="30.0" y1="1424.0" x2="1530.0" y2="1424.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1405.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Catlin&#x27;s Giant Carpet…  (76)</text>
+<text x="30.0" y="1419.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Ajuga reptans &#x27;Catlin&#x27;s Giant&#x27;</text>
+<rect x="291.2" y="1399.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1410.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">AJU CAT</text>
+<rect x="362.5" y="1402.0" width="1165.0" height="10.0" rx="5.0" fill="#6d5f65" opacity="0.55"/>
+<rect x="655.0" y="1398.0" width="190.0" height="18.0" rx="9.0" fill="url(#g16)"/>
+<line x1="30.0" y1="1458.0" x2="1530.0" y2="1458.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1439.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Bushy Skullcap  (1031)</text>
+<text x="30.0" y="1453.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Scutellaria wrightii</text>
+<rect x="291.2" y="1433.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1444.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">SCU WRI</text>
+<rect x="362.5" y="1436.0" width="1165.0" height="10.0" rx="5.0" fill="#8aa07a" opacity="0.55"/>
+<rect x="752.5" y="1432.0" width="482.5" height="18.0" rx="9.0" fill="url(#g17)"/>
+<line x1="30.0" y1="1492.0" x2="1530.0" y2="1492.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1473.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Evergreen Giant Lily…  (1727)</text>
+<text x="30.0" y="1487.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Liriope muscari &#x27;Evergreen Giant&#x27;</text>
+<rect x="291.2" y="1467.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1478.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">LIR GIA</text>
+<rect x="362.5" y="1470.0" width="1165.0" height="10.0" rx="5.0" fill="#5f8f52"/>
+<rect x="947.5" y="1466.0" width="190.0" height="18.0" rx="9.0" fill="url(#g18)"/>
+<line x1="30.0" y1="1526.0" x2="1530.0" y2="1526.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1507.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Japanese Pachysandra  (240)</text>
+<text x="30.0" y="1521.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Pachysandra terminalis</text>
+<rect x="291.2" y="1501.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1512.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">PAC TER</text>
+<rect x="362.5" y="1504.0" width="1165.0" height="10.0" rx="5.0" fill="#6f9a58"/>
+<line x1="30.0" y1="1560.0" x2="1530.0" y2="1560.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1541.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Purple-leaf Wintercr…  (1114)</text>
+<text x="30.0" y="1555.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Euonymus fortunei &#x27;Colorata&#x27;</text>
+<rect x="291.2" y="1535.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1546.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">EUO COL</text>
+<rect x="362.5" y="1538.0" width="1165.0" height="10.0" rx="5.0" fill="#67955b"/>
+<line x1="30.0" y1="1594.0" x2="1530.0" y2="1594.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1575.0" font-size="12.5" fill="#0f172a" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600">Creeping Jenny  (34)</text>
+<text x="30.0" y="1589.0" font-size="10" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-style:italic">Lysimachia nummularia</text>
+<rect x="291.2" y="1569.0" width="54.8" height="16" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.75"/>
+<text x="318.6" y="1580.5" font-size="9" fill="#64748b" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">LYS NUM</text>
+<rect x="362.5" y="1572.0" width="1165.0" height="10.0" rx="5.0" fill="#c4cf7a" opacity="0.55"/>
+<text x="408.8" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">JAN</text>
+<text x="506.2" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">FEB</text>
+<text x="603.8" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MAR</text>
+<text x="701.2" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">APR</text>
+<text x="798.8" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">MAY</text>
+<text x="896.2" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">JUN</text>
+<text x="993.8" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">JUL</text>
+<text x="1091.2" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">AUG</text>
+<text x="1188.8" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">SEP</text>
+<text x="1286.2" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">OCT</text>
+<text x="1383.8" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">NOV</text>
+<text x="1481.2" y="1612.0" font-size="10.5" fill="#94a3b8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="font-weight:600;letter-spacing:0.5px">DEC</text>
+<line x1="30.0" y1="1624.0" x2="1530.0" y2="1624.0" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="30.0" y="1644.0" width="38.0" height="12.0" rx="6.0" fill="url(#g19)"/>
+<text x="76.0" y="1653.0" font-size="10.5" fill="#475569" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Bloom window — bar color = flower color</text>
+<rect x="320.0" y="1645.0" width="12.0" height="10.0" rx="5.0" fill="#b3c98a"/>
+<rect x="333.0" y="1645.0" width="12.0" height="10.0" rx="5.0" fill="#74a35c"/>
+<rect x="346.0" y="1645.0" width="12.0" height="10.0" rx="5.0" fill="#3f6b3a"/>
+<text x="366.0" y="1653.0" font-size="10.5" fill="#475569" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Evergreen foliage, year-round (light / medium / dark)</text>
+<rect x="685.0" y="1647.0" width="38.0" height="7.0" rx="3.5" fill="#74a35c"/>
+<rect x="691.0" y="1641.0" width="26.0" height="12.0" rx="6.0" fill="url(#g19)"/>
+<text x="731.0" y="1653.0" font-size="10.5" fill="#475569" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Evergreen + seasonal bloom</text>
+<rect x="920.0" y="1646.0" width="38.0" height="8.0" rx="4.0" fill="url(#g1)"/>
+<text x="966.0" y="1653.0" font-size="10.5" fill="#475569" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">In leaf, no showy bloom</text>
+<rect x="1125.0" y="1643.0" width="38.0" height="13.0" rx="6.5" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="1171.0" y="1653.0" font-size="10.5" fill="#475569" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Needs data</text>
+<text x="30.0" y="1680.0" font-size="9.5" fill="#94a3b8" text-anchor="start" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">Bloom windows and colors are regional estimates (AI-researched, validate in the Bloom Chart tool before publishing).</text>
+<text x="1530.0" y="1680.0" font-size="9.5" fill="#94a3b8" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" style="">plant list: GJ24073_seasonal_source.pdf schedule, sheet p.7 (44 plants)  ·  Garrison-Jones · Seasonal Interest · generated 2026-09-02</text>
+</svg>

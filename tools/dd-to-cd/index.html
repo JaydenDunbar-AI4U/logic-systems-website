@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DD to CD Plant Placer | Logic Systems</title>
+<meta name="description" content="DD to CD Plant Placer reads a colored planting sketch and re-hatches each bed in the open AutoCAD DD drawing with the right Land F/X plant area, as a first draft for the drafter to correct.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/dd-to-cd/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="DD to CD Plant Placer | Logic Systems">
+<meta property="og:description" content="DD to CD Plant Placer reads a colored planting sketch and re-hatches each bed in the open AutoCAD DD drawing with the right Land F/X plant area, as a first draft for the drafter to correct.">
+<meta property="og:url" content="https://logicsystems.tech/tools/dd-to-cd/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DD to CD Plant Placer | Logic Systems">
+<meta name="twitter:description" content="DD to CD Plant Placer reads a colored planting sketch and re-hatches each bed in the open AutoCAD DD drawing with the right Land F/X plant area, as a first draft for the drafter to correct.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DD to CD Plant Placer", "description": "DD to CD Plant Placer reads a colored planting sketch and re-hatches each bed in the open AutoCAD DD drawing with the right Land F/X plant area, as a first draft for the drafter to correct.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/dd-to-cd/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "DD to CD Plant Placer", "item": "https://logicsystems.tech/tools/dd-to-cd/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 4 · Construction Documents · Inside AutoCAD <span class="page-head__cmd">DDTOCD</span></p>
+  <h1 class="page-head__title reveal">DD to CD Plant Placer</h1>
+  <p class="page-head__tags reveal">Vision AI · Land F/X plant areas · Your .lfx palette</p>
+  <p class="page-head__lede reveal">The designer's colored sketch goes in. The open DD drawing comes out hatched bed by bed with the matching Land F/X plant areas, split along the masses the sketch actually draws. Lawn and trees are never touched.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">What it does to the drawing</a><a href="#example">A logged run</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>The Placer registers the sketch image to the DD drawing's bed outlines, traces each painted mass in the sketch, resolves its label against the project's own Land F/X palette, and draws a native plant-area hatch for every bed, or part of a bed, that the paint covers. Where a bed holds two colors, the split follows the curve the designer drew, not a straight cut.</p><p>Paint that has no bed border underneath it (tree wells, courtyard planters, walkway bridges) becomes its own curve-fitted hatch. Lawn stays as the DD shows it. Trees are left alone.</p><p>This is the tool we are most careful about describing. The geometry is reliable. The plant assigned to each bed is a strong first guess that a drafter reviews, because sketches are informal and offices change species between DD and CD. We call the output a first draft you correct, and we price and demo it that way.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>The DD planting drawing open in AutoCAD, with bed outlines drawn</li>
+<li>The designer's colored planting sketch as a JPG or PDF</li>
+<li>The project's Land F/X palette (.lfx) so plant codes resolve to real plant areas</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>One Land F/X plant-area hatch per bed or bed part, with the project's hatch patterns</li>
+<li>A summary dialog: beds found, hatches drawn, unresolved codes, lawn left as-is</li>
+<li>An offline preview mode that renders the exact polylines before anything touches the drawing</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>Plant-per-bed accuracy against a finished CD is capped by how much the office changes between sketch and CD; a drafter still confirms every assignment.</li>
+<li>Very pale washes in the sketch are a documented tracer limit; the tool will skip them rather than guess.</li>
+<li>A sketch label the palette doesn't contain is placed as unresolved and listed in the summary, never silently mapped to a lookalike.</li>
+<li>Needs the project .lfx. Without it the run stops rather than using a generic palette.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>AutoCAD (Windows) with Land F/X, on each workstation</li>
+<li>The Logic Systems plugin (GJ Auto ribbon tab) and a license seat</li>
+<li>An internet connection: the sketch is read by Claude's vision model for that run</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot media-slot--pending reveal" data-video="" data-youtube="">
+  <div class="media-slot__frame" role="button" tabindex="0" aria-label="Film not available yet">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Not filmed yet</span>
+  </div>
+  <figcaption>This one runs inside AutoCAD, so the film is a desktop recording. Coming soon.</figcaption>
+</figure>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">One command, <em>in the drawing you have open.</em></h2>
+  <p class="feature__lede reveal">The app never opens or drives AutoCAD. You open the DD drawing, you run the command, and it asks before it changes anything.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Install the ribbon once</h3>
+        <p>From the app, install the AutoCAD plugin on the workstation. After a restart, AutoCAD has a <strong>GJ Auto</strong> ribbon tab.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open the DD drawing</h3>
+        <p>Open the Design Development planting drawing in AutoCAD yourself, with its bed outlines drawn.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Run Convert DD to CD</h3>
+        <p>Press <strong>Convert DD→CD</strong> on the ribbon, or type DDTOCD. Pick the designer's colored sketch and the project's Land F/X palette file. It asks which polylines are the beds the sketch should fill, and it warns you if the palette does not look like this project's.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Read the summary, then correct</h3>
+        <p>When it finishes, a summary says what it drew, what it left alone, what it could not resolve, and how well the sketch lined up with the drawing. Then a drafter goes bed by bed. This is a first draft you correct.</p>
+        <p><a class="tour__more" href="#example">See a logged run <span aria-hidden="true">↓</span></a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> What it does to the drawing</p>
+  <h2 class="feature__title reveal">It fills the beds. <em>It leaves the rest.</em></h2>
+  <p class="feature__lede reveal">A tool that edits a drawing has to be exact about what it touches. These are the rules in the current release.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>How a bed gets its plant</h3>
+      <ol class="steps">
+        <li><strong>Trace the sketch.</strong> Each painted mass on the designer's sketch is traced, and its label is read.</li>
+        <li><strong>Lay the sketch over the drawing.</strong> The sketch is lined up with the drawing's bed outlines, and the fit is measured. A weak fit is reported as a warning. The run still finishes, so you can judge the result.</li>
+        <li><strong>Resolve the label on your palette.</strong> A label is matched to the project's own Land F/X palette. One the palette does not contain is placed as unresolved and listed, never mapped to a lookalike.</li>
+        <li><strong>Split along the designer's line.</strong> Where one bed holds two colors, the split follows the curve the sketch draws.</li>
+      </ol>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>What it will and will not touch</h3>
+      <ol class="steps">
+        <li><strong>A bed is filled to its own edge.</strong> The bed's border is reused vertex for vertex, arcs included, and only the cuts inside it are computed. Measured offline on 106 real bed outlines, the largest spill past an edge was 0.02 inch.</li>
+        <li><strong>Fills are Land F/X areas.</strong> Each one is drawn as the project's Land F/X plant area for that plant, on Land F/X's own layers, so quantities read once.</li>
+        <li><strong>Real Land F/X areas are left alone.</strong> An area a person placed is never deleted and never drawn over. Only this tool's own earlier fills and the concept placeholders are replaced.</li>
+        <li><strong>Only what the sketch covers.</strong> Beds outside the sketch's footprint are not converted.</li>
+        <li><strong>Lawn and trees are not touched.</strong></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A logged run</p>
+  <h2 class="feature__title reveal">What one run <em>wrote down.</em></h2>
+  <p class="feature__lede reveal">The tool saves a report of every run. This one is from August 1, 2026, on an earlier release than the current one, on a Garrison Jones drawing. It is here for the numbers a run records, including the 60 hatches it could not resolve. Screenshots of the drawing before and after are not on this page yet.</p>
+
+  <article class="outline outline--ddcd">
+  <header class="outline__head">
+    <p class="outline__eyebrow">DD to CD · one logged run</p>
+    <h3 class="outline__title">221 hatches across 105 beds</h3>
+    <p class="outline__meta">Logged 2026-08-01 · an earlier release than the current one</p>
+    <ul class="outline__counts"><li><b>105</b>beds found</li><li><b>221</b>hatches drawn</li><li><b>16</b>plant codes used</li><li><b>60</b>placed unresolved</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Parts of this run"><ol><li><a href="#outline-did">What the run did</a></li><li><a href="#outline-alignment">How the sketch lined up</a></li><li><a href="#outline-plants">Plant areas drawn, by code</a></li><li><a href="#outline-other">Other fields in the report</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-did"><h4>What the run did</h4><dl class="outline__facts"><dt>Sketch image</dt><dd>14,999 × 7,500 px</dd><dt>Plants on the project palette</dt><dd>90</dd><dt>Color masses traced</dt><dd>247</dd><dt>Masses kept</dt><dd>232</dd><dt>Skipped as lawn or concept</dt><dd>4</dd><dt>Skipped as tree regions</dt><dd>11</dd><dt>Beds found in the drawing</dt><dd>105</dd><dt>Hatches drawn</dt><dd>221</dd><dt>Earlier hatches removed</dt><dd>83</dd><dt>Hatches placed unresolved</dt><dd>60</dd></dl></section><section class="outline__sec" id="outline-alignment"><h4>How the sketch lined up</h4><dl class="outline__facts"><dt>Overlap before refinement</dt><dd>41%</dd><dt>Overlap after refinement</dt><dd>66%</dd><dt>Alignment check</dt><dd>passed</dd></dl><p>Overlap is the share of the sketch's planting that lands on the drawing's beds once the two are laid over each other, as the run measured it.</p></section><section class="outline__sec" id="outline-plants"><h4>Plant areas drawn, by code</h4><div class="table-wrap"><table class="data-table rep__table"><thead><tr><th>Code</th><th>Hatches</th><th>Resolved</th></tr></thead><tbody><tr><td>SECTION</td><td>63</td><td>no, label not on the palette</td></tr><tr><td>BOU DAC</td><td>25</td><td>yes</td></tr><tr><td>SCU WRI</td><td>19</td><td>yes</td></tr><tr><td>LOR CHI</td><td>16</td><td>yes</td></tr><tr><td>LIR MUS</td><td>14</td><td>yes</td></tr><tr><td>MAL DRU</td><td>12</td><td>yes</td></tr><tr><td>ILE VOM</td><td>12</td><td>yes</td></tr><tr><td>LYS NUM</td><td>11</td><td>yes</td></tr><tr><td>FAR JAP</td><td>10</td><td>yes</td></tr><tr><td>ILE COR</td><td>9</td><td>yes</td></tr><tr><td>SAB MIN</td><td>8</td><td>yes</td></tr><tr><td>HYD QUE</td><td>6</td><td>yes</td></tr><tr><td>EUO COL</td><td>6</td><td>yes</td></tr><tr><td>MYR PUS</td><td>5</td><td>yes</td></tr><tr><td>FIC PUM</td><td>3</td><td>yes</td></tr><tr><td>SAL GRE</td><td>2</td><td>yes</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-other"><h4>Other fields in the report</h4><p class="outline__label">Shown under the names the report uses</p><dl class="outline__facts"><dt>lawn_hatched</dt><dd>24</dd><dt>lawn_left</dt><dd>10</dd><dt>regions_requested</dt><dd>234</dd><dt>mass_tracing</dt><dd>ink</dd></dl></section></div>
+  </div>
+</article>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a sketch and its DD drawing.</h2>
+      <p class="band__text">On a 30-minute call we'll run it on a copy and go through the summary with you.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">221</span><span class="stat__label">plant-area hatches drawn from one sketch across 105 beds in a single logged run</span></div><div class="stat reveal"><span class="stat__num">1.0</span><span class="stat__label">intersection-over-union between the sketch&#x27;s painted masses and the drawn hatches in sketch mode: the shapes are exact</span></div><div class="stat reveal"><span class="stat__num">60</span><span class="stat__label">hatches in that run flagged unresolved because the sketch said SECTION, a label the palette had no plant for</span></div>
+  <p class="stats__note reveal">From the tool's dd_to_cd_report. The unresolved count is on this page on purpose.</p>
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a><span>Four illustrative color plans and a year-long GIF, painted from what each species looks like on that day.</span></li><li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a><span>Claude Vision reads the planting sketch into a reviewed plant list, then exports the schedule in the office&#x27;s formats.</span></li><li><a href="/tools/auto-label/">Auto-Label</a><span>One command labels a finished CD planting sheet with office-style callouts that never cross.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/auto-label/">← Auto-Label</a><a class="pager__next" href="/tools/sun-shade/">Sun &amp; Shade Check →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

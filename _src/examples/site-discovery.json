@@ -1,0 +1,243 @@
+{
+  "_about": "Site Discovery result shown in full on /tools/site-discovery/. The 'discovery' block is the outline exactly as generated; soil pH values are carried over from the same result file's research block. The studio's internal project number is deliberately not included.",
+  "generated_at": "2026-07-15 13:27",
+  "inputs": {
+    "project_type": "Mixed-Use campus redevelopment"
+  },
+  "discovery": {
+    "title": "Project Discovery — The Park at Legacy (former JCPenney HQ), 6501 Legacy Dr, Plano",
+    "site_summary": "Block E, Lot 11 of the LEGACY WEST ADDITION sits on the 107-acre former JCPenney world headquarters campus at 6501 Legacy Dr — a Blackland Prairie upland site (EPA 32a) on deep, alkaline, high-shrink-swell Houston Black clays, USDA Zone 8b. The campus was rezoned by Plano City Council on Nov 11, 2024 as 'The Park at Legacy', a lot-conditioned mixed-use district (up to 750 residences, 4 office towers, hotel, 21 ac open space, ~3 mi trails) conceived as a continuation of the adjacent $3B Legacy West urban village. Design work on this lot should start from the adopted ordinance's per-lot exhibit, a tree survey of the 1992 campus stock (preservation credits), and soils verification — with a plant palette suited to calcareous clay, Zone 8b, and an urbanizing walkable streetscape context.",
+    "location": {
+      "address": "6501 Legacy Dr, Plano, TX 75024 (LEGACY WEST ADDITION, Block E, Lot 11)",
+      "city": "Plano",
+      "county": "Collin County",
+      "state": "Texas",
+      "geocode_confidence": "medium",
+      "latitude": 33.08,
+      "longitude": -96.82
+    },
+    "ecoregion": {
+      "level3_name": "Texas Blackland Prairies",
+      "level3_code": "32",
+      "level4_name": "Northern Blackland Prairie",
+      "level4_code": "32a",
+      "description": "The site lies in the Texas Blackland Prairies (Level III ecoregion 32), Northern Blackland Prairie subdivision (32a) — the Dallas–Plano corridor of gently rolling uplands over Upper Cretaceous chalks and marls that weather to deep, dark, expansive smectitic clay Vertisols (Houston Black series, the Texas state soil). The native community was tallgrass prairie — little bluestem, Indiangrass, switchgrass, big bluestem — with deciduous bottomland woodlands along creeks; less than 1% of native Blackland Prairie remains, so native-grass and prairie-forb plantings here have genuine ecological-restoration value.",
+      "source_url": "https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states"
+    },
+    "climate_zone": {
+      "usda_hardiness_zone": "8b",
+      "avg_annual_extreme_min_temp_f": "15°F to 20°F",
+      "ahs_heat_zone": "8 (approximately 90–120 days per year above 86°F)",
+      "sunset_zone": "Not formally assigned — Sunset zones do not extend authoritatively into North Texas",
+      "frost_dates": "Average last frost ~mid-March; average first frost ~mid-November (Collin County)",
+      "description": "Per the 2023 USDA Plant Hardiness Zone Map (1991–2020 normals), Plano 75024 is Zone 8b (15–20°F average annual extreme minimum). Collin County spans 8a/8b and the 2023 update moved the county to 8b, reflecting the warming trend — but single-event Arctic outbreaks (Feb 2021, -2°F) still argue for 8a-hardy structural plants on exposed urban sites like this one.",
+      "source_url": "https://planthardiness.ars.usda.gov/"
+    },
+    "soil": {
+      "survey_area": "Collin County, Texas (SSURGO)",
+      "summary": "Western Plano uplands along Legacy Dr are mapped almost entirely as the Houston Black–Austin association (soil association 5 of the Collin County survey): deep, alkaline, high-shrink-swell blackland clays over chalk. This 107-acre campus has been graded and developed since 1991-92, so expect Urban land complexes — compacted fill, utility trenching, and buried pavement — over native Houston Black. Parcel-level SSURGO polygons for Block E Lot 11 were NOT pulled from Web Soil Survey programmatically and must be verified.",
+      "landscape_implications": "1. DRAINAGE: Hydrologic Group D clays — very slow infiltration; design positive drainage away from beds, expect perched water after storms, and choose parkway/median plants tolerant of both saturation and summer drought. 2. SHRINK-SWELL: very high PVR — keep large trees a prudent distance from paving and utilities, use root barriers at hardscape edges, and expect seasonal soil movement (mulch rings, flexible edging). 3. ALKALINITY: pH ~8 rules out acid-lovers (azalea, camellia as bedding) without amendment; chlorosis risk on pin oak, sweetgum — favor live oak, cedar elm, yaupon, and the calcareous-adapted Blackland natives. 4. URBAN FILL: on a redeveloped campus assume compaction — specify soil replacement/decompaction in structural-soil or amended-bed details, and confirm topsoil depth in the 21 acres of new open space.",
+      "source_url": "https://websoilsurvey.nrcs.usda.gov/app/",
+      "dominant_map_units": [
+        {
+          "symbol": "HuB (typ.)",
+          "name": "Houston Black clay, 1 to 3 percent slopes",
+          "texture": "clay (smectitic Vertisol; Texas state soil)",
+          "drainage_class": "moderately well drained",
+          "hydrologic_group": "D",
+          "ph_range": "",
+          "notes": "",
+          "ph": "7.5–8.4 (calcareous)"
+        },
+        {
+          "symbol": "AuB/AuC (typ.)",
+          "name": "Austin silty clay, 1 to 5 percent slopes",
+          "texture": "silty clay over Austin Chalk",
+          "drainage_class": "well drained",
+          "hydrologic_group": "C/D",
+          "ph_range": "",
+          "notes": "",
+          "ph": "7.9–8.4"
+        },
+        {
+          "symbol": "Ur",
+          "name": "Urban land complex (developed campus: buildings, garages, fill)",
+          "texture": "disturbed/fill over clay",
+          "drainage_class": "variable",
+          "hydrologic_group": "D (assume)",
+          "ph_range": "",
+          "notes": "",
+          "ph": "variable, alkaline"
+        }
+      ]
+    },
+    "neighborhood": {
+      "name": "Legacy West / The Park at Legacy (former JCPenney headquarters campus)",
+      "subdivision_or_district": "LEGACY WEST ADDITION, Block E, Lot 11 — the replatted 107-acre JCPenney campus at 6501 Legacy Dr (Collin CAD parcel R-1069-900E; LoopNet property record 48085-R1069900E002R1), at Legacy Dr between Communications Pkwy and the Dallas North Tollway, within the Legacy business park.",
+      "municipality": "City of Plano, Texas (Collin County)",
+      "surrounding_land_use": "Immediately west/north: Legacy West, the $3B+ Karahan mixed-use urban village (415k sf retail/dining, Legacy Hall food hall, Renaissance hotel, high-rise residential) and the corporate headquarters cluster — Toyota North America, JPMorgan Chase, Liberty Mutual, FedEx Office, Boeing Global Services. South/east: Legacy business park office campuses and Granite Park; SH 121 and the Dallas North Tollway frame the district. A new 5.13-acre city park (proposed 'Mendomi Park', funded by a $15M Toyota donation) is planned across from Toyota HQ.",
+      "character_summary": "The site is the 1991-92 JCPenney world headquarters campus — a monumental low-rise corporate landscape with a formal axial building, structured garages, broad lawns and mature live oaks — now rebranded 'The Campus at Legacy West' / 'The Park at Legacy' and being urbanized in place. Capital Commercial Investments (owner since 2021, ~$30M in improvements; JCPenney leased back 320k sf in 2022) won City Council approval on Nov 11, 2024 to convert the campus into a walkable mixed-use district: up to 750 mid-rise/high-rise residences in two phases (incl. StreetLights Residential's 22-story 'The Parks at Legacy West' tower, 261 units + 3 townhomes), four new office towers, four restaurants, a hotel (Texas's first Miyako Hybrid Hotel, 12 stories/217 rooms, opening fall 2027), a mixed-use building, and 21 acres of programmed open space with ~3 miles of new trails, two dog parks, courtyards and a 4-acre water feature. The design brief is explicitly 'a best-in-class continuation of Legacy West': dense, amenity-rich, pedestrian-first streetscapes adjoining the region's premier corporate addresses. In Jan 2026 the city began a Legacy/Granite Park area master-plan effort, so the regulatory context around the campus is actively evolving.",
+      "notable_features": "1) One of the first buildings seen entering Plano eastbound on Legacy from SH 121 — a civic-scale gateway site. 2) Mature existing tree stock and formal lawns from the 1992 campus worth surveying for preservation credits. 3) 21 acres of committed open space + ~3 miles of trails in the approved plan. 4) Mendomi Park (5.13 ac) planned nearby. 5) Miyako Hybrid Hotel brings a Japanese garden-hospitality program to the district.",
+      "source_url": "https://communityimpact.com/plano-north/development/107-acre-mixed-use-development-set-for-former-jcpenney-hq/"
+    },
+    "planned_development": {
+      "pd_designation": "PD-24 (Planned Development-24) with base district CB-1 (Central Business-1) — read directly from the City of Plano official zoning map (Map It Plano, 'Zoning & Recent Development Activity' layer) at the site.",
+      "base_zoning": "CB-1, Central Business-1. Note: Plano Zoning Ordinance Sec. 17.100 EXEMPTS CB-1 from the standard nonresidential landscape-edge rules — CB-1/PD sites follow urban streetscape standards and the PD's own conditions, so the controlling landscape text is the PD-24 ordinance + exhibits.",
+      "ordinance_citation": "PD-24 (ordinance text + exhibits via Plano Planning; the Nov 11, 2024 'Park at Legacy' council approval governs the campus redevelopment — confirm whether it amended/restated PD-24)",
+      "ordinance_url": "https://maps.plano.gov/mapitplano/",
+      "summary": "The parcel is zoned PD-24 CB-1: a Planned Development over a Central Business-1 base — Plano's urban-core district family, exempt from the suburban landscape-edge standard and instead governed by the PD's own conditions plus citywide tree preservation. The campus-wide entitlement approved Nov 11, 2024 ('The Park at Legacy') writes conditions PER LOT (e.g. townhomes only on lots 7R/10R; 750-unit residential cap in 365/385 phases; 21 ac open space; ~3 mi trails; >=4-ac phase-2 water feature), so Block E Lot 11's specific landscape obligations must be read from the PD-24 exhibit.",
+      "notes": "PD is a TYPE of zoning; here one applies (PD-24) over the CB-1 base. Read the adopted PD-24 text + the Nov 2024 'Park at Legacy' ordinance exhibits for Lot 11's exact conditions before design development; the Jan 2026 Legacy/Granite Park master-plan effort may bring further amendments.",
+      "within_pd": "yes",
+      "requirements": [
+        {
+          "category": "Landscaping standards",
+          "requirement": "CB-1 base is exempt from Sec. 17.100's suburban 10-ft landscape edge; landscape standards come from the PD-24 conditions/exhibits (urban, build-to streetscape). Where Art. 17 tables DO apply, the reference values are: 10-ft edge, 1 shade tree (3-in. caliper min.) per 500 sf of edge.",
+          "standard": "",
+          "source_url": ""
+        },
+        {
+          "category": "Tree protection & tree mitigation",
+          "requirement": "Citywide tree preservation applies in all districts (Art. 17.800): protected-tree removal requires a permit (~$100), a tree survey + mitigation plan, and inch-per-inch caliper replacement on the same property; preserved 8-in.+ caliper trees earn credit (2 required trees each, capped at 1/3 of the requirement). The 1992 campus's mature stock is a significant credit/mitigation factor — survey it early.",
+          "standard": "",
+          "source_url": ""
+        },
+        {
+          "category": "Site trees",
+          "requirement": "Art. 17 planting rules where applicable: 3-in. caliper minimum shade trees; no single species >60% of any required planting. PD-24 exhibit may set site-tree counts per lot — verify.",
+          "standard": "",
+          "source_url": ""
+        },
+        {
+          "category": "Street trees",
+          "requirement": "Urban CB-1 streetscape: trees, landscaping, dining, racks and street furniture may occupy the sidewalk zone provided the minimum clear width is maintained; street-tree species/spacing per the PD-24 streetscape exhibit and Legacy-area standards — verify exact spacing.",
+          "standard": "",
+          "source_url": ""
+        },
+        {
+          "category": "Open space",
+          "requirement": "Campus plan commits 21 acres of open space (two dog parks, courtyards), ~1.5 mi of trail in phase 1 + ~1.5 mi in phase 2, and a >=4-acre water feature in phase 2. Confirm what portion, if any, is allocated to Lot 11.",
+          "standard": "",
+          "source_url": ""
+        },
+        {
+          "category": "Sidewalk widths",
+          "requirement": "Sidewalks required on both sides of all major/minor streets; where furnishings/trees occupy the walk, the minimum sidewalk clear width must be preserved. The controlling width dimension for this urban district is in the PD-24/engineering streetscape standards — verify the number.",
+          "standard": "",
+          "source_url": ""
+        },
+        {
+          "category": "Screening of parking lots",
+          "requirement": "Plano requires screening of surface parking from street view (living screen/berm/wall per Art. 17 where applicable); in CB-1/PD context the garage-liner and screening treatment is set by the PD exhibit — verify Lot 11 frontages.",
+          "standard": "",
+          "source_url": ""
+        },
+        {
+          "category": "Landscape buffers",
+          "requirement": "No suburban 10-ft edge by default in CB-1; buffer/edge conditions adjacent to Legacy Dr and internal streets come from the PD-24 exhibit (the 2024 plan's open-space and trail commitments function as the buffer framework) — verify against the adopted exhibit.",
+          "standard": "",
+          "source_url": ""
+        }
+      ]
+    },
+    "data_gaps": [
+      "PD-24 ordinance text + exhibits (and whether the Nov 11, 2024 'Park at Legacy' case amended/restated PD-24) — pull from Plano Planning/NovusAgenda",
+      "Per-lot condition table for LEGACY WEST ADDITION Block E, Lot 11 (uses, open-space allocation, frontage/streetscape obligations)",
+      "Exact CB-1/PD-24 streetscape numbers: sidewalk clear width (ft), street-tree species list and spacing",
+      "Parcel-level SSURGO map-unit polygons for the lot (Web Soil Survey AOI report) — county-association level confirmed only",
+      "Existing tree survey of the 1992 campus stock (drives Art. 17.800 preservation credits and mitigation exposure)",
+      "Survey-grade coordinates/boundary for Lot 11 (geocode is campus-level, confidence medium)",
+      "Tree-removal permit fee and inch-per-inch mitigation basis cited from a secondary source — confirm in the adopted Art. 17.800 text"
+    ],
+    "verification_note": "Researched by Fable 5 via Cowork web search on 2026-07-15 (the in-app researcher was network-blocked in this sandbox; rerun `python -m scratch.discovery_live_harness \"6501 Legacy Dr, Plano, TX\"` on the workstation for a fully in-app run). All facts carry source URLs; the adopted 2024 ordinance number, per-lot conditions for Block E Lot 11, and parcel-level SSURGO map units are flagged as data gaps and MUST be verified against the ordinance text and Web Soil Survey before use.",
+    "sources": [
+      {
+        "title": "City of Plano — Map It Plano official zoning map ('Zoning & Recent Development Activity'): site reads PD-24 CB-1",
+        "url": "https://maps.plano.gov/mapitplano/"
+      },
+      {
+        "title": "Community Impact — 107-acre mixed-use development set for former JCPenney HQ (council approval, Nov 12 2024)",
+        "url": "https://communityimpact.com/plano-north/development/107-acre-mixed-use-development-set-for-former-jcpenney-hq/"
+      },
+      {
+        "title": "Community Impact — 107-acre development heads to Plano council (Oct 21 2024; lots 7R/10R restriction)",
+        "url": "https://communityimpact.com/dallas-fort-worth/plano-north/development/2024/10/21/107-acre-mixed-use-development-around-jcpenney-hq-heads-to-plano-council/"
+      },
+      {
+        "title": "WFAA — JCPenney HQ transforming into billion-dollar mixed-use community",
+        "url": "https://www.wfaa.com/article/money/business/jcpenney-headquarters-plano-transforming-into-billion-dollar-mixed-use-community/287-91ae5de2-c2c9-4bd9-b776-8dac22031c7a"
+      },
+      {
+        "title": "Local Profile — 22-story luxury tower planned for former JCPenney HQ",
+        "url": "https://www.localprofile.com/news/22-story-luxury-tower-planned-for-planos-former-jcpenney-headquarters-12446270"
+      },
+      {
+        "title": "Local Profile — JCPenney's Plano headquarters to reopen at Legacy West",
+        "url": "https://www.localprofile.com/business/jcpenneys-plano-headquarters-legacy-7505874"
+      },
+      {
+        "title": "LoopNet property record — 6501 Legacy Dr (parcel 48085-R1069900E002R1)",
+        "url": "https://www.loopnet.com/property/6501-legacy-dr-plano-tx-75024/48085-R1069900E002R1/"
+      },
+      {
+        "title": "CommercialSearch — The Campus at Legacy West, 6501 Legacy Drive",
+        "url": "https://www.commercialsearch.com/commercial-property/us/tx/plano/jcpenney-headquarters/"
+      },
+      {
+        "title": "StreetLights Residential — The Parks at Legacy West",
+        "url": "https://streetlights.com/properties/the-parks-at-legacy-west/"
+      },
+      {
+        "title": "Plano Magazine — Council approves items for JCPenney office redevelopment + Mendomi Park",
+        "url": "https://planomagazine.com/park-jcpenney-office-redevelopment/"
+      },
+      {
+        "title": "Community Impact — Plano eyes Legacy/Granite Park area master plan (Jan 2026)",
+        "url": "https://communityimpact.com/dallas-fort-worth/plano-north/government/2026/01/19/plano-eyes-legacy-granite-park-area-master-plan-amid-market-changes-major-developments/"
+      },
+      {
+        "title": "USDA Plant Hardiness Zone Map (2023)",
+        "url": "https://planthardiness.ars.usda.gov/"
+      },
+      {
+        "title": "Collin County Master Gardeners — Gardening in Collin County: Embracing Zone 8b",
+        "url": "https://ccmgatx.org/resources/articles/article-repository/2024/january/gardening-in-collin-county-embracing-zone-8b/"
+      },
+      {
+        "title": "PlantMaps — Plano, Texas hardiness zones",
+        "url": "https://www.plantmaps.com/hardiness-zones-for-plano-texas"
+      },
+      {
+        "title": "EPA — Level III and IV Ecoregions of the Continental United States",
+        "url": "https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states"
+      },
+      {
+        "title": "UC Davis SoilWeb — Houston Black series (Texas state soil)",
+        "url": "https://casoilresource.lawr.ucdavis.edu/sde/?series=Houston+Black"
+      },
+      {
+        "title": "USDA-NRCS Web Soil Survey (SSURGO)",
+        "url": "https://websoilsurvey.nrcs.usda.gov/app/"
+      },
+      {
+        "title": "Soil survey of Collin County, Texas (Portal to Texas History)",
+        "url": "https://texashistory.unt.edu/ark:/67531/metapth19802/"
+      },
+      {
+        "title": "City of Plano — Zoning Ordinance",
+        "url": "https://www.plano.gov/1277/Zoning-Ordinance"
+      },
+      {
+        "title": "Plano Zoning Ordinance — Article 17, Landscaping and Tree Preservation",
+        "url": "https://content.civicplus.com/api/assets/30515285-b21e-4939-b3b6-727a564c700f?cache=1800"
+      },
+      {
+        "title": "Plano Economic Development — Legacy",
+        "url": "https://www.planotexas.org/legacy"
+      },
+      {
+        "title": "Plano Code of Ordinances (Municode)",
+        "url": "https://library.municode.com/tx/plano"
+      }
+    ]
+  }
+}

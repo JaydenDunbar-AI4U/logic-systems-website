@@ -1,0 +1,28 @@
+{
+  "name": "Logic Systems",
+  "url": "https://logicsystems.tech",
+  "email": "hello@logicsystems.tech",
+  "description": "Logic Systems builds AI-assisted production tools for landscape architecture studios: plant callout labeling and DD-to-CD hatching inside AutoCAD, plus desktop tools for site research, code exhibits, plant palettes, seasonal graphics, sun and shade checks, and clickable CD sets.",
+  "_booking_help": "Pick ONE scheduler and paste its public link. provider: 'google' (Google Calendar appointment schedule, paste the 'Open booking page' link), 'cal' (Cal.com link like https://cal.com/you/30min), 'calendly' (your event link), or 'none' (email fallback, what the site does today). Then run: python build.py",
+  "booking": {
+    "provider": "none",
+    "url": ""
+  },
+  "_forms_help": "Contact form. Recommended: Web3Forms (free, 250 submissions/month, plain HTML POST). Sign up at web3forms.com with hello@, paste the access key, set provider to 'web3forms'. hcaptcha true turns on the free captcha. Formspree also works: provider 'formspree' + endpoint. Empty provider = the page shows the email address instead.",
+  "forms": {
+    "provider": "",
+    "access_key": "",
+    "hcaptcha": false,
+    "endpoint": ""
+  },
+  "_analytics_help": "Optional, privacy-friendly, cookie-free. provider: 'cloudflare' + token (Cloudflare Web Analytics, free, DNS is already on Cloudflare), or 'plausible' + domain. Leave provider empty for no analytics.",
+  "analytics": {
+    "provider": "",
+    "token": "",
+    "domain": "logicsystems.tech"
+  },
+  "_pricing_help": "Optional public price floor shown on /pricing/ as 'from $X'. Leave empty until you have set prices; the page then explains the model without a number.",
+  "pricing": {
+    "from_per_tool": ""
+  }
+}

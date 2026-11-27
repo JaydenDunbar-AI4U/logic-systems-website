@@ -1,0 +1,60 @@
+{
+  "_about": "DD to CD Plant Placer: the summary of one logged run, copied from the report the tool saved on 2026-08-01 (an earlier release). Entity handles, per-hatch rows and file paths are left out.",
+  "gate": {
+    "cleared": false,
+    "notes": [
+      "the run was on a studio client's drawing and sketch",
+      "no AutoCAD screenshots yet: before and after captures are the studio's to make",
+      "the run predates the 1.3.5 and 1.3.6 changes described on the page"
+    ]
+  },
+  "logged": "2026-08-01",
+  "image": {
+    "width": 14999,
+    "height": 7500
+  },
+  "regions_requested": 234,
+  "beds_total": 105,
+  "created": 221,
+  "deleted": 83,
+  "mass_tracing": "ink",
+  "masses_input": 247,
+  "masses_kept": 232,
+  "mass_skips": {
+    "non_plant": 0,
+    "lawn_or_concept": 4,
+    "off_palette_dropped": 0,
+    "tree_region": 11
+  },
+  "lawn_hatched": 24,
+  "unresolved_placed": 60,
+  "unresolved_codes": {
+    "SECTION": 60
+  },
+  "lawn_left": 10,
+  "plants_used": {
+    "BOU DAC": 25,
+    "LIR MUS": 14,
+    "FAR JAP": 10,
+    "SECTION": 63,
+    "MAL DRU": 12,
+    "HYD QUE": 6,
+    "LOR CHI": 16,
+    "ILE VOM": 12,
+    "LYS NUM": 11,
+    "SAB MIN": 8,
+    "EUO COL": 6,
+    "MYR PUS": 5,
+    "ILE COR": 9,
+    "SCU WRI": 19,
+    "FIC PUM": 3,
+    "SAL GRE": 2
+  },
+  "palette_plants": 90,
+  "registration": {
+    "iou_before": 0.413,
+    "iou_after": 0.6633,
+    "gate": "passed",
+    "refined": true
+  }
+}

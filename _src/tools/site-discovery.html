@@ -1,0 +1,92 @@
+<!-- Long-form sections for /tools/site-discovery/. Poured into tool.html at its feature slot.
+     {{example_outline}} is rendered by build.py from _src/examples/site-discovery.json. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">Three small steps, <em>then it reads for you.</em></h2>
+  <p class="feature__lede reveal">There is nothing to upload and nothing to set up per job. You name the project, open the tool, and give it an address. These are the real screens.</p>
+
+  <ol class="tour">
+{{include:step-make-project}}
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open Site Discovery</h3>
+        <p>Open the project. Its tools are laid out in the order a job runs, and Site Discovery is the first card, under Pre-Design: Site Analysis. Press <strong>Open Tool</strong>.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Project workspace</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-2-open-tool.png" width="1120" height="380" loading="lazy" alt="The project workspace for The Park at Legacy. Under step 1, Pre-Design: Site Analysis, a Site Discovery card describes the kickoff research and shows an Open Tool button marked not yet run."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Type the address</h3>
+        <p>One field is required: the property address. It starts out holding the project's location, so replace that with the street address. City, county, state, and project type are optional. The notes box is for anything you want looked at closely, such as whether the parcel sits inside a particular PD. Then press <strong>Run Site Discovery</strong>.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Site Discovery</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-3-site-inputs.png" width="1386" height="480" loading="lazy" alt="The Site Inputs form: a required Property Address field, optional City, County, State, and Project Type fields, a Notes for the Researcher box, and a Run Site Discovery button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step tour__step--last">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Let it read</h3>
+        <p>A live progress bar follows the research. A run takes a few minutes because the searches are real ones. The run in the film above took 4 minutes 7 seconds. When it finishes, the outline opens on screen and saves as a PDF, a Markdown file, and a JSON file.</p>
+        <p><a class="tour__more" href="#example">See a full outline <span aria-hidden="true">↓</span></a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> Where it looks</p>
+  <h2 class="feature__title reveal">It looks where a landscape architect <em>would look.</em></h2>
+  <p class="feature__lede reveal">The list of sites it reads, and the order it reads them in, came straight from working landscape architects: the pages they open on day one of a project, and what they check on each. The tool follows that same routine on every address. <a href="/customers/">How the tools get built</a>.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>The sources it starts from</h3>
+      <dl class="source-rows">
+        <div><dt>Ecoregion</dt><dd>EPA Level III and Level IV ecoregions (Omernik).</dd></div>
+        <div><dt>Climate</dt><dd>The USDA Plant Hardiness Zone Map, 2023 edition, looked up by ZIP code. The AHS heat zone. Sunset zones where they apply.</dd></div>
+        <div><dt>Soils</dt><dd>The USDA NRCS Web Soil Survey (SSURGO) and UC Davis SoilWeb, for the map units at the site.</dd></div>
+        <div><dt>Neighborhood</dt><dd>The city's own website and GIS, OpenStreetMap, and reputable local sources.</dd></div>
+        <div><dt>Zoning</dt><dd>The city's official zoning map first. Then its adopted code of ordinances. Then the PD ordinance itself, when one applies.</dd></div>
+      </dl>
+      <p class="prose-note">That is where it starts. A run also cites whatever else it had to read to answer the question, and all of it lands in the sources list.</p>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>The routine it follows</h3>
+      <ol class="steps">
+        <li><strong>Pin the address down first.</strong> City, county, state, and rough coordinates come before anything else, because the ecoregion and the soil survey both depend on exactly where the site is. It searches the full address as an exact phrase and only widens the search if that finds nothing.</li>
+        <li><strong>Research the ground and the place side by side.</strong> One pass covers the physical site: ecoregion, climate zone, soils. A second covers the place: neighborhood, character, zoning. They run at the same time.</li>
+        <li><strong>Read the zoning off the official map.</strong> It names the district code and the base district. A Planned Development is treated as what it is, one type of zoning that may or may not apply. When one does, it finds that ordinance and reads its conditions.</li>
+        <li><strong>Pull the landscape requirements, whatever the district.</strong> Landscaping standards, tree protection and mitigation, site trees, street trees, open space, sidewalk widths, parking lot screening, and landscape buffers.</li>
+        <li><strong>Say what it could not confirm.</strong> Anything it cannot verify from a primary source goes on the data gaps list with what is missing. Every fact it does report keeps the link it came from.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> An outline, in full</p>
+  <h2 class="feature__title reveal">What lands <em>on your desk.</em></h2>
+  <p class="feature__lede reveal">This is a complete outline for 6501 Legacy Dr in Plano, Texas, the former JCPenney headquarters campus, researched on July 15, 2026. Nothing is trimmed. Every section, every data gap, and every source is here, set in this site's type instead of on a PDF page.</p>
+
+  {{example_outline}}
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Send us an address.</h2>
+      <p class="band__text">We'll run it and send the outline back, gaps list and all.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="mailto:{{email}}?subject=Site%20Discovery%20on%20an%20address">Email an address</a></p>
+    </div>
+  </div>
+</section>

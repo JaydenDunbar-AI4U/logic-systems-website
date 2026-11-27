@@ -1,0 +1,107 @@
+<!-- Long-form sections for /tools/sun-shade/. Poured into tool.html at its feature slot.
+     The example block is rendered by build.py from _src/examples/sun-shade.json.
+     The method section follows scratch/sun-shade-fact-check.md in the app repo. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A site sketch and a plan set in, <em>every plant checked.</em></h2>
+  <p class="feature__lede reveal">This one needs no project. You give it the site once, then any finished planting plan for that site.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Open Sun / Shade</h3>
+        <p>It sits in the app's top bar, next to the dashboard. There is no project to make first.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Import the site sketch</h3>
+        <p>Import the site plan as a PNG, a JPG, or a PDF, with each building filled as a solid yellow, magenta, green, or cyan mass: one color for each building height. Then give it the drawing scale, the site's latitude and longitude, which way north points, and a height for each color. The year-round shadow study is computed in the app in about a minute.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Make the site maps</h3>
+        <p><strong>Generate All 4 Maps</strong> draws the shade study (average hours a day in shadow), a clean export of the same, a three-category map of full sun, partial, and shade, and an intense summer sun map for noon to 4pm, June through August.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Analyze the finished plan</h3>
+        <p>Drop in the CD planting-plan set as a PDF and press <strong>Analyze Plan PDF</strong>. It reads every label on every sheet, matches each one to the plan's own schedule, lines each sheet up with the shade study, and checks every plant. You set how close two plants must be to count as neighbors.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · A finished run</div>
+        <div class="shot__scroll"><img src="/media/sun-shade/run-summary.png" width="1272" height="444" loading="lazy" alt="The plan analysis panel after a run: a chosen PDF, the adjacent-within box set to 12 feet, a five-line run summary, the three sheets marked registered with a confidence, and four tallies reading 68 wrong light, 169 suit their light, 17 no data or mix, and 40 low-to-high adjacencies."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">05</span>
+        <h3>Go to the numbers</h3>
+        <p>Every red number on the map matches a row in the table under it. The row says what that spot gets and what the plant needs, so a drafter can go straight to the callout on the sheet.</p>
+        <p><a class="tour__more" href="#example">See a full report <span aria-hidden="true">↓</span></a></p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Light problems</div>
+        <div class="shot__scroll"><img src="/media/sun-shade/light-table.png" width="1272" height="836" loading="lazy" alt="The light problems table: numbered rows giving the sheet, the label and plant, the light the spot gets, hours of intense sun, the light the plant needs, and a sentence such as gets only 6 percent sun, needs at least part shade."></div>
+      </figure>
+    </li>
+  </ol>
+  <p class="tour__note reveal">The two screens are frames from the screen recording on this page, which was filmed in the app's light theme before the site import in step 2 was added.</p>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> What a flag means</p>
+  <h2 class="feature__title reveal">Two checks, <em>spelled out.</em></h2>
+  <p class="feature__lede reveal">A flag is only useful if you know what is behind it. Here is exactly what each one measures, and what it cannot see.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>The light check</h3>
+      <ol class="steps">
+        <li><strong>Shadows come from the buildings.</strong> The colored masses on your sketch, at the heights you typed. Trees, buildings off the sketch, and terrain cast no shadow in the study.</li>
+        <li><strong>The sun is stepped through the year.</strong> Hourly from 10am to 6pm on all 365 days, for the site's latitude and longitude. A second pass covers noon to 4pm in June, July, and August.</li>
+        <li><strong>Each spot gets a class.</strong> Direct sun for 62 percent or more of those hours is full sun. 45 percent is part sun, 28 percent part shade, and less is full shade.</li>
+        <li><strong>Each plant has a band.</strong> The deepest shade it performs in, up to the most sun it tolerates, from the plant library.</li>
+        <li><strong>Outside the band is a flag.</strong> Too shady, too much sun, or afternoon scorch: a shade plant taking two or more hours of that intense summer sun.</li>
+      </ol>
+    </div>
+
+    <div class="method__col reveal">
+      <h3 id="hydrozones">The hydrozone check</h3>
+      <ol class="steps">
+        <li><strong>Each plant has a water use.</strong> Low, medium, or high, from the plant library.</li>
+        <li><strong>Neighbors are plants drawn close together.</strong> Within the distance you set, measured between the points their labels lead to. A callout for 28 plants is one point.</li>
+        <li><strong>Low next to high is flagged.</strong> That is the pair that ends up over-watered or under-watered on a shared zone. Medium next to either extreme is counted as minor.</li>
+        <li><strong>It is not an irrigation review.</strong> It never reads the irrigation plan. It does not know your valves, your zones, your bed edges, or drip from spray. It is a check on the planting, done before the irrigation is drawn around it.</li>
+      </ol>
+      <p class="prose-note">Where the plant data comes from: USDA PLANTS where it has the species, AI research for the rest, each value kept with its source. Both checks are only as good as that data, so review it in the Plant Library before a report goes to a client. The full report below lists the value used for every plant.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full report</p>
+  <h2 class="feature__title reveal">Three sheets, <em>254 callouts.</em></h2>
+  <p class="feature__lede reveal">One run on a finished Garrison Jones planting-plan set in Plano, Texas, on September 2, 2026. Every flagged row is here, along with the light band and water use the run assumed for each plant, so you can judge the flags for yourself.</p>
+
+  {{example_sunshade}}
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a finished plan.</h2>
+      <p class="band__text">On a 30-minute call we'll run it against its site and walk the flags with you.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>

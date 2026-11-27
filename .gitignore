@@ -1,3 +1,14 @@
 Thumbs.db
 .DS_Store
 desktop.ini
+
+demo/_work/
+demo/__pycache__/
+
+# working files that are not part of the website
+demo/
+docs/
+media/a_notes.json
+media/b_notes.json
+# withheld on the site until the sketch read is fixed
+media/plant-list-schedule.mp4

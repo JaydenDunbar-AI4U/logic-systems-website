@@ -1,0 +1,94 @@
+<!-- Long-form sections for /tools/set-hyperlinks/. The example block is rendered by
+     build.py from _src/examples/set-hyperlinks.json. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">The final set in, <em>a clickable set out.</em></h2>
+  <p class="feature__lede reveal">It is the last thing you do before a set goes out. You hand it the PDF the office plots and it hands back a linked copy, with a report of everything it linked.</p>
+
+  <ol class="tour">
+{{include:step-make-project}}
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open Set Hyperlinks</h3>
+        <p>Open the project. Set Hyperlinks sits in the last step, Review and QA. Press <strong>Open Tool</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Give it the final set</h3>
+        <p>Press <strong>Link a CD-set PDF</strong> and pick the final set: the vector PDF the office plots, not a scan. It reads the sheets, indexes the sheet numbers and details, writes the links, and saves. The recorded seven-sheet set took about two seconds.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · A run in progress</div>
+        <div class="shot__scroll"><img src="/media/set-hyperlinks/step-3-progress.png" width="1320" height="300" loading="lazy" alt="A progress panel titled Hyperlinking the CD set, part way through reading the sheets, with the stages still to come: indexing sheet numbers and details, writing hyperlinks, and saving deliverables."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Read what it linked</h3>
+        <p>The result lists each sheet with its title and the details found on it, then every link: the sheet it is on, what it says, where it goes, and whether it zooms to a detail. Preview the set, or download the linked PDF and the report. The original PDF is left untouched.</p>
+        <p><a class="tour__more" href="#example">See a full report <span aria-hidden="true">↓</span></a></p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Sheets and links</div>
+        <div class="shot__scroll"><img src="/media/set-hyperlinks/step-4-result.png" width="1320" height="636" loading="lazy" alt="The result table: seven sheets from LP101 to LP601 with their titles, the details indexed on each, and the number of links leaving each sheet, above the start of the list of links created."></div>
+      </figure>
+    </li>
+  </ol>
+  <p class="tour__note reveal">The two screens are frames from the screen recording on this page, which was filmed in the app's light theme.</p>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> How it reads a set</p>
+  <h2 class="feature__title reveal">It finds the sheet numbers <em>the way you would.</em></h2>
+  <p class="feature__lede reveal">There is no AI in this tool. It reads the text already in the PDF and applies a handful of rules about how a CD set is laid out.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>What gets written</h3>
+      <dl class="source-rows">
+        <div><dt>Detail links</dt><dd>A callout such as REF. 3/LP501 opens the target sheet zoomed to that detail. A compound callout such as 4 &amp; 5/LP501 gets one link for each detail.</dd></div>
+        <div><dt>Matchlines</dt><dd>A matchline note jumps to the sheet it names. When the note uses a different prefix from the sheet, such as LX103 for sheet LP103, it is matched by the number and marked that way in the report.</dd></div>
+        <div><dt>Sheet refs</dt><dd>Plain sheet references, including lists of sheets, jump to their page.</dd></div>
+        <div><dt>Page labels</dt><dd>The thumbnail strip reads LP101 instead of 1.</dd></div>
+        <div><dt>Bookmarks</dt><dd>One for each sheet, with its title.</dd></div>
+        <div><dt>A report</dt><dd>Every sheet, every link, and anything it could not resolve.</dd></div>
+      </dl>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>The rules it follows</h3>
+      <ol class="steps">
+        <li><strong>The title block votes.</strong> It sits in the same place on every page, so candidate sheet numbers vote by position across the set. A plant code that happens to look like a sheet number is scattered over the drawing and loses.</li>
+        <li><strong>A detail bubble has a scale beside it.</strong> A large number on its own with a scale note or N.T.S. nearby is a detail. The same digits inside a valve tag or the revision block are not.</li>
+        <li><strong>Each detail gets its own area.</strong> A detail's bubble and title sit at the bottom left of its drawing, so the bubbles divide the sheet into cells, and a link zooms to its cell.</li>
+        <li><strong>Fractions are not references.</strong> A dimension such as 3/4 inch is never mistaken for a detail callout.</li>
+        <li><strong>It fails loudly.</strong> A PDF it cannot read stops the run, because a set that silently has no links looks finished. A reference it cannot resolve is listed, not dropped.</li>
+      </ol>
+      <p class="prose-note">These rules were measured on one office's sets. A title block or callout style it has not met may need a pattern added, which is part of onboarding.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full report</p>
+  <h2 class="feature__title reveal">Seven sheets, <em>eighteen links.</em></h2>
+  <p class="feature__lede reveal">One run on a Garrison Jones planting set, on September 2, 2026. This is the report it saved beside the linked PDF: every sheet it indexed and every link it wrote.</p>
+
+  {{example_links}}
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a finished set.</h2>
+      <p class="band__text">On a 30-minute call we'll link it and you can click through it yourself.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>

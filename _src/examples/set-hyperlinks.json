@@ -1,0 +1,243 @@
+{
+  "_about": "Set Hyperlinks report shown in full on /tools/set-hyperlinks/. Copied from the report the app wrote for one run; link rectangles, the PDF's file name and the project's name are left out.",
+  "gate": {
+    "cleared": false,
+    "notes": [
+      "the sheet list and references are from a studio client's CD set",
+      "the result screen is a recording frame (light theme)"
+    ]
+  },
+  "generated_at": "2026-09-02 15:27",
+  "pages": 7,
+  "links_total": 18,
+  "links_by_kind": {
+    "detail_ref": 7,
+    "matchline": 11
+  },
+  "links_detail_zoom": 7,
+  "sheets": [
+    {
+      "sheet": "LP101",
+      "title": "PLANTING PLAN",
+      "details_indexed": [],
+      "links_out": 5
+    },
+    {
+      "sheet": "LP102",
+      "title": "PLANTING PLAN",
+      "details_indexed": [],
+      "links_out": 6
+    },
+    {
+      "sheet": "LP103",
+      "title": "PLANTING PLAN",
+      "details_indexed": [],
+      "links_out": 5
+    },
+    {
+      "sheet": "LP104",
+      "title": "LVL 22 TERRACE PLAN",
+      "details_indexed": [
+        "1",
+        "2"
+      ],
+      "links_out": 0
+    },
+    {
+      "sheet": "LP104A",
+      "title": "LVL 22 TERRACE PLAN",
+      "details_indexed": [
+        "1"
+      ],
+      "links_out": 0
+    },
+    {
+      "sheet": "LP501",
+      "title": "PLANTING DETAILS",
+      "details_indexed": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "links_out": 2
+    },
+    {
+      "sheet": "LP601",
+      "title": "PLANTING NOTES & SCHEDULE",
+      "details_indexed": [],
+      "links_out": 0
+    }
+  ],
+  "links": [
+    {
+      "from": "LP101",
+      "text": "3/LP501",
+      "to": "LP501",
+      "kind": "detail_ref",
+      "detail": "3",
+      "dest": "detail",
+      "resolution": "exact"
+    },
+    {
+      "from": "LP101",
+      "text": "3/LP501",
+      "to": "LP501",
+      "kind": "detail_ref",
+      "detail": "3",
+      "dest": "detail",
+      "resolution": "exact"
+    },
+    {
+      "from": "LP101",
+      "text": "MATCHLINE LX103",
+      "to": "LP103",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP101",
+      "text": "MATCHLINE LX102",
+      "to": "LP102",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP101",
+      "text": "MATCHLINE LX103",
+      "to": "LP103",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP102",
+      "text": "3/LP501",
+      "to": "LP501",
+      "kind": "detail_ref",
+      "detail": "3",
+      "dest": "detail",
+      "resolution": "exact"
+    },
+    {
+      "from": "LP102",
+      "text": "3/LP501",
+      "to": "LP501",
+      "kind": "detail_ref",
+      "detail": "3",
+      "dest": "detail",
+      "resolution": "exact"
+    },
+    {
+      "from": "LP102",
+      "text": "MATCHLINE LX103",
+      "to": "LP103",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP102",
+      "text": "MATCHLINE LX103",
+      "to": "LP103",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP102",
+      "text": "MATCHLINE LX101",
+      "to": "LP101",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP102",
+      "text": "MATCHLINE LX101",
+      "to": "LP101",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP103",
+      "text": "3/LP501",
+      "to": "LP501",
+      "kind": "detail_ref",
+      "detail": "3",
+      "dest": "detail",
+      "resolution": "exact"
+    },
+    {
+      "from": "LP103",
+      "text": "MATCHLINE LX101",
+      "to": "LP101",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP103",
+      "text": "MATCHLINE LX102",
+      "to": "LP102",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP103",
+      "text": "MATCHLINE LX102",
+      "to": "LP102",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP103",
+      "text": "MATCHLINE LX101",
+      "to": "LP101",
+      "kind": "matchline",
+      "detail": null,
+      "dest": "page",
+      "resolution": "fuzzy"
+    },
+    {
+      "from": "LP501",
+      "text": "4",
+      "to": "LP501",
+      "kind": "detail_ref",
+      "detail": "4",
+      "dest": "detail",
+      "resolution": "exact"
+    },
+    {
+      "from": "LP501",
+      "text": "5/LP501",
+      "to": "LP501",
+      "kind": "detail_ref",
+      "detail": "5",
+      "dest": "detail",
+      "resolution": "exact"
+    }
+  ],
+  "unresolved": [],
+  "notes": []
+}

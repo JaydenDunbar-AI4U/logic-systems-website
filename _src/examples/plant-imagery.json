@@ -1,0 +1,383 @@
+{
+  "sheet_title": "Preliminary Plant Palette",
+  "location": "Plano, TX",
+  "generated": "2026-09-02",
+  "sheets": [
+    {
+      "number": "S1",
+      "image": {
+        "full": {
+          "src": "/media/plant-imagery/sheet-1.jpg",
+          "width": 2600,
+          "height": 1857
+        },
+        "page": {
+          "src": "/media/plant-imagery/sheet-1-1600.jpg",
+          "width": 1600,
+          "height": 1143
+        }
+      },
+      "plants": [
+        {
+          "label": "Shumard Oak",
+          "botanical_name": "Quercus shumardii",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Quercus_shumardii",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Southern Live Oak",
+          "botanical_name": "Quercus virginiana",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Quercus_virginiana",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Pond Cypress",
+          "botanical_name": "Taxodium ascendens",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Taxodium_ascendens",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Princeton American Elm",
+          "botanical_name": "Ulmus americana 'Princeton'",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Ulmus_americana_'Princeton'",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Cedar Elm",
+          "botanical_name": "Ulmus crassifolia",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Ulmus_crassifolia",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Claudia Wannamaker Magnolia",
+          "botanical_name": "Magnolia grandiflora `Claudia Wannamaker`",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Magnolia_grandiflora",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Dura Heat River Birch",
+          "botanical_name": "Betula nigra `BNMTF`",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Betula_nigra",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Texas Redbud",
+          "botanical_name": "Cercis canadensis texensis",
+          "band": "TREES",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/48500",
+          "license": "cc-by-nc",
+          "author": "(c) Chuck Sexton, some rights reserved (CC BY-NC), uploaded by Chuck Sexton"
+        },
+        {
+          "label": "Possumhaw",
+          "botanical_name": "Ilex decidua",
+          "band": "TREES",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/120006",
+          "license": "cc-by-nc",
+          "author": "(c) Thomas Shahan, some rights reserved (CC BY-NC), uploaded by Thomas Shahan"
+        },
+        {
+          "label": "Yaupon Holly",
+          "botanical_name": "Ilex vomitoria",
+          "band": "TREES",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/119955",
+          "license": "cc-by",
+          "author": "(c) Laura Clark, some rights reserved (CC BY), uploaded by Laura Clark"
+        },
+        {
+          "label": "Natchez Crape Myrtle",
+          "botanical_name": "Lagerstroemia indica x fauriei 'Natchez'",
+          "band": "TREES",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Lagerstroemia_indica",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Prostrate Plum Yew",
+          "botanical_name": "Cephalotaxus harringtonia 'Prostrata'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Cephalotaxus_harringtonii",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Holly Fern",
+          "botanical_name": "Cyrtomium falcatum",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/76595",
+          "license": "cc-by-nc-sa",
+          "author": "(c) Jani Järvi, some rights reserved (CC BY-NC-SA), uploaded by Jani Järvi"
+        },
+        {
+          "label": "Little Lime Panicle Hydrangea",
+          "botanical_name": "Hydrangea paniculata 'Jane'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Hydrangea_paniculata",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Chapel Hill Yellow Lantana",
+          "botanical_name": "Lantana x 'Chapel Hill Yellow'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/370492",
+          "license": "cc-by-nc",
+          "author": "(c) Dwight Bohlmeyer, some rights reserved (CC BY-NC), uploaded by Dwight Bohlmeyer"
+        }
+      ]
+    },
+    {
+      "number": "S2",
+      "image": {
+        "full": {
+          "src": "/media/plant-imagery/sheet-2.jpg",
+          "width": 2600,
+          "height": 1857
+        },
+        "page": {
+          "src": "/media/plant-imagery/sheet-2-1600.jpg",
+          "width": 1600,
+          "height": 1143
+        }
+      },
+      "plants": [
+        {
+          "label": "Turk's Cap",
+          "botanical_name": "Malvaviscus drummondii",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/120942",
+          "license": "see source page",
+          "author": "(c) Lex García, all rights reserved, uploaded by Lex García"
+        },
+        {
+          "label": "Purple And Bloom Sage",
+          "botanical_name": "Salvia guaranitica 'Purple and Bloom'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/346173",
+          "license": "cc-by",
+          "author": "(c) Tomás Carranza Perales, some rights reserved (CC BY), uploaded by Tomás Carranza Perales"
+        },
+        {
+          "label": "Wintergreen Korean Boxwood",
+          "botanical_name": "Buxus sinica insularis 'Wintergreen'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/1582517",
+          "license": "see source page",
+          "author": "(c) Taewoo Kim, all rights reserved, uploaded by Taewoo Kim"
+        },
+        {
+          "label": "Katrina African Iris",
+          "botanical_name": "Dietes x 'Nola Alba'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/1603039",
+          "license": "cc-by-nc",
+          "author": "(c) Weverton Jr., some rights reserved (CC BY-NC), uploaded by Weverton Jr."
+        },
+        {
+          "label": "Leopard Plant",
+          "botanical_name": "Farfugium japonicum",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Farfugium_japonicum",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Japanese Fatsia",
+          "botanical_name": "Fatsia japonica",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/126735",
+          "license": "cc-by-nc-sa",
+          "author": "(c) Napocesco, some rights reserved (CC BY-NC-SA)"
+        },
+        {
+          "label": "Dwarf Yaupon Holly",
+          "botanical_name": "Ilex vomitoria 'Nana'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Ilex_vomitoria",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Nellie R. Stevens Holly",
+          "botanical_name": "Ilex x 'Nellie R. Stevens'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikimedia_commons",
+          "page": "https://commons.wikimedia.org/wiki/File:Ilex_x_Nellie_R_0zz.jpg",
+          "license": "CC BY-SA 4.0",
+          "author": "Photo by David J. Stang"
+        },
+        {
+          "label": "Chinese Fringe Flower",
+          "botanical_name": "Loropetalum chinense",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Loropetalum_chinense",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Purple Daydream Dwarf Loropetalum",
+          "botanical_name": "Loropetalum chinense rubrum 'PIILC-III'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Loropetalum_chinense",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Oregon Grape",
+          "botanical_name": "Mahonia aquifolium",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/126887",
+          "license": "see source page",
+          "author": "(c) Riley Cameron, all rights reserved, uploaded by Riley Cameron"
+        },
+        {
+          "label": "Dwarf Southern Wax Myrtle",
+          "botanical_name": "Myrica pusilla",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "wikipedia",
+          "page": "https://en.wikipedia.org/wiki/Myrica_cerifera",
+          "license": "see source page",
+          "author": ""
+        },
+        {
+          "label": "Yew Podocarpus",
+          "botanical_name": "Podocarpus macrophyllus",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/135329",
+          "license": "see source page",
+          "author": "(c) Agnes Trekker, all rights reserved, uploaded by Agnes Trekker"
+        },
+        {
+          "label": "Upright White Rosemary",
+          "botanical_name": "Rosmarinus officinalis 'Upright White'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/636795",
+          "license": "see source page",
+          "author": "(c) Frank Walther, all rights reserved, uploaded by Frank Walther"
+        },
+        {
+          "label": "Dwarf Palmetto",
+          "botanical_name": "Sabal minor",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/81804",
+          "license": "cc-by",
+          "author": "(c) Larry D. Moore, some rights reserved (CC BY)"
+        }
+      ]
+    },
+    {
+      "number": "S3",
+      "image": {
+        "full": {
+          "src": "/media/plant-imagery/sheet-3.jpg",
+          "width": 2600,
+          "height": 1857
+        },
+        "page": {
+          "src": "/media/plant-imagery/sheet-3-1600.jpg",
+          "width": 1600,
+          "height": 1143
+        }
+      },
+      "plants": [
+        {
+          "label": "Catlin's Giant Carpet Bugle",
+          "botanical_name": "Ajuga reptans 'Catlin's Giant'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/56099",
+          "license": "cc-by",
+          "author": "(c) Nasser Halaweh, some rights reserved (CC BY), uploaded by Nasser Halaweh"
+        },
+        {
+          "label": "Purple-leaf Wintercreeper",
+          "botanical_name": "Euonymus fortunei 'Colorata'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/130893",
+          "license": "see source page",
+          "author": "(c) Carolyn LaMotte, all rights reserved, uploaded by Carolyn LaMotte"
+        },
+        {
+          "label": "Evergreen Giant Lilyturf",
+          "botanical_name": "Liriope muscari 'Evergreen Giant'",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/223938",
+          "license": "see source page",
+          "author": "(c) yongzhe, all rights reserved, uploaded by yongzhe"
+        },
+        {
+          "label": "Creeping Jenny",
+          "botanical_name": "Lysimachia nummularia",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/51809",
+          "license": "cc-by-nc",
+          "author": "(c) miroslavamalovcova, some rights reserved (CC BY-NC)"
+        },
+        {
+          "label": "Japanese Pachysandra",
+          "botanical_name": "Pachysandra terminalis",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/142928",
+          "license": "cc-by-sa",
+          "author": "(c) Algirdas, some rights reserved (CC BY-SA)"
+        },
+        {
+          "label": "Bushy Skullcap",
+          "botanical_name": "Scutellaria wrightii",
+          "band": "SHRUBS AND GROUNDCOVER",
+          "source": "inaturalist",
+          "page": "https://www.inaturalist.org/taxa/53913",
+          "license": "cc-by-nc",
+          "author": "(c) Bob O'Kennon, some rights reserved (CC BY-NC), uploaded by Bob O'Kennon"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

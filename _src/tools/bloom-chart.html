@@ -1,0 +1,105 @@
+<!-- Long-form sections for /tools/bloom-chart/. Poured into tool.html at its feature slot.
+     The example block is rendered by build.py from _src/examples/bloom-chart.json. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A plant schedule in, <em>the year at a glance out.</em></h2>
+  <p class="feature__lede reveal">You point it at the plants. It finds when each one blooms and in what color, draws the chart, and hands you the table it drew from so you can correct it.</p>
+
+  <ol class="tour">
+{{include:step-make-project}}
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open the Bloom Chart</h3>
+        <p>Open the project. The chart sits in step 2, Concept and Schematic Design, where the app lists it as Seasonal Interest / Bloom Chart. Press <strong>Open Tool</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Choose where the plants come from</h3>
+        <p><strong>Chart from planting-plan PDF</strong> reads the plant schedule sheet straight out of a CD set and charts exactly those plants. <strong>Generate chart</strong> uses the plant list the project already has from Sketch to Schedule. <strong>Re-render</strong> redraws the chart from saved data with no new research.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Seasonal Interest / Bloom Chart</div>
+        <div class="shot__scroll"><img src="/media/bloom-chart/step-3-source.png" width="1368" height="136" loading="lazy" alt="The Bloom Chart screen: a short description of the chart above three buttons, Chart from planting-plan PDF, Generate chart, and Re-render (no AI)."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Read the chart</h3>
+        <p>The chart appears on the page with four downloads: SVG, PNG, a self-contained HTML page, and the data as JSON. The plant list it was drawn from is printed on the sheet, so nobody has to ask which schedule this was.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Chart preview</div>
+        <div class="shot__scroll"><img src="/media/bloom-chart/step-4-chart.png" width="1336" height="488" loading="lazy" alt="The chart preview panel with download buttons for SVG, PNG, HTML, and JSON, above the top of the seasonal interest chart: the garden color by month strip and the first rows of canopy and ornamental trees."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">05</span>
+        <h3>Check the dates</h3>
+        <p>Under the chart is a table of every plant: habit, evergreen shade, bloom window, flower color. A dot marks rows that are still AI-researched. Correct anything that looks off and press <strong>Save</strong>, which marks the row as validated by you, then <strong>Re-render</strong>.</p>
+        <p><a class="tour__more" href="#example">See a full chart <span aria-hidden="true">↓</span></a></p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Review and validate</div>
+        <div class="shot__scroll"><img src="/media/bloom-chart/step-5-review.png" width="1336" height="748" loading="lazy" alt="The review table: one row per plant with drop-downs for habit and evergreen shade, a blooms checkbox, bloom window months, a flower color swatch and name, a status chip reading AI with a confidence score, and a Save button."></div>
+      </figure>
+    </li>
+  </ol>
+  <p class="tour__note reveal">Screens 3 to 5 are frames from the screen recording on this page, which was filmed in the app's light theme.</p>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> Where the dates come from</p>
+  <h2 class="feature__title reveal">Researched once, <em>then yours to correct.</em></h2>
+  <p class="feature__lede reveal">A bloom chart is only as good as its dates. The app researches them once for each plant, says how sure it is, and never overwrites a row you have corrected.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>Where a row's data comes from</h3>
+      <dl class="source-rows">
+        <div><dt>The plant</dt><dd>Each schedule line is matched to the plant library by its code, then its botanical name, then a strict species match. A plant the library has not met is added, so its research is kept.</dd></div>
+        <div><dt>The research</dt><dd>One AI lookup for each plant, given what the library already holds on it: category, zones, and the schedule's own remarks.</dd></div>
+        <div><dt>The score</dt><dd>Every researched row carries its source, a confidence score, and a date. A row under 0.7 is flagged for review on the chart.</dd></div>
+        <div><dt>Your fixes</dt><dd>A row you save is marked validated. Validated rows are never researched again and never overwritten.</dd></div>
+        <div><dt>Left out</dt><dd>Seed and planting mixes, and sod. There is no honest single bloom window for a mix.</dd></div>
+      </dl>
+      <p class="prose-note">There is no public database behind these dates. The check on the research is your review, which is why the table sits on the same page as the chart.</p>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>How the chart is drawn</h3>
+      <ol class="steps">
+        <li><strong>Color by month.</strong> Each month stacks the flower colors showing that month. A band's height follows the square root of the plant's quantity, so a mass planting reads stronger without a large groundcover count erasing the trees.</li>
+        <li><strong>Evergreens as structure.</strong> Evergreens run all year as a light, medium, or dark green band, and sit under every month as its base.</li>
+        <li><strong>Bloom windows as bars.</strong> Each bar is drawn in the flower's color and fades at both ends. A flowering evergreen gets both the band and the bar.</li>
+        <li><strong>A blank row means missing data.</strong> A deciduous plant with no showy bloom still gets a pale in-leaf band, so an empty row is never mistaken for nothing to show.</li>
+        <li><strong>One drawing, two files.</strong> The SVG and the PNG are painted from the same instructions, so they cannot drift apart.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full chart</p>
+  <h2 class="feature__title reveal">Thirty-seven plants, <em>twelve months.</em></h2>
+  <p class="feature__lede reveal">The plant schedule of a Garrison Jones planting plan in Plano, Texas, charted on September 2, 2026. The chart is the tool's own drawing. Under it is every row of data it was drawn from. All 37 rows are AI-researched and none had been validated yet, which is how a chart arrives before anyone has reviewed it.</p>
+
+  {{example_bloom}}
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a plant schedule.</h2>
+      <p class="band__text">On a 30-minute call we'll chart it, and you can check the dates against what you know.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>

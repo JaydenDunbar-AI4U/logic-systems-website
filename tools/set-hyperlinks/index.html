@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set Hyperlinks | Logic Systems</title>
+<meta name="description" content="Set Hyperlinks makes every detail reference, matchline, and sheet callout in a final vector CD set clickable, with detail links zoomed to the detail, sheet numbers as page labels, and a bookmark per sheet.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/set-hyperlinks/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Set Hyperlinks | Logic Systems">
+<meta property="og:description" content="Set Hyperlinks makes every detail reference, matchline, and sheet callout in a final vector CD set clickable, with detail links zoomed to the detail, sheet numbers as page labels, and a bookmark per sheet.">
+<meta property="og:url" content="https://logicsystems.tech/tools/set-hyperlinks/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Set Hyperlinks | Logic Systems">
+<meta name="twitter:description" content="Set Hyperlinks makes every detail reference, matchline, and sheet callout in a final vector CD set clickable, with detail links zoomed to the detail, sheet numbers as page labels, and a bookmark per sheet.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Set Hyperlinks", "description": "Set Hyperlinks makes every detail reference, matchline, and sheet callout in a final vector CD set clickable, with detail links zoomed to the detail, sheet numbers as page labels, and a bookmark per sheet.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/set-hyperlinks/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Set Hyperlinks", "item": "https://logicsystems.tech/tools/set-hyperlinks/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 5 · Review and QA · In the desktop app </p>
+  <h1 class="page-head__title reveal">Set Hyperlinks</h1>
+  <p class="page-head__tags reveal">Final CD set · Detail zoom · Page labels · Bookmarks</p>
+  <p class="page-head__lede reveal">The manual Bluebeam hyperlink pass, gone. Every detail reference, matchline, and sheet callout in the final set becomes a link, and detail links open zoomed to the detail.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">How it reads a set</a><a href="#example">A full report</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>The tool reads the vector text of every sheet, indexes sheet numbers and titles from the title blocks, and finds the references: detail callouts like REF. 3/LP501 (compound ones like 4 &amp; 5/LP501 get one link per detail), matchline notes like MATCHLINE LX103, and plain SHEET LP501 references. Each becomes a PDF link. Detail links use a fit-to-rectangle destination, so they open on the target sheet zoomed to that detail, the way a Bluebeam snapshot view would.</p><p>Two bonuses that reviewers notice: the PDF's page labels become the sheet numbers, so the thumbnail strip reads LP101 instead of 1, and every sheet gets a bookmark with its title. A report lists every link and anything it could not resolve.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>The final CD set as a vector PDF (not a scan)</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>The linked set as a new PDF, original untouched</li>
+<li>A hyperlink report: sheets and titles, every link, unresolved references</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>Needs vector text. A rasterized or scanned set has nothing to read.</li>
+<li>Reference styles are matched by pattern; an office with an unusual callout convention gets a quick pattern added during onboarding.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>No internet needed for a run</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot reveal" data-video="/media/set-hyperlinks.mp4" data-youtube="">
+  <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Set Hyperlinks demo">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Screen recording · 25 s</span>
+  </div>
+  <figcaption><strong>A seven-sheet set: 18 cross-references linked, 7 zoomed to their detail, none unresolved.</strong></figcaption>
+</figure>
+<ul class="film-facts reveal"><li>Real run on a Garrison Jones seven-sheet planting set (LP101 to LP601)</li><li>18 links: 7 detail references with zoom, 11 matchlines; 0 unresolved</li><li>Run took 2 seconds. Shown uncut</li></ul>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">The final set in, <em>a clickable set out.</em></h2>
+  <p class="feature__lede reveal">It is the last thing you do before a set goes out. You hand it the PDF the office plots and it hands back a linked copy, with a report of everything it linked.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Make a project</h3>
+        <p>On the dashboard, give the job a name, a project code, and a location, then press <strong>Initialize Project</strong>. Everything a tool produces for that job is filed under it. If the job is already on your project list from an earlier tool, open it and skip this step.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Dashboard</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-1-create-project.png" width="1365" height="445" loading="lazy" alt="The app dashboard: a Projects list holding one project, The Park at Legacy, beside a Create New Project form with Project Name, Project Code, and Location fields and an Initialize Project button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open Set Hyperlinks</h3>
+        <p>Open the project. Set Hyperlinks sits in the last step, Review and QA. Press <strong>Open Tool</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Give it the final set</h3>
+        <p>Press <strong>Link a CD-set PDF</strong> and pick the final set: the vector PDF the office plots, not a scan. It reads the sheets, indexes the sheet numbers and details, writes the links, and saves. The recorded seven-sheet set took about two seconds.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · A run in progress</div>
+        <div class="shot__scroll"><img src="/media/set-hyperlinks/step-3-progress.png" width="1320" height="300" loading="lazy" alt="A progress panel titled Hyperlinking the CD set, part way through reading the sheets, with the stages still to come: indexing sheet numbers and details, writing hyperlinks, and saving deliverables."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Read what it linked</h3>
+        <p>The result lists each sheet with its title and the details found on it, then every link: the sheet it is on, what it says, where it goes, and whether it zooms to a detail. Preview the set, or download the linked PDF and the report. The original PDF is left untouched.</p>
+        <p><a class="tour__more" href="#example">See a full report <span aria-hidden="true">↓</span></a></p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Sheets and links</div>
+        <div class="shot__scroll"><img src="/media/set-hyperlinks/step-4-result.png" width="1320" height="636" loading="lazy" alt="The result table: seven sheets from LP101 to LP601 with their titles, the details indexed on each, and the number of links leaving each sheet, above the start of the list of links created."></div>
+      </figure>
+    </li>
+  </ol>
+  <p class="tour__note reveal">The two screens are frames from the screen recording on this page, which was filmed in the app's light theme.</p>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> How it reads a set</p>
+  <h2 class="feature__title reveal">It finds the sheet numbers <em>the way you would.</em></h2>
+  <p class="feature__lede reveal">There is no AI in this tool. It reads the text already in the PDF and applies a handful of rules about how a CD set is laid out.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>What gets written</h3>
+      <dl class="source-rows">
+        <div><dt>Detail links</dt><dd>A callout such as REF. 3/LP501 opens the target sheet zoomed to that detail. A compound callout such as 4 &amp; 5/LP501 gets one link for each detail.</dd></div>
+        <div><dt>Matchlines</dt><dd>A matchline note jumps to the sheet it names. When the note uses a different prefix from the sheet, such as LX103 for sheet LP103, it is matched by the number and marked that way in the report.</dd></div>
+        <div><dt>Sheet refs</dt><dd>Plain sheet references, including lists of sheets, jump to their page.</dd></div>
+        <div><dt>Page labels</dt><dd>The thumbnail strip reads LP101 instead of 1.</dd></div>
+        <div><dt>Bookmarks</dt><dd>One for each sheet, with its title.</dd></div>
+        <div><dt>A report</dt><dd>Every sheet, every link, and anything it could not resolve.</dd></div>
+      </dl>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>The rules it follows</h3>
+      <ol class="steps">
+        <li><strong>The title block votes.</strong> It sits in the same place on every page, so candidate sheet numbers vote by position across the set. A plant code that happens to look like a sheet number is scattered over the drawing and loses.</li>
+        <li><strong>A detail bubble has a scale beside it.</strong> A large number on its own with a scale note or N.T.S. nearby is a detail. The same digits inside a valve tag or the revision block are not.</li>
+        <li><strong>Each detail gets its own area.</strong> A detail's bubble and title sit at the bottom left of its drawing, so the bubbles divide the sheet into cells, and a link zooms to its cell.</li>
+        <li><strong>Fractions are not references.</strong> A dimension such as 3/4 inch is never mistaken for a detail callout.</li>
+        <li><strong>It fails loudly.</strong> A PDF it cannot read stops the run, because a set that silently has no links looks finished. A reference it cannot resolve is listed, not dropped.</li>
+      </ol>
+      <p class="prose-note">These rules were measured on one office's sets. A title block or callout style it has not met may need a pattern added, which is part of onboarding.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full report</p>
+  <h2 class="feature__title reveal">Seven sheets, <em>eighteen links.</em></h2>
+  <p class="feature__lede reveal">One run on a Garrison Jones planting set, on September 2, 2026. This is the report it saved beside the linked PDF: every sheet it indexed and every link it wrote.</p>
+
+  <article class="outline outline--links">
+  <header class="outline__head">
+    <p class="outline__eyebrow">Set hyperlinks · one CD set</p>
+    <h3 class="outline__title">18 links across 7 sheets</h3>
+    <p class="outline__meta">Linked 2026-09-02 15:27</p>
+    <ul class="outline__counts"><li><b>7</b>sheets read</li><li><b>18</b>links written</li><li><b>7</b>zoom to their detail</li><li><b>11</b>matchlines</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Parts of this report"><ol><li><a href="#outline-sheets">Sheets</a></li><li><a href="#outline-links">Links created</a></li><li><a href="#outline-unresolved">Unresolved references</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-sheets"><h4>Sheets</h4><div class="table-wrap"><table class="data-table rep__table"><thead><tr><th>Sheet</th><th>Title</th><th>Details indexed</th><th>Links out</th></tr></thead><tbody><tr><td>LP101</td><td>PLANTING PLAN</td><td>none</td><td>5</td></tr><tr><td>LP102</td><td>PLANTING PLAN</td><td>none</td><td>6</td></tr><tr><td>LP103</td><td>PLANTING PLAN</td><td>none</td><td>5</td></tr><tr><td>LP104</td><td>LVL 22 TERRACE PLAN</td><td>1, 2</td><td>0</td></tr><tr><td>LP104A</td><td>LVL 22 TERRACE PLAN</td><td>1</td><td>0</td></tr><tr><td>LP501</td><td>PLANTING DETAILS</td><td>1, 2, 3, 4, 5, 6, 7, 8, 9</td><td>2</td></tr><tr><td>LP601</td><td>PLANTING NOTES &amp; SCHEDULE</td><td>none</td><td>0</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-links"><h4>Links created</h4><div class="table-wrap"><table class="data-table rep__table"><thead><tr><th>On sheet</th><th>Reference</th><th>Goes to</th><th>Lands on</th><th>Matched</th></tr></thead><tbody><tr><td>LP101</td><td>3/LP501</td><td>LP501</td><td>zoom to detail 3</td><td>exact</td></tr><tr><td>LP101</td><td>3/LP501</td><td>LP501</td><td>zoom to detail 3</td><td>exact</td></tr><tr><td>LP101</td><td>MATCHLINE LX103</td><td>LP103</td><td>page</td><td>by sheet number</td></tr><tr><td>LP101</td><td>MATCHLINE LX102</td><td>LP102</td><td>page</td><td>by sheet number</td></tr><tr><td>LP101</td><td>MATCHLINE LX103</td><td>LP103</td><td>page</td><td>by sheet number</td></tr><tr><td>LP102</td><td>3/LP501</td><td>LP501</td><td>zoom to detail 3</td><td>exact</td></tr><tr><td>LP102</td><td>3/LP501</td><td>LP501</td><td>zoom to detail 3</td><td>exact</td></tr><tr><td>LP102</td><td>MATCHLINE LX103</td><td>LP103</td><td>page</td><td>by sheet number</td></tr><tr><td>LP102</td><td>MATCHLINE LX103</td><td>LP103</td><td>page</td><td>by sheet number</td></tr><tr><td>LP102</td><td>MATCHLINE LX101</td><td>LP101</td><td>page</td><td>by sheet number</td></tr><tr><td>LP102</td><td>MATCHLINE LX101</td><td>LP101</td><td>page</td><td>by sheet number</td></tr><tr><td>LP103</td><td>3/LP501</td><td>LP501</td><td>zoom to detail 3</td><td>exact</td></tr><tr><td>LP103</td><td>MATCHLINE LX101</td><td>LP101</td><td>page</td><td>by sheet number</td></tr><tr><td>LP103</td><td>MATCHLINE LX102</td><td>LP102</td><td>page</td><td>by sheet number</td></tr><tr><td>LP103</td><td>MATCHLINE LX102</td><td>LP102</td><td>page</td><td>by sheet number</td></tr><tr><td>LP103</td><td>MATCHLINE LX101</td><td>LP101</td><td>page</td><td>by sheet number</td></tr><tr><td>LP501</td><td>4</td><td>LP501</td><td>zoom to detail 4</td><td>exact</td></tr><tr><td>LP501</td><td>5/LP501</td><td>LP501</td><td>zoom to detail 5</td><td>exact</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-unresolved"><h4>Unresolved references</h4><p>None in this set. Every reference it found points at a sheet or detail in the PDF.</p></section></div>
+  </div>
+</article>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a finished set.</h2>
+      <p class="band__text">On a 30-minute call we'll link it and you can click through it yourself.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">18</span><span class="stat__label">cross-references linked in the filmed seven-sheet set</span></div><div class="stat reveal"><span class="stat__num">0</span><span class="stat__label">unresolved references in that run</span></div><div class="stat reveal"><span class="stat__num">2 s</span><span class="stat__label">run time for the set</span></div>
+  
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/auto-label/">Auto-Label</a><span>One command labels a finished CD planting sheet with office-style callouts that never cross.</span></li><li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a><span>Upload the finished planting plan and get a per-plant report of what will thrive and what will sulk.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/sun-shade/">← Sun &amp; Shade Check</a><a class="pager__next" href="/tools/crm/">Relationship CRM →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

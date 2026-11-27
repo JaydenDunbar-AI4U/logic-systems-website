@@ -1,0 +1,74 @@
+<!-- meta {"title": "Security & data", "description": "What leaves your machine when a Logic Systems tool runs, where it goes, who can see it, and how long it is kept. Written for the principal or IT contact who has to approve the install.", "path": "/security/", "nav": "security"} -->
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> Security &amp; data</p>
+  <h1 class="page-head__title reveal">What leaves<br>your machine.</h1>
+  <p class="page-head__lede reveal">This page is for whoever has to approve the install. It says what each tool sends, to whom, and what happens to it. No certifications are claimed here because none have been earned yet; what's below is the actual design.</p>
+</section>
+
+<section class="prose-page">
+  <h2 class="h-section reveal">The short version</h2>
+  <ul class="checks reveal">
+    <li><strong>Your drawings stay on your workstation.</strong> The AutoCAD tools run locally against the open drawing. No DWG is uploaded anywhere.</li>
+    <li><strong>Some tools send specific inputs to an AI model</strong> for a specific job: a sketch image to be read, a plan page to be analyzed, an address to be researched. Only what that job needs.</li>
+    <li><strong>The AI provider is Anthropic</strong>, through its commercial API, under terms that do not use your inputs to train its models. We don't operate our own model.</li>
+    <li><strong>Every tool checks in with our license server</strong> when it runs. That check carries your sign-in and a signature from a key held on that computer, not your project data.</li>
+    <li><strong>Outputs are yours.</strong> The agreement says so in writing, and we never use a client's name or drawings in marketing without written consent.</li>
+  </ul>
+
+  <h2 class="h-section reveal">What each tool transmits</h2>
+  <div class="table-wrap reveal">
+    <table class="data-table">
+      <thead><tr><th>Tool</th><th>Leaves the workstation</th><th>Goes to</th><th>Stays local</th></tr></thead>
+      <tbody>
+        <tr><td>Auto-Label</td><td>License check only</td><td>Logic Systems license server</td><td>The drawing, every label, the run log</td></tr>
+        <tr><td>DD to CD Plant Placer</td><td>The sketch image; license check</td><td>Anthropic API; license server</td><td>The DD drawing, the palette, all geometry</td></tr>
+        <tr><td>Site Discovery</td><td>The address and your notes; license check</td><td>Anthropic API with web search; license server</td><td>The outline files</td></tr>
+        <tr><td>Code Exhibit</td><td>The address, site numbers, and the site plan graphic; license check</td><td>Anthropic API with web search; license server</td><td>The exhibit files</td></tr>
+        <tr><td>Sketch to Schedule</td><td>The sketch image and optional palette sheet; license check</td><td>Anthropic API; license server</td><td>The plant list, every export</td></tr>
+        <tr><td>Plant Palette Imagery</td><td>Species names, for photo lookup; license check</td><td>Wikipedia, Wikimedia Commons, iNaturalist; license server</td><td>Your project, the sheets, your image library</td></tr>
+        <tr><td>Bloom Chart</td><td>Species names, when bloom data is researched; license check</td><td>Anthropic API; license server</td><td>The palette, the chart, your corrections</td></tr>
+        <tr><td>Seasonal Color Plans</td><td>Species names, when season data is researched; license check</td><td>Anthropic API; license server</td><td>The plan PDF, all renders</td></tr>
+        <tr><td>Sun &amp; Shade Check</td><td>Species names, when plant data is backfilled; license check</td><td>USDA PLANTS API, Anthropic API; license server</td><td>The plan PDF, the shade study, the report</td></tr>
+        <tr><td>Set Hyperlinks</td><td>License check only</td><td>License server</td><td>The PDF set, the linked set, the report</td></tr>
+        <tr><td>Relationship CRM</td><td>Names and firms being researched; Notion sync if you enable it</td><td>Anthropic API with web search; Notion API (optional); license server</td><td>The CRM database, Outlook imports</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose-note reveal">"License check" means your sign-in and a signature from a key held on that computer. Where a tool calls an AI model, the request travels through the license server on its way to Anthropic. The server records the time, the model, and the token counts for each license. It does not record the content.</p>
+
+  <h2 class="h-section reveal">The AI provider</h2>
+  <div class="prose reveal">
+    <p>Tools call Anthropic's Claude models through Anthropic's commercial API. Under those terms, inputs and outputs are not used to train Anthropic's models. Anthropic publishes its own retention policy for API data; as of this writing it describes deletion within a limited period after the request unless the data is flagged for a policy violation. Read it at <a href="https://privacy.claude.com/" target="_blank" rel="noopener">privacy.claude.com</a> rather than taking our paraphrase, and ask us if your office needs a zero-retention arrangement; that is a conversation we can have with the provider.</p>
+    <p>Web research tools (Site Discovery, Code Exhibit, the CRM) use the model's web search. Those searches carry the address or name you typed, the same way a search in a browser would.</p>
+  </div>
+
+  <h2 class="h-section reveal">Licensing and the always-online requirement</h2>
+  <div class="prose reveal">
+    <p>Each workstation is activated once with a license key, and each person signs in with their own account. The tools check in with the Logic Systems license server when they run, and the AI calls are made through that server rather than with a key stored on your machine. That is why an internet connection is required and why there is no offline mode. It is also what lets us revoke a seat the day a subscription ends and keep API credentials off client computers.</p>
+    <p>The license server is a Logic Systems service. Tokens are signed, seats are counted, and a revoked seat stops working at the next check.</p>
+  </div>
+
+  <h2 class="h-section reveal">On your workstation</h2>
+  <ul class="checks reveal">
+    <li>The desktop app binds to localhost only and is not reachable from the network.</li>
+    <li>Project files live in a data folder under the app's install, in plain formats you can open without us: PDF, JPG, SVG, XLSX, CSV, JSON, LISP.</li>
+    <li>Uninstalling removes the tools; your project folders stay where they are.</li>
+    <li>The AutoCAD plugin is a .NET bundle loaded from a trusted path; it does not modify AutoCAD's own files.</li>
+  </ul>
+
+  <h2 class="h-section reveal">What we would tell you if asked</h2>
+  <ul class="checks reveal">
+    <li><strong>No SOC 2, no ISO 27001.</strong> Logic Systems is one person, founded in 2026. A security review of the code was done in August 2026 and the findings were fixed before the current release, but that is self-assessment, not an audit.</li>
+    <li><strong>Incident notice is in the agreement.</strong> If a security incident affects your data, you are notified without undue delay.</li>
+    <li><strong>Subprocessors today:</strong> Anthropic (AI), GitHub (hosts this website), Cloudflare (DNS), Notion (only if you connect the CRM). We'll name any change on request.</li>
+    <li><strong>Portfolio use needs your written OK.</strong> We don't put your logo or your sheets on this site unless you say so.</li>
+  </ul>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Have a questionnaire?</h2>
+      <p class="band__text">Send it. We answer every line in writing, including the ones where the honest answer is "not yet".</p>
+      <p><a class="btn btn--primary" href="/contact/" data-magnet>Send it over</a></p>
+    </div>
+  </div>
+</section>

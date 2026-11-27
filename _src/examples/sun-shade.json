@@ -1,0 +1,1928 @@
+{
+  "_about": "Sun & Shade Check result shown in full on /tools/sun-shade/. Rows and counts are copied from the report the app wrote for one run on a finished planting-plan set. The plan's file name and the project's name are deliberately not included here; the maps are frames from the screen recording of the same run.",
+  "gate": {
+    "cleared": false,
+    "notes": [
+      "the two maps show a studio client's site plan, building footprints and the studio's title block",
+      "the plant labels and schedule are from that client's planting-plan set",
+      "the maps are recording frames (light theme, screen resolution), not the full-size exports"
+    ]
+  },
+  "run_date": "2026-09-02",
+  "neighbor_ft": 12.0,
+  "schedule_species": 44,
+  "labels_total": 262,
+  "labels_checked": 254,
+  "labels_unchecked": 8,
+  "sheets_registered": [
+    {
+      "page": 1,
+      "sheet": "LP101",
+      "confidence": 0.6311
+    },
+    {
+      "page": 2,
+      "sheet": "LP102",
+      "confidence": 0.5833
+    },
+    {
+      "page": 3,
+      "sheet": "LP103",
+      "confidence": 0.6397
+    }
+  ],
+  "unchecked": [
+    {
+      "page": 4,
+      "sheet": "LP104",
+      "n_labels": 8,
+      "reason": "sheet is not at an engineer scale (detail/terrace level) — outside the ground site frame"
+    }
+  ],
+  "sun_counts": {
+    "ok": 169,
+    "marginal": 0,
+    "fail": 68,
+    "unknown": 17
+  },
+  "water_counts": {
+    "severe_pairs": 40,
+    "minor_pairs": 73,
+    "plants_in_conflict": 145,
+    "no_water_data": 17
+  },
+  "summary_lines": [
+    "254 of 262 labels checked on LP101, LP102, LP103 · 8 skipped (detail-level sheet)",
+    "Light: 169 ok · 68 wrong light (62 too shady, 3 too much sun, 3 afternoon scorch) · 17 no data/mix",
+    "Most affected: LOR GRE ×8 · LAG WHI ×7 · MYR PUS ×7 · SCU WRI ×6",
+    "Water: 53 labels in low↔high adjacency (27 species pairs) · 92 minor",
+    "Positions: 240 read at the leader tip (the plant) · 14 at the label · 11 moved off building masses"
+  ],
+  "summary_sun": {
+    "too_shady": 62,
+    "too_much_sun": 3,
+    "afternoon_scorch": 3
+  },
+  "summary_water": {
+    "severe_labels": 53,
+    "minor_labels": 92
+  },
+  "shots": {
+    "run-summary": {
+      "src": "/media/sun-shade/run-summary.png",
+      "width": 1272,
+      "height": 444
+    },
+    "light-map": {
+      "src": "/media/sun-shade/light-map.png",
+      "width": 1236,
+      "height": 824
+    },
+    "light-table": {
+      "src": "/media/sun-shade/light-table.png",
+      "width": 1272,
+      "height": 836
+    },
+    "water-map": {
+      "src": "/media/sun-shade/water-map.png",
+      "width": 1236,
+      "height": 824
+    }
+  },
+  "sun_rows": [
+    {
+      "n": 1,
+      "sheet": "LP102",
+      "label": "(28) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 2,
+      "sheet": "LP102",
+      "label": "(24) FAR JAP",
+      "plant": "Giant Leopard Plant",
+      "measured": "part_sun",
+      "intense": 3.6,
+      "needs": "full_shade..part_sun",
+      "detail": "~3.6h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part_sun — scorch risk"
+    },
+    {
+      "n": 3,
+      "sheet": "LP102",
+      "label": "(1) ILE DEC",
+      "plant": "Possumhaw",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 4,
+      "sheet": "LP102",
+      "label": "(18) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 5,
+      "sheet": "LP102",
+      "label": "(36) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "measured": "part_shade",
+      "intense": 3.8,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~44% sun (part_shade); needs at least part_sun"
+    },
+    {
+      "n": 6,
+      "sheet": "LP102",
+      "label": "(2) ILE VO2",
+      "plant": "Yaupon Holly Tree",
+      "measured": "full_shade",
+      "intense": 2.1,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~27% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 7,
+      "sheet": "LP102",
+      "label": "(24) FAR JAP",
+      "plant": "Giant Leopard Plant",
+      "measured": "full_shade",
+      "intense": 2.2,
+      "needs": "full_shade..part_sun",
+      "detail": "~2.2h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part_sun — scorch risk"
+    },
+    {
+      "n": 8,
+      "sheet": "LP102",
+      "label": "(2) ILE VO2",
+      "plant": "Yaupon Holly Tree",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade · label sits over the building mass; checked at the nearest open ground"
+    },
+    {
+      "n": 9,
+      "sheet": "LP102",
+      "label": "(17) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 2.2,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~25% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 10,
+      "sheet": "LP102",
+      "label": "(50) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "measured": "part_shade",
+      "intense": 2.6,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~29% sun (part_shade); needs at least part_sun"
+    },
+    {
+      "n": 11,
+      "sheet": "LP102",
+      "label": "(31) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 1.8,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~21% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 12,
+      "sheet": "LP102",
+      "label": "(2) QUE SHU",
+      "plant": "Shumard Oak",
+      "measured": "full_shade",
+      "intense": 1.7,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~20% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 13,
+      "sheet": "LP102",
+      "label": "(3) ILE DEC",
+      "plant": "Possumhaw",
+      "measured": "full_shade",
+      "intense": 0.3,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~6% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 14,
+      "sheet": "LP102",
+      "label": "(16) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "measured": "full_shade",
+      "intense": 0.4,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~7% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 15,
+      "sheet": "LP102",
+      "label": "(2) ULM CRA",
+      "plant": "Cedar Elm",
+      "measured": "full_shade",
+      "intense": 1.5,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~19% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 16,
+      "sheet": "LP103",
+      "label": "(10) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade · label sits over the building mass; checked at the nearest open ground"
+    },
+    {
+      "n": 17,
+      "sheet": "LP103",
+      "label": "(20) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~16% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 18,
+      "sheet": "LP102",
+      "label": "(7) HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "measured": "full_shade",
+      "intense": 1.5,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~18% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 19,
+      "sheet": "LP103",
+      "label": "(17) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~3% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 20,
+      "sheet": "LP103",
+      "label": "(2) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~12% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 21,
+      "sheet": "LP103",
+      "label": "(2) BET NIG",
+      "plant": "Dura Heat® River Birch",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~21% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 22,
+      "sheet": "LP103",
+      "label": "(2) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~6% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 23,
+      "sheet": "LP102",
+      "label": "(134) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "measured": "full_shade",
+      "intense": 2.2,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~25% sun (full_shade); needs at least part_sun"
+    },
+    {
+      "n": 24,
+      "sheet": "LP103",
+      "label": "(5) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~23% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 25,
+      "sheet": "LP103",
+      "label": "(8) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 26,
+      "sheet": "LP103",
+      "label": "(33) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~24% sun (full_shade); needs at least part_sun"
+    },
+    {
+      "n": 27,
+      "sheet": "LP103",
+      "label": "(1) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "measured": "full_shade",
+      "intense": 0.4,
+      "needs": "full_sun..full_sun",
+      "detail": "gets only ~27% sun (full_shade); needs at least full_sun"
+    },
+    {
+      "n": 28,
+      "sheet": "LP103",
+      "label": "(7) SAL PBL",
+      "plant": "Purple and Bloom Sage",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_sun"
+    },
+    {
+      "n": 29,
+      "sheet": "LP103",
+      "label": "(47) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "measured": "part_shade",
+      "intense": 0.8,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~35% sun (part_shade); needs at least part_sun"
+    },
+    {
+      "n": 30,
+      "sheet": "LP102",
+      "label": "(2) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "measured": "full_shade",
+      "intense": 1.4,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~17% sun (full_shade); needs at least part_shade · label sits over the building mass; checked at the nearest open ground"
+    },
+    {
+      "n": 31,
+      "sheet": "LP102",
+      "label": "(2) ILE DEC",
+      "plant": "Possumhaw",
+      "measured": "full_shade",
+      "intense": 1.9,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~22% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 32,
+      "sheet": "LP102",
+      "label": "(32) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 1.9,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~22% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 33,
+      "sheet": "LP103",
+      "label": "(16) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "measured": "part_shade",
+      "intense": 0.8,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~37% sun (part_shade); needs at least part_sun"
+    },
+    {
+      "n": 34,
+      "sheet": "LP103",
+      "label": "(1) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "measured": "part_shade",
+      "intense": 0.8,
+      "needs": "full_sun..full_sun",
+      "detail": "gets only ~38% sun (part_shade); needs at least full_sun"
+    },
+    {
+      "n": 35,
+      "sheet": "LP102",
+      "label": "(59) SAL PBL",
+      "plant": "Purple and Bloom Sage",
+      "measured": "full_shade",
+      "intense": 2.1,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~28% sun (full_shade); needs at least part_sun"
+    },
+    {
+      "n": 36,
+      "sheet": "LP103",
+      "label": "(1) FAT JPN",
+      "plant": "Japanese Fatsia",
+      "measured": "full_sun",
+      "intense": 1.9,
+      "needs": "full_shade..part_sun",
+      "detail": "gets ~70% sun (full_sun); tolerates up to part_sun"
+    },
+    {
+      "n": 37,
+      "sheet": "LP103",
+      "label": "(1) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "measured": "part_sun",
+      "intense": 1.1,
+      "needs": "full_sun..full_sun",
+      "detail": "gets only ~53% sun (part_sun); needs at least full_sun"
+    },
+    {
+      "n": 38,
+      "sheet": "LP103",
+      "label": "(1) FAT JPN",
+      "plant": "Japanese Fatsia",
+      "measured": "full_sun",
+      "intense": 1.8,
+      "needs": "full_shade..part_sun",
+      "detail": "gets ~66% sun (full_sun); tolerates up to part_sun"
+    },
+    {
+      "n": 39,
+      "sheet": "LP101",
+      "label": "(2) BET NIG",
+      "plant": "Dura Heat® River Birch",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~24% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 40,
+      "sheet": "LP103",
+      "label": "(2) FAT JPN",
+      "plant": "Japanese Fatsia",
+      "measured": "full_sun",
+      "intense": 2.0,
+      "needs": "full_shade..part_sun",
+      "detail": "gets ~69% sun (full_sun); tolerates up to part_sun; ALSO ~2.0h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part_sun — scorch risk · label sits over the building mass; checked at the nearest open ground"
+    },
+    {
+      "n": 41,
+      "sheet": "LP101",
+      "label": "(80) SAL PBL",
+      "plant": "Purple and Bloom Sage",
+      "measured": "part_shade",
+      "intense": 0.8,
+      "needs": "part_sun..full_sun",
+      "detail": "gets only ~43% sun (part_shade); needs at least part_sun"
+    },
+    {
+      "n": 42,
+      "sheet": "LP101",
+      "label": "(6) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 43,
+      "sheet": "LP101",
+      "label": "(30) ILE NAN",
+      "plant": "Dwarf Yaupon Holly",
+      "measured": "full_shade",
+      "intense": 1.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~18% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 44,
+      "sheet": "LP101",
+      "label": "(5) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~3% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 45,
+      "sheet": "LP101",
+      "label": "(20) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade · label sits over the building mass; checked at the nearest open ground"
+    },
+    {
+      "n": 46,
+      "sheet": "LP101",
+      "label": "(7) POD MAC",
+      "plant": "Yew Podocarpus",
+      "measured": "full_shade",
+      "intense": 2.1,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~28% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 47,
+      "sheet": "LP101",
+      "label": "(3) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "measured": "full_shade",
+      "intense": 2.2,
+      "needs": "full_sun..full_sun",
+      "detail": "gets only ~26% sun (full_shade); needs at least full_sun"
+    },
+    {
+      "n": 48,
+      "sheet": "LP101",
+      "label": "(5) FAR JAP",
+      "plant": "Giant Leopard Plant",
+      "measured": "full_shade",
+      "intense": 2.2,
+      "needs": "full_shade..part_sun",
+      "detail": "~2.2h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part_sun — scorch risk"
+    },
+    {
+      "n": 49,
+      "sheet": "LP101",
+      "label": "(8) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "measured": "full_shade",
+      "intense": 1.4,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~17% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 50,
+      "sheet": "LP101",
+      "label": "(7) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~5% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 51,
+      "sheet": "LP101",
+      "label": "(1) ULM PRI",
+      "plant": "Princeton American Elm",
+      "measured": "full_shade",
+      "intense": 2.1,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~24% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 52,
+      "sheet": "LP101",
+      "label": "(122) EUO COL",
+      "plant": "Purple-leaf Wintercreeper",
+      "measured": "full_shade",
+      "intense": 0.8,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~14% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 53,
+      "sheet": "LP101",
+      "label": "(57) EUO COL",
+      "plant": "Purple-leaf Wintercreeper",
+      "measured": "full_shade",
+      "intense": 0.8,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~14% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 54,
+      "sheet": "LP101",
+      "label": "(7) HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 55,
+      "sheet": "LP101",
+      "label": "(1) ULM CRA",
+      "plant": "Cedar Elm",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 56,
+      "sheet": "LP101",
+      "label": "(6) POD MAC",
+      "plant": "Yew Podocarpus",
+      "measured": "full_shade",
+      "intense": 1.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~6% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 57,
+      "sheet": "LP101",
+      "label": "(16) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 0.6,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~11% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 58,
+      "sheet": "LP101",
+      "label": "(1) ILE DEC",
+      "plant": "Possumhaw",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~7% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 59,
+      "sheet": "LP101",
+      "label": "(1) ULM CRA",
+      "plant": "Cedar Elm",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 60,
+      "sheet": "LP101",
+      "label": "(8) HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~0% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 61,
+      "sheet": "LP101",
+      "label": "(11) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 1.1,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~12% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 62,
+      "sheet": "LP101",
+      "label": "(84) EUO COL",
+      "plant": "Purple-leaf Wintercreeper",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~8% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 63,
+      "sheet": "LP101",
+      "label": "(1) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "measured": "part_sun",
+      "intense": 1.6,
+      "needs": "full_sun..full_sun",
+      "detail": "gets only ~56% sun (part_sun); needs at least full_sun"
+    },
+    {
+      "n": 64,
+      "sheet": "LP101",
+      "label": "(2) ILE DEC",
+      "plant": "Possumhaw",
+      "measured": "full_shade",
+      "intense": 0.4,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~12% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 65,
+      "sheet": "LP101",
+      "label": "(7) HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~7% sun (full_shade); needs at least part_shade · label sits over the building mass; checked at the nearest open ground"
+    },
+    {
+      "n": 66,
+      "sheet": "LP101",
+      "label": "(7) LOR GRE",
+      "plant": "Loropetalum",
+      "measured": "full_shade",
+      "intense": 0.0,
+      "needs": "part_shade..full_sun",
+      "detail": "gets only ~11% sun (full_shade); needs at least part_shade"
+    },
+    {
+      "n": 67,
+      "sheet": "LP101",
+      "label": "(1) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "measured": "part_sun",
+      "intense": 1.6,
+      "needs": "full_sun..full_sun",
+      "detail": "gets only ~53% sun (part_sun); needs at least full_sun"
+    },
+    {
+      "n": 68,
+      "sheet": "LP101",
+      "label": "(3) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "measured": "part_sun",
+      "intense": 1.6,
+      "needs": "full_sun..full_sun",
+      "detail": "gets only ~53% sun (part_sun); needs at least full_sun"
+    }
+  ],
+  "water_rows": [
+    {
+      "n": 1,
+      "sheet": "LP103",
+      "label": "(43) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 2,
+      "sheet": "LP103",
+      "label": "(337 sf) LOR UNI",
+      "plant": "Purple Daydream® Dwarf Loropetalum",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 3,
+      "sheet": "LP103",
+      "label": "(5) TAX ASE",
+      "plant": "Pond Cypress",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 4,
+      "sheet": "LP103",
+      "label": "(35 sf) LOR UNI",
+      "plant": "Purple Daydream® Dwarf Loropetalum",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 5,
+      "sheet": "LP103",
+      "label": "(4) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 6,
+      "sheet": "LP103",
+      "label": "(10) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 7,
+      "sheet": "LP103",
+      "label": "(20) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 8,
+      "sheet": "LP102",
+      "label": "(7) HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 9,
+      "sheet": "LP103",
+      "label": "(28) PAC TER",
+      "plant": "Japanese Pachysandra",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 10,
+      "sheet": "LP102",
+      "label": "(88) LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 11,
+      "sheet": "LP103",
+      "label": "(17) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 12,
+      "sheet": "LP103",
+      "label": "(2) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 13,
+      "sheet": "LP103",
+      "label": "(7) LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 14,
+      "sheet": "LP103",
+      "label": "(2) BET NIG",
+      "plant": "Dura Heat® River Birch",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 15,
+      "sheet": "LP103",
+      "label": "(15) PAC TER",
+      "plant": "Japanese Pachysandra",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 16,
+      "sheet": "LP103",
+      "label": "(2) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 17,
+      "sheet": "LP103",
+      "label": "(5) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 18,
+      "sheet": "LP103",
+      "label": "(8) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 19,
+      "sheet": "LP103",
+      "label": "(33) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 20,
+      "sheet": "LP103",
+      "label": "(4) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 21,
+      "sheet": "LP103",
+      "label": "(6) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 22,
+      "sheet": "LP103",
+      "label": "(38) PAC TER",
+      "plant": "Japanese Pachysandra",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 23,
+      "sheet": "LP103",
+      "label": "(1) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 24,
+      "sheet": "LP103",
+      "label": "(7) SAL PBL",
+      "plant": "Purple and Bloom Sage",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 25,
+      "sheet": "LP103",
+      "label": "(13) MAL DRU",
+      "plant": "Turk's Cap",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 26,
+      "sheet": "LP103",
+      "label": "(29) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 27,
+      "sheet": "LP103",
+      "label": "(2) MAG CLA",
+      "plant": "Claudia Wannamaker Magnolia",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 28,
+      "sheet": "LP103",
+      "label": "(86) PAC TER",
+      "plant": "Japanese Pachysandra",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 29,
+      "sheet": "LP103",
+      "label": "(1) CER TXA",
+      "plant": "Texas Redbud",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 30,
+      "sheet": "LP103",
+      "label": "(26) SAL PBL",
+      "plant": "Purple and Bloom Sage",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 31,
+      "sheet": "LP103",
+      "label": "(15) MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 32,
+      "sheet": "LP103",
+      "label": "(3) MAG CLA",
+      "plant": "Claudia Wannamaker Magnolia",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 33,
+      "sheet": "LP103",
+      "label": "(86) MAL DRU",
+      "plant": "Turk's Cap",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 34,
+      "sheet": "LP103",
+      "label": "(12) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 35,
+      "sheet": "LP103",
+      "label": "(32) LYS NUM",
+      "plant": "Creeping Jenny",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 36,
+      "sheet": "LP103",
+      "label": "(23) LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 37,
+      "sheet": "LP103",
+      "label": "(2) MAG CLA",
+      "plant": "Claudia Wannamaker Magnolia",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 38,
+      "sheet": "LP103",
+      "label": "(3) CER TXA",
+      "plant": "Texas Redbud",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 39,
+      "sheet": "LP103",
+      "label": "(17) DIE NOL",
+      "plant": "Katrina® African Iris",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 40,
+      "sheet": "LP103",
+      "label": "(4) TAX ASE",
+      "plant": "Pond Cypress",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 41,
+      "sheet": "LP101",
+      "label": "(30) ILE NAN",
+      "plant": "Dwarf Yaupon Holly",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 42,
+      "sheet": "LP101",
+      "label": "(20) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 43,
+      "sheet": "LP101",
+      "label": "(5) SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 44,
+      "sheet": "LP101",
+      "label": "(45) LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 45,
+      "sheet": "LP101",
+      "label": "(250) SCU WRI",
+      "plant": "Bushy Skullcap",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 46,
+      "sheet": "LP101",
+      "label": "(4) ULM PRI",
+      "plant": "Princeton American Elm",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 47,
+      "sheet": "LP101",
+      "label": "(1) ULM PRI",
+      "plant": "Princeton American Elm",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 48,
+      "sheet": "LP101",
+      "label": "(30) LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 49,
+      "sheet": "LP101",
+      "label": "(9) HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 50,
+      "sheet": "LP101",
+      "label": "(1) LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 51,
+      "sheet": "LP101",
+      "label": "(24) LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "water": "low",
+      "conflict": "severe"
+    },
+    {
+      "n": 52,
+      "sheet": "LP101",
+      "label": "(7) HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "water": "high",
+      "conflict": "severe"
+    },
+    {
+      "n": 53,
+      "sheet": "LP101",
+      "label": "(22) LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "water": "low",
+      "conflict": "severe"
+    }
+  ],
+  "water_species_pairs": [
+    {
+      "a_code": "DIE NOL",
+      "a_water": "low",
+      "b_code": "PAC TER",
+      "b_water": "high",
+      "a_plant": "Katrina® African Iris",
+      "b_plant": "Japanese Pachysandra",
+      "places": 4
+    },
+    {
+      "a_code": "HYD J23",
+      "a_water": "high",
+      "b_code": "LIR GIA",
+      "b_water": "low",
+      "a_plant": "Little Lime® Panicle Hydrangea",
+      "b_plant": "Evergreen Giant Lilyturf",
+      "places": 3
+    },
+    {
+      "a_code": "MAG CLA",
+      "a_water": "high",
+      "b_code": "SAL PBL",
+      "b_water": "low",
+      "a_plant": "Claudia Wannamaker Magnolia",
+      "b_plant": "Purple and Bloom Sage",
+      "places": 2
+    },
+    {
+      "a_code": "BET NIG",
+      "a_water": "high",
+      "b_code": "DIE NOL",
+      "b_water": "low",
+      "a_plant": "Dura Heat® River Birch",
+      "b_plant": "Katrina® African Iris",
+      "places": 2
+    },
+    {
+      "a_code": "MYR PUS",
+      "a_water": "low",
+      "b_code": "SAB MIN",
+      "b_water": "high",
+      "a_plant": "Dwarf Southern Wax Myrtle",
+      "b_plant": "Dwarf Palmetto",
+      "places": 2
+    },
+    {
+      "a_code": "DIE NOL",
+      "a_water": "low",
+      "b_code": "SAB MIN",
+      "b_water": "high",
+      "a_plant": "Katrina® African Iris",
+      "b_plant": "Dwarf Palmetto",
+      "places": 2
+    },
+    {
+      "a_code": "MAG CLA",
+      "a_water": "high",
+      "b_code": "MAL DRU",
+      "b_water": "low",
+      "a_plant": "Claudia Wannamaker Magnolia",
+      "b_plant": "Turk's Cap",
+      "places": 2
+    },
+    {
+      "a_code": "LOR UNI",
+      "a_water": "low",
+      "b_code": "SAB MIN",
+      "b_water": "high",
+      "a_plant": "Purple Daydream® Dwarf Loropetalum",
+      "b_plant": "Dwarf Palmetto",
+      "places": 2
+    },
+    {
+      "a_code": "MAG CLA",
+      "a_water": "high",
+      "b_code": "MYR PUS",
+      "b_water": "low",
+      "a_plant": "Claudia Wannamaker Magnolia",
+      "b_plant": "Dwarf Southern Wax Myrtle",
+      "places": 2
+    },
+    {
+      "a_code": "LIR GIA",
+      "a_water": "low",
+      "b_code": "SAB MIN",
+      "b_water": "high",
+      "a_plant": "Evergreen Giant Lilyturf",
+      "b_plant": "Dwarf Palmetto",
+      "places": 2
+    },
+    {
+      "a_code": "MAL DRU",
+      "a_water": "low",
+      "b_code": "SAB MIN",
+      "b_water": "high",
+      "a_plant": "Turk's Cap",
+      "b_plant": "Dwarf Palmetto",
+      "places": 1
+    },
+    {
+      "a_code": "CER TXA",
+      "a_water": "low",
+      "b_code": "MAG CLA",
+      "b_water": "high",
+      "a_plant": "Texas Redbud",
+      "b_plant": "Claudia Wannamaker Magnolia",
+      "places": 1
+    },
+    {
+      "a_code": "CER TXA",
+      "a_water": "low",
+      "b_code": "PAC TER",
+      "b_water": "high",
+      "a_plant": "Texas Redbud",
+      "b_plant": "Japanese Pachysandra",
+      "places": 1
+    },
+    {
+      "a_code": "DIE NOL",
+      "a_water": "low",
+      "b_code": "TAX ASE",
+      "b_water": "high",
+      "a_plant": "Katrina® African Iris",
+      "b_plant": "Pond Cypress",
+      "places": 1
+    },
+    {
+      "a_code": "SAB MIN",
+      "a_water": "high",
+      "b_code": "SAL PBL",
+      "b_water": "low",
+      "a_plant": "Dwarf Palmetto",
+      "b_plant": "Purple and Bloom Sage",
+      "places": 1
+    },
+    {
+      "a_code": "LIR GIA",
+      "a_water": "low",
+      "b_code": "PAC TER",
+      "b_water": "high",
+      "a_plant": "Evergreen Giant Lilyturf",
+      "b_plant": "Japanese Pachysandra",
+      "places": 1
+    },
+    {
+      "a_code": "SCU WRI",
+      "a_water": "low",
+      "b_code": "ULM PRI",
+      "b_water": "high",
+      "a_plant": "Bushy Skullcap",
+      "b_plant": "Princeton American Elm",
+      "places": 1
+    },
+    {
+      "a_code": "PAC TER",
+      "a_water": "high",
+      "b_code": "SAL PBL",
+      "b_water": "low",
+      "a_plant": "Japanese Pachysandra",
+      "b_plant": "Purple and Bloom Sage",
+      "places": 1
+    },
+    {
+      "a_code": "LOR UNI",
+      "a_water": "low",
+      "b_code": "TAX ASE",
+      "b_water": "high",
+      "a_plant": "Purple Daydream® Dwarf Loropetalum",
+      "b_plant": "Pond Cypress",
+      "places": 1
+    },
+    {
+      "a_code": "HYD J23",
+      "a_water": "high",
+      "b_code": "LAG WHI",
+      "b_water": "low",
+      "a_plant": "Little Lime® Panicle Hydrangea",
+      "b_plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "places": 1
+    },
+    {
+      "a_code": "ILE NAN",
+      "a_water": "low",
+      "b_code": "SAB MIN",
+      "b_water": "high",
+      "a_plant": "Dwarf Yaupon Holly",
+      "b_plant": "Dwarf Palmetto",
+      "places": 1
+    },
+    {
+      "a_code": "BET NIG",
+      "a_water": "high",
+      "b_code": "SCU WRI",
+      "b_water": "low",
+      "a_plant": "Dura Heat® River Birch",
+      "b_plant": "Bushy Skullcap",
+      "places": 1
+    },
+    {
+      "a_code": "MYR PUS",
+      "a_water": "low",
+      "b_code": "PAC TER",
+      "b_water": "high",
+      "a_plant": "Dwarf Southern Wax Myrtle",
+      "b_plant": "Japanese Pachysandra",
+      "places": 1
+    },
+    {
+      "a_code": "LIR GIA",
+      "a_water": "low",
+      "b_code": "MAG CLA",
+      "b_water": "high",
+      "a_plant": "Evergreen Giant Lilyturf",
+      "b_plant": "Claudia Wannamaker Magnolia",
+      "places": 1
+    },
+    {
+      "a_code": "LIR GIA",
+      "a_water": "low",
+      "b_code": "ULM PRI",
+      "b_water": "high",
+      "a_plant": "Evergreen Giant Lilyturf",
+      "b_plant": "Princeton American Elm",
+      "places": 1
+    },
+    {
+      "a_code": "DIE NOL",
+      "a_water": "low",
+      "b_code": "LYS NUM",
+      "b_water": "high",
+      "a_plant": "Katrina® African Iris",
+      "b_plant": "Creeping Jenny",
+      "places": 1
+    },
+    {
+      "a_code": "LAG WHI",
+      "a_water": "low",
+      "b_code": "PAC TER",
+      "b_water": "high",
+      "a_plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "b_plant": "Japanese Pachysandra",
+      "places": 1
+    }
+  ],
+  "unknown_rows": [
+    {
+      "sheet": "LP101",
+      "label": "(101) IRI CRI",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP101",
+      "label": "(332) IRI CRI",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP101",
+      "label": "(332) IRI CRI",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP101",
+      "label": "(6 sf) PLN MX1",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP101",
+      "label": "(21 sf) PLN MX1",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP101",
+      "label": "(7 sf) PLN MX1",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP101",
+      "label": "(7 sf) PLN MX1",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP101",
+      "label": "(39 sf) SEA SAC",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP102",
+      "label": "(14 sf) PLN MX1",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(217) IRI CRI",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(14 sf) PLN MX2",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(14 sf) PLN MX2",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(3 sf) PLN MX3",
+      "why": "planting mix / placeholder — not a single species · label sits over the building mass; checked at the nearest open ground"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(2 sf) PLN MX4",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(3 sf) PLN MX3",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(2 sf) PLN MX4",
+      "why": "planting mix / placeholder — not a single species"
+    },
+    {
+      "sheet": "LP103",
+      "label": "(14 sf) PLN MX2",
+      "why": "planting mix / placeholder — not a single species"
+    }
+  ],
+  "species": [
+    {
+      "code": "AJU CAT",
+      "plant": "Catlin's Giant Carpet Bugle",
+      "light_band": "full_shade..part_sun",
+      "water": "medium",
+      "labels": 3,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "BET NIG",
+      "plant": "Dura Heat® River Birch",
+      "light_band": "part_shade..full_sun",
+      "water": "high",
+      "labels": 3,
+      "wrong_light": 2,
+      "severe_water": 1
+    },
+    {
+      "code": "BUX WGN",
+      "plant": "Wintergreen Korean Boxwood",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 6,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "CEP PRO",
+      "plant": "Prostrate Plum Yew",
+      "light_band": "full_shade..part_sun",
+      "water": "medium",
+      "labels": 3,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "CER TXA",
+      "plant": "Texas Redbud",
+      "light_band": "part_shade..full_sun",
+      "water": "low",
+      "labels": 3,
+      "wrong_light": 0,
+      "severe_water": 2
+    },
+    {
+      "code": "CYR FA2",
+      "plant": "Holly Fern",
+      "light_band": "full_shade..part_sun",
+      "water": "medium",
+      "labels": 1,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "CYR FAL",
+      "plant": "Holly Fern",
+      "light_band": "full_shade..part_sun",
+      "water": "medium",
+      "labels": 4,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "DIE NOL",
+      "plant": "Katrina® African Iris",
+      "light_band": "part_shade..full_sun",
+      "water": "low",
+      "labels": 9,
+      "wrong_light": 3,
+      "severe_water": 6
+    },
+    {
+      "code": "EUO COL",
+      "plant": "Purple-leaf Wintercreeper",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 7,
+      "wrong_light": 3,
+      "severe_water": 0
+    },
+    {
+      "code": "FAR JAP",
+      "plant": "Giant Leopard Plant",
+      "light_band": "full_shade..part_sun",
+      "water": "medium",
+      "labels": 10,
+      "wrong_light": 3,
+      "severe_water": 0
+    },
+    {
+      "code": "FAT JPN",
+      "plant": "Japanese Fatsia",
+      "light_band": "full_shade..part_sun",
+      "water": "medium",
+      "labels": 5,
+      "wrong_light": 3,
+      "severe_water": 0
+    },
+    {
+      "code": "HYD J23",
+      "plant": "Little Lime® Panicle Hydrangea",
+      "light_band": "part_shade..full_sun",
+      "water": "high",
+      "labels": 6,
+      "wrong_light": 4,
+      "severe_water": 3
+    },
+    {
+      "code": "ILE DEC",
+      "plant": "Possumhaw",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 7,
+      "wrong_light": 5,
+      "severe_water": 0
+    },
+    {
+      "code": "ILE NAN",
+      "plant": "Dwarf Yaupon Holly",
+      "light_band": "part_shade..full_sun",
+      "water": "low",
+      "labels": 5,
+      "wrong_light": 1,
+      "severe_water": 1
+    },
+    {
+      "code": "ILE NEL",
+      "plant": "Nellie R. Stevens Holly",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 1,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "ILE VO2",
+      "plant": "Yaupon Holly Tree",
+      "light_band": "part_shade..full_sun",
+      "water": "low",
+      "labels": 2,
+      "wrong_light": 2,
+      "severe_water": 0
+    },
+    {
+      "code": "IRI CRI",
+      "plant": "CG Carpet Bugle & Dwarf Crested Iris",
+      "light_band": null,
+      "water": "unknown",
+      "labels": 4,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "LAG WHI",
+      "plant": "Natchez Crape Myrtle (Multi-Trunk)",
+      "light_band": "full_sun..full_sun",
+      "water": "low",
+      "labels": 7,
+      "wrong_light": 7,
+      "severe_water": 2
+    },
+    {
+      "code": "LAN CH9",
+      "plant": "Chapel Hill Yellow Lantana",
+      "light_band": "part_sun..full_sun",
+      "water": "low",
+      "labels": 2,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "LIR GIA",
+      "plant": "Evergreen Giant Lilyturf",
+      "light_band": "full_shade..full_sun",
+      "water": "low",
+      "labels": 35,
+      "wrong_light": 0,
+      "severe_water": 7
+    },
+    {
+      "code": "LOR GRE",
+      "plant": "Loropetalum",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 14,
+      "wrong_light": 8,
+      "severe_water": 0
+    },
+    {
+      "code": "LOR UNI",
+      "plant": "Purple Daydream® Dwarf Loropetalum",
+      "light_band": "part_shade..full_sun",
+      "water": "low",
+      "labels": 5,
+      "wrong_light": 0,
+      "severe_water": 2
+    },
+    {
+      "code": "LYS NUM",
+      "plant": "Creeping Jenny",
+      "light_band": "full_shade..full_sun",
+      "water": "high",
+      "labels": 1,
+      "wrong_light": 0,
+      "severe_water": 1
+    },
+    {
+      "code": "MAG CLA",
+      "plant": "Claudia Wannamaker Magnolia",
+      "light_band": "part_sun..full_sun",
+      "water": "high",
+      "labels": 4,
+      "wrong_light": 0,
+      "severe_water": 3
+    },
+    {
+      "code": "MAH AQU",
+      "plant": "Oregon Grape",
+      "light_band": "full_shade..full_sun",
+      "water": "low",
+      "labels": 5,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "MAL DRU",
+      "plant": "Turk's Cap",
+      "light_band": "full_shade..full_sun",
+      "water": "low",
+      "labels": 3,
+      "wrong_light": 0,
+      "severe_water": 2
+    },
+    {
+      "code": "MYR PUS",
+      "plant": "Dwarf Southern Wax Myrtle",
+      "light_band": "part_shade..full_sun",
+      "water": "low",
+      "labels": 17,
+      "wrong_light": 7,
+      "severe_water": 3
+    },
+    {
+      "code": "PAC TER",
+      "plant": "Japanese Pachysandra",
+      "light_band": "full_shade..part_sun",
+      "water": "high",
+      "labels": 6,
+      "wrong_light": 0,
+      "severe_water": 4
+    },
+    {
+      "code": "PLN MX1",
+      "plant": "Plant Mix 1 / Carex tumulicola, Salvia rosmarinus, Dichondra argentea",
+      "light_band": null,
+      "water": "unknown",
+      "labels": 5,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "PLN MX2",
+      "plant": "Plant Mix 2 / Helleborus iburgensis, Cyrtomium falcatum, Lysimachia nummularia, Liriope muscari",
+      "light_band": null,
+      "water": "unknown",
+      "labels": 3,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "PLN MX3",
+      "plant": "Plant Mix 3 / Aspidistra elatior, Dichondra argentea",
+      "light_band": null,
+      "water": "unknown",
+      "labels": 2,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "PLN MX4",
+      "plant": "Plant Mix 4 / Carex tumulicola, Indigofera",
+      "light_band": null,
+      "water": "unknown",
+      "labels": 2,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "POD MAC",
+      "plant": "Yew Podocarpus",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 3,
+      "wrong_light": 2,
+      "severe_water": 0
+    },
+    {
+      "code": "QUE SHU",
+      "plant": "Shumard Oak",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 7,
+      "wrong_light": 1,
+      "severe_water": 0
+    },
+    {
+      "code": "QUE VSP",
+      "plant": "Specimen Southern Live Oak",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 1,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "SAB MIN",
+      "plant": "Dwarf Palmetto",
+      "light_band": "part_shade..full_sun",
+      "water": "high",
+      "labels": 11,
+      "wrong_light": 4,
+      "severe_water": 8
+    },
+    {
+      "code": "SAL PBL",
+      "plant": "Purple and Bloom Sage",
+      "light_band": "part_sun..full_sun",
+      "water": "low",
+      "labels": 9,
+      "wrong_light": 3,
+      "severe_water": 2
+    },
+    {
+      "code": "SCU WRI",
+      "plant": "Bushy Skullcap",
+      "light_band": "part_sun..full_sun",
+      "water": "low",
+      "labels": 11,
+      "wrong_light": 6,
+      "severe_water": 2
+    },
+    {
+      "code": "SEA SAC",
+      "plant": "Seasonal Color",
+      "light_band": null,
+      "water": "unknown",
+      "labels": 1,
+      "wrong_light": 0,
+      "severe_water": 0
+    },
+    {
+      "code": "TAX ASE",
+      "plant": "Pond Cypress",
+      "light_band": "part_shade..full_sun",
+      "water": "high",
+      "labels": 3,
+      "wrong_light": 0,
+      "severe_water": 2
+    },
+    {
+      "code": "ULM CRA",
+      "plant": "Cedar Elm",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 8,
+      "wrong_light": 3,
+      "severe_water": 0
+    },
+    {
+      "code": "ULM PRI",
+      "plant": "Princeton American Elm",
+      "light_band": "part_shade..full_sun",
+      "water": "high",
+      "labels": 4,
+      "wrong_light": 1,
+      "severe_water": 2
+    },
+    {
+      "code": "ZOY PAL",
+      "plant": "Zoysia 'Palisades'",
+      "light_band": "part_shade..full_sun",
+      "water": "medium",
+      "labels": 6,
+      "wrong_light": 0,
+      "severe_water": 0
+    }
+  ],
+  "research": {
+    "added": [],
+    "researched": [],
+    "skipped": 43,
+    "mixes": [],
+    "errors": []
+  }
+}

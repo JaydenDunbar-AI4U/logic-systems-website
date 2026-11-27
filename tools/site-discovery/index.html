@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Discovery | Logic Systems</title>
+<meta name="description" content="Site Discovery turns a property address into a sourced project-discovery outline: EPA ecoregion, USDA zone, NRCS soil units, neighborhood character, and Planned Development status.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/site-discovery/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Site Discovery | Logic Systems">
+<meta property="og:description" content="Site Discovery turns a property address into a sourced project-discovery outline: EPA ecoregion, USDA zone, NRCS soil units, neighborhood character, and Planned Development status.">
+<meta property="og:url" content="https://logicsystems.tech/tools/site-discovery/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Site Discovery | Logic Systems">
+<meta name="twitter:description" content="Site Discovery turns a property address into a sourced project-discovery outline: EPA ecoregion, USDA zone, NRCS soil units, neighborhood character, and Planned Development status.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Site Discovery", "description": "Site Discovery turns a property address into a sourced project-discovery outline: EPA ecoregion, USDA zone, NRCS soil units, neighborhood character, and Planned Development status.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/site-discovery/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Site Discovery", "item": "https://logicsystems.tech/tools/site-discovery/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 1 · Pre-Design · In the desktop app </p>
+  <h1 class="page-head__title reveal">Site Discovery</h1>
+  <p class="page-head__tags reveal">Ecoregion · USDA zone · NRCS soils · Neighborhood · PD status</p>
+  <p class="page-head__lede reveal">The kickoff research most studios do by hand on day one, from nothing but a property address, with a source link on every finding and an explicit list of what it could not confirm.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">Where it looks</a><a href="#example">A full outline</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>Site Discovery runs two research passes at once over the public web: one for the physical site (geocode, EPA Omernik ecoregion, USDA hardiness and AHS heat zone, NRCS Web Soil Survey map units and their planting implications) and one for the place (neighborhood, character, and whether the parcel sits inside a Planned Development, with the PD's landscape-relevant requirements when it does).</p><p>The outline is saved as a PDF, a Markdown file that drops into a report or Notion, and a JSON file. Every finding keeps its source. Every gap is listed as a gap. When a city's zoning is only reachable through an interactive map, the tool says so and gives you the map link and the planning department's contact, rather than inventing an ordinance number.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>A property address, plus optional city, county, project type, and notes</li>
+<li>Nothing to upload</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>A project-discovery outline as PDF, Markdown, and JSON</li>
+<li>Six sections: ecoregion, climate zone, soils, neighborhood, character, PD status and requirements</li>
+<li>A sources list, a data-gaps list, and a verification note</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>It is web research. If a fact is not on the public web, it is listed as a gap, not filled in.</li>
+<li>A run takes several minutes; the film on this page cuts a four-minute wait.</li>
+<li>PD ordinance numbers in interactive-map-only cities come back as unconfirmed with next steps, by design.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>An internet connection; research runs on Claude with web search</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot reveal" data-video="/media/site-discovery.mp4" data-youtube="">
+  <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Site Discovery demo">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Screen recording · 38 s</span>
+  </div>
+  <figcaption><strong>A Plano address becomes a sourced outline with 27 sources and 12 named data gaps.</strong></figcaption>
+</figure>
+<ul class="film-facts reveal"><li>Real run on 7501 Windrose Ave, Plano, TX</li><li>Result: Texas Blackland Prairies, USDA 8b, 2 NRCS soil units, inside the Legacy West PD with 4 requirements pulled</li><li>Run took 4 minutes 7 seconds; the wait is cut once, nothing is sped up</li></ul>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">Three small steps, <em>then it reads for you.</em></h2>
+  <p class="feature__lede reveal">There is nothing to upload and nothing to set up per job. You name the project, open the tool, and give it an address. These are the real screens.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Make a project</h3>
+        <p>On the dashboard, give the job a name, a project code, and a location, then press <strong>Initialize Project</strong>. Everything a tool produces for that job is filed under it. If the job is already on your project list from an earlier tool, open it and skip this step.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Dashboard</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-1-create-project.png" width="1365" height="445" loading="lazy" alt="The app dashboard: a Projects list holding one project, The Park at Legacy, beside a Create New Project form with Project Name, Project Code, and Location fields and an Initialize Project button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open Site Discovery</h3>
+        <p>Open the project. Its tools are laid out in the order a job runs, and Site Discovery is the first card, under Pre-Design: Site Analysis. Press <strong>Open Tool</strong>.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Project workspace</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-2-open-tool.png" width="1120" height="380" loading="lazy" alt="The project workspace for The Park at Legacy. Under step 1, Pre-Design: Site Analysis, a Site Discovery card describes the kickoff research and shows an Open Tool button marked not yet run."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Type the address</h3>
+        <p>One field is required: the property address. It starts out holding the project's location, so replace that with the street address. City, county, state, and project type are optional. The notes box is for anything you want looked at closely, such as whether the parcel sits inside a particular PD. Then press <strong>Run Site Discovery</strong>.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Site Discovery</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-3-site-inputs.png" width="1386" height="480" loading="lazy" alt="The Site Inputs form: a required Property Address field, optional City, County, State, and Project Type fields, a Notes for the Researcher box, and a Run Site Discovery button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step tour__step--last">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Let it read</h3>
+        <p>A live progress bar follows the research. A run takes a few minutes because the searches are real ones. The run in the film above took 4 minutes 7 seconds. When it finishes, the outline opens on screen and saves as a PDF, a Markdown file, and a JSON file.</p>
+        <p><a class="tour__more" href="#example">See a full outline <span aria-hidden="true">↓</span></a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> Where it looks</p>
+  <h2 class="feature__title reveal">It looks where a landscape architect <em>would look.</em></h2>
+  <p class="feature__lede reveal">The list of sites it reads, and the order it reads them in, came straight from working landscape architects: the pages they open on day one of a project, and what they check on each. The tool follows that same routine on every address. <a href="/customers/">How the tools get built</a>.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>The sources it starts from</h3>
+      <dl class="source-rows">
+        <div><dt>Ecoregion</dt><dd>EPA Level III and Level IV ecoregions (Omernik).</dd></div>
+        <div><dt>Climate</dt><dd>The USDA Plant Hardiness Zone Map, 2023 edition, looked up by ZIP code. The AHS heat zone. Sunset zones where they apply.</dd></div>
+        <div><dt>Soils</dt><dd>The USDA NRCS Web Soil Survey (SSURGO) and UC Davis SoilWeb, for the map units at the site.</dd></div>
+        <div><dt>Neighborhood</dt><dd>The city's own website and GIS, OpenStreetMap, and reputable local sources.</dd></div>
+        <div><dt>Zoning</dt><dd>The city's official zoning map first. Then its adopted code of ordinances. Then the PD ordinance itself, when one applies.</dd></div>
+      </dl>
+      <p class="prose-note">That is where it starts. A run also cites whatever else it had to read to answer the question, and all of it lands in the sources list.</p>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>The routine it follows</h3>
+      <ol class="steps">
+        <li><strong>Pin the address down first.</strong> City, county, state, and rough coordinates come before anything else, because the ecoregion and the soil survey both depend on exactly where the site is. It searches the full address as an exact phrase and only widens the search if that finds nothing.</li>
+        <li><strong>Research the ground and the place side by side.</strong> One pass covers the physical site: ecoregion, climate zone, soils. A second covers the place: neighborhood, character, zoning. They run at the same time.</li>
+        <li><strong>Read the zoning off the official map.</strong> It names the district code and the base district. A Planned Development is treated as what it is, one type of zoning that may or may not apply. When one does, it finds that ordinance and reads its conditions.</li>
+        <li><strong>Pull the landscape requirements, whatever the district.</strong> Landscaping standards, tree protection and mitigation, site trees, street trees, open space, sidewalk widths, parking lot screening, and landscape buffers.</li>
+        <li><strong>Say what it could not confirm.</strong> Anything it cannot verify from a primary source goes on the data gaps list with what is missing. Every fact it does report keeps the link it came from.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> An outline, in full</p>
+  <h2 class="feature__title reveal">What lands <em>on your desk.</em></h2>
+  <p class="feature__lede reveal">This is a complete outline for 6501 Legacy Dr in Plano, Texas, the former JCPenney headquarters campus, researched on July 15, 2026. Nothing is trimmed. Every section, every data gap, and every source is here, set in this site's type instead of on a PDF page.</p>
+
+  <article class="outline">
+  <header class="outline__head">
+    <p class="outline__eyebrow">Project Discovery</p>
+    <h3 class="outline__title">The Park at Legacy (former JCPenney HQ), 6501 Legacy Dr, Plano</h3>
+    <p class="outline__meta">Mixed-Use campus redevelopment · Generated 2026-07-15 13:27</p>
+    <p class="outline__summary">Block E, Lot 11 of the LEGACY WEST ADDITION sits on the 107-acre former JCPenney world headquarters campus at 6501 Legacy Dr — a Blackland Prairie upland site (EPA 32a) on deep, alkaline, high-shrink-swell Houston Black clays, USDA Zone 8b. The campus was rezoned by Plano City Council on Nov 11, 2024 as &#x27;The Park at Legacy&#x27;, a lot-conditioned mixed-use district (up to 750 residences, 4 office towers, hotel, 21 ac open space, ~3 mi trails) conceived as a continuation of the adjacent $3B Legacy West urban village. Design work on this lot should start from the adopted ordinance&#x27;s per-lot exhibit, a tree survey of the 1992 campus stock (preservation credits), and soils verification — with a plant palette suited to calcareous clay, Zone 8b, and an urbanizing walkable streetscape context.</p>
+    <ul class="outline__counts"><li><b>22</b>sources cited</li><li><b>7</b>data gaps named</li><li><b>8</b>landscape requirements read from the zoning</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Outline sections"><ol><li><a href="#outline-location">Location</a></li><li><a href="#outline-ecoregion">Ecoregion</a></li><li><a href="#outline-climate">USDA Climate Zone</a></li><li><a href="#outline-soil">Soil Type</a></li><li><a href="#outline-neighborhood">Neighborhood</a></li><li><a href="#outline-zoning">Zoning</a></li><li><a href="#outline-gaps">Data Gaps</a></li><li><a href="#outline-verification">Verification</a></li><li><a href="#outline-sources">Sources</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-location"><h4>Location</h4><dl class="outline__facts"><dt>Address</dt><dd>6501 Legacy Dr, Plano, TX 75024 (LEGACY WEST ADDITION, Block E, Lot 11)</dd><dt>City / County / State</dt><dd>Plano, Collin County, Texas</dd><dt>Coordinates</dt><dd>33.08, -96.82 (geocode confidence: medium)</dd></dl></section><section class="outline__sec" id="outline-ecoregion"><h4>Ecoregion</h4><dl class="outline__facts"><dt>Level III</dt><dd>Texas Blackland Prairies (32)</dd><dt>Level IV</dt><dd>Northern Blackland Prairie (32a)</dd><dt>Source</dt><dd><a href="https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states" target="_blank" rel="noopener">https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states</a></dd></dl><p>The site lies in the Texas Blackland Prairies (Level III ecoregion 32), Northern Blackland Prairie subdivision (32a) — the Dallas–Plano corridor of gently rolling uplands over Upper Cretaceous chalks and marls that weather to deep, dark, expansive smectitic clay Vertisols (Houston Black series, the Texas state soil). The native community was tallgrass prairie — little bluestem, Indiangrass, switchgrass, big bluestem — with deciduous bottomland woodlands along creeks; less than 1% of native Blackland Prairie remains, so native-grass and prairie-forb plantings here have genuine ecological-restoration value.</p></section><section class="outline__sec" id="outline-climate"><h4>USDA Climate Zone</h4><dl class="outline__facts"><dt>USDA hardiness zone</dt><dd>8b</dd><dt>Avg annual extreme min</dt><dd>15°F to 20°F</dd><dt>AHS heat zone</dt><dd>8 (approximately 90–120 days per year above 86°F)</dd><dt>Sunset / regional zone</dt><dd>Not formally assigned — Sunset zones do not extend authoritatively into North Texas</dd><dt>Frost dates</dt><dd>Average last frost ~mid-March; average first frost ~mid-November (Collin County)</dd><dt>Source</dt><dd><a href="https://planthardiness.ars.usda.gov/" target="_blank" rel="noopener">https://planthardiness.ars.usda.gov/</a></dd></dl><p>Per the 2023 USDA Plant Hardiness Zone Map (1991–2020 normals), Plano 75024 is Zone 8b (15–20°F average annual extreme minimum). Collin County spans 8a/8b and the 2023 update moved the county to 8b, reflecting the warming trend — but single-event Arctic outbreaks (Feb 2021, -2°F) still argue for 8a-hardy structural plants on exposed urban sites like this one.</p></section><section class="outline__sec" id="outline-soil"><h4>Soil Type</h4><dl class="outline__facts"><dt>Survey area</dt><dd>Collin County, Texas (SSURGO)</dd><dt>Source</dt><dd><a href="https://websoilsurvey.nrcs.usda.gov/app/" target="_blank" rel="noopener">https://websoilsurvey.nrcs.usda.gov/app/</a></dd></dl><div class="table-wrap"><table class="data-table"><thead><tr><th>Symbol</th><th>Map unit</th><th>Texture</th><th>Drainage</th><th>Hyd. group</th><th>pH</th></tr></thead><tbody><tr><td>HuB (typ.)</td><td>Houston Black clay, 1 to 3 percent slopes</td><td>clay (smectitic Vertisol; Texas state soil)</td><td>moderately well drained</td><td>D</td><td>7.5–8.4 (calcareous)</td></tr><tr><td>AuB/AuC (typ.)</td><td>Austin silty clay, 1 to 5 percent slopes</td><td>silty clay over Austin Chalk</td><td>well drained</td><td>C/D</td><td>7.9–8.4</td></tr><tr><td>Ur</td><td>Urban land complex (developed campus: buildings, garages, fill)</td><td>disturbed/fill over clay</td><td>variable</td><td>D (assume)</td><td>variable, alkaline</td></tr></tbody></table></div><p>Western Plano uplands along Legacy Dr are mapped almost entirely as the Houston Black–Austin association (soil association 5 of the Collin County survey): deep, alkaline, high-shrink-swell blackland clays over chalk. This 107-acre campus has been graded and developed since 1991-92, so expect Urban land complexes — compacted fill, utility trenching, and buried pavement — over native Houston Black. Parcel-level SSURGO polygons for Block E Lot 11 were NOT pulled from Web Soil Survey programmatically and must be verified.</p><p class="outline__label">Landscape implications</p><ol class="outline__list"><li><strong>DRAINAGE:</strong> Hydrologic Group D clays — very slow infiltration; design positive drainage away from beds, expect perched water after storms, and choose parkway/median plants tolerant of both saturation and summer drought.</li><li><strong>SHRINK-SWELL:</strong> very high PVR — keep large trees a prudent distance from paving and utilities, use root barriers at hardscape edges, and expect seasonal soil movement (mulch rings, flexible edging).</li><li><strong>ALKALINITY:</strong> pH ~8 rules out acid-lovers (azalea, camellia as bedding) without amendment; chlorosis risk on pin oak, sweetgum — favor live oak, cedar elm, yaupon, and the calcareous-adapted Blackland natives.</li><li><strong>URBAN FILL:</strong> on a redeveloped campus assume compaction — specify soil replacement/decompaction in structural-soil or amended-bed details, and confirm topsoil depth in the 21 acres of new open space.</li></ol></section><section class="outline__sec" id="outline-neighborhood"><h4>Neighborhood</h4><dl class="outline__facts"><dt>Name</dt><dd>Legacy West / The Park at Legacy (former JCPenney headquarters campus)</dd><dt>Subdivision / district</dt><dd>LEGACY WEST ADDITION, Block E, Lot 11 — the replatted 107-acre JCPenney campus at 6501 Legacy Dr (Collin CAD parcel R-1069-900E; LoopNet property record 48085-R1069900E002R1), at Legacy Dr between Communications Pkwy and the Dallas North Tollway, within the Legacy business park.</dd><dt>Municipality</dt><dd>City of Plano, Texas (Collin County)</dd><dt>Source</dt><dd><a href="https://communityimpact.com/plano-north/development/107-acre-mixed-use-development-set-for-former-jcpenney-hq/" target="_blank" rel="noopener">https://communityimpact.com/plano-north/development/107-acre-mixed-use-development-set-for-former-jcpenney-hq/</a></dd></dl><p class="outline__label">Surrounding land use</p><p>Immediately west/north: Legacy West, the $3B+ Karahan mixed-use urban village (415k sf retail/dining, Legacy Hall food hall, Renaissance hotel, high-rise residential) and the corporate headquarters cluster — Toyota North America, JPMorgan Chase, Liberty Mutual, FedEx Office, Boeing Global Services. South/east: Legacy business park office campuses and Granite Park; SH 121 and the Dallas North Tollway frame the district. A new 5.13-acre city park (proposed &#x27;Mendomi Park&#x27;, funded by a $15M Toyota donation) is planned across from Toyota HQ.</p><p class="outline__label">Character</p><p>The site is the 1991-92 JCPenney world headquarters campus — a monumental low-rise corporate landscape with a formal axial building, structured garages, broad lawns and mature live oaks — now rebranded &#x27;The Campus at Legacy West&#x27; / &#x27;The Park at Legacy&#x27; and being urbanized in place. Capital Commercial Investments (owner since 2021, ~$30M in improvements; JCPenney leased back 320k sf in 2022) won City Council approval on Nov 11, 2024 to convert the campus into a walkable mixed-use district: up to 750 mid-rise/high-rise residences in two phases (incl. StreetLights Residential&#x27;s 22-story &#x27;The Parks at Legacy West&#x27; tower, 261 units + 3 townhomes), four new office towers, four restaurants, a hotel (Texas&#x27;s first Miyako Hybrid Hotel, 12 stories/217 rooms, opening fall 2027), a mixed-use building, and 21 acres of programmed open space with ~3 miles of new trails, two dog parks, courtyards and a 4-acre water feature. The design brief is explicitly &#x27;a best-in-class continuation of Legacy West&#x27;: dense, amenity-rich, pedestrian-first streetscapes adjoining the region&#x27;s premier corporate addresses. In Jan 2026 the city began a Legacy/Granite Park area master-plan effort, so the regulatory context around the campus is actively evolving.</p><p class="outline__label">Notable features</p><ol class="outline__list"><li>One of the first buildings seen entering Plano eastbound on Legacy from SH 121 — a civic-scale gateway site.</li><li>Mature existing tree stock and formal lawns from the 1992 campus worth surveying for preservation credits.</li><li>21 acres of committed open space + ~3 miles of trails in the approved plan.</li><li>Mendomi Park (5.13 ac) planned nearby.</li><li>Miyako Hybrid Hotel brings a Japanese garden-hospitality program to the district.</li></ol></section><section class="outline__sec" id="outline-zoning"><h4>Zoning</h4><dl class="outline__facts"><dt>PD status</dt><dd><span class="outline__badge">Within a Planned Development (PD)</span></dd><dt>Designation</dt><dd>PD-24 (Planned Development-24) with base district CB-1 (Central Business-1) — read directly from the City of Plano official zoning map (Map It Plano, &#x27;Zoning &amp; Recent Development Activity&#x27; layer) at the site.</dd><dt>Base zoning</dt><dd>CB-1, Central Business-1. Note: Plano Zoning Ordinance Sec. 17.100 EXEMPTS CB-1 from the standard nonresidential landscape-edge rules — CB-1/PD sites follow urban streetscape standards and the PD&#x27;s own conditions, so the controlling landscape text is the PD-24 ordinance + exhibits.</dd><dt>Ordinance</dt><dd>PD-24 (ordinance text + exhibits via Plano Planning; the Nov 11, 2024 &#x27;Park at Legacy&#x27; council approval governs the campus redevelopment — confirm whether it amended/restated PD-24)</dd><dt>Ordinance / map link</dt><dd><a href="https://maps.plano.gov/mapitplano/" target="_blank" rel="noopener">https://maps.plano.gov/mapitplano/</a></dd></dl><p>The parcel is zoned PD-24 CB-1: a Planned Development over a Central Business-1 base — Plano&#x27;s urban-core district family, exempt from the suburban landscape-edge standard and instead governed by the PD&#x27;s own conditions plus citywide tree preservation. The campus-wide entitlement approved Nov 11, 2024 (&#x27;The Park at Legacy&#x27;) writes conditions PER LOT (e.g. townhomes only on lots 7R/10R; 750-unit residential cap in 365/385 phases; 21 ac open space; ~3 mi trails; &gt;=4-ac phase-2 water feature), so Block E Lot 11&#x27;s specific landscape obligations must be read from the PD-24 exhibit.</p><p class="outline__label">Landscape requirements</p><dl class="outline__reqs"><dt>Landscaping standards</dt><dd>CB-1 base is exempt from Sec. 17.100&#x27;s suburban 10-ft landscape edge; landscape standards come from the PD-24 conditions/exhibits (urban, build-to streetscape). Where Art. 17 tables DO apply, the reference values are: 10-ft edge, 1 shade tree (3-in. caliper min.) per 500 sf of edge.</dd><dt>Tree protection &amp; tree mitigation</dt><dd>Citywide tree preservation applies in all districts (Art. 17.800): protected-tree removal requires a permit (~$100), a tree survey + mitigation plan, and inch-per-inch caliper replacement on the same property; preserved 8-in.+ caliper trees earn credit (2 required trees each, capped at 1/3 of the requirement). The 1992 campus&#x27;s mature stock is a significant credit/mitigation factor — survey it early.</dd><dt>Site trees</dt><dd>Art. 17 planting rules where applicable: 3-in. caliper minimum shade trees; no single species &gt;60% of any required planting. PD-24 exhibit may set site-tree counts per lot — verify.</dd><dt>Street trees</dt><dd>Urban CB-1 streetscape: trees, landscaping, dining, racks and street furniture may occupy the sidewalk zone provided the minimum clear width is maintained; street-tree species/spacing per the PD-24 streetscape exhibit and Legacy-area standards — verify exact spacing.</dd><dt>Open space</dt><dd>Campus plan commits 21 acres of open space (two dog parks, courtyards), ~1.5 mi of trail in phase 1 + ~1.5 mi in phase 2, and a &gt;=4-acre water feature in phase 2. Confirm what portion, if any, is allocated to Lot 11.</dd><dt>Sidewalk widths</dt><dd>Sidewalks required on both sides of all major/minor streets; where furnishings/trees occupy the walk, the minimum sidewalk clear width must be preserved. The controlling width dimension for this urban district is in the PD-24/engineering streetscape standards — verify the number.</dd><dt>Screening of parking lots</dt><dd>Plano requires screening of surface parking from street view (living screen/berm/wall per Art. 17 where applicable); in CB-1/PD context the garage-liner and screening treatment is set by the PD exhibit — verify Lot 11 frontages.</dd><dt>Landscape buffers</dt><dd>No suburban 10-ft edge by default in CB-1; buffer/edge conditions adjacent to Legacy Dr and internal streets come from the PD-24 exhibit (the 2024 plan&#x27;s open-space and trail commitments function as the buffer framework) — verify against the adopted exhibit.</dd></dl><p class="outline__aside">PD is a TYPE of zoning; here one applies (PD-24) over the CB-1 base. Read the adopted PD-24 text + the Nov 2024 &#x27;Park at Legacy&#x27; ordinance exhibits for Lot 11&#x27;s exact conditions before design development; the Jan 2026 Legacy/Granite Park master-plan effort may bring further amendments.</p></section><section class="outline__sec" id="outline-gaps"><h4>Data Gaps</h4><p class="outline__label">Verify before design development</p><ul class="limits outline__gaps"><li>PD-24 ordinance text + exhibits (and whether the Nov 11, 2024 &#x27;Park at Legacy&#x27; case amended/restated PD-24) — pull from Plano Planning/NovusAgenda</li><li>Per-lot condition table for LEGACY WEST ADDITION Block E, Lot 11 (uses, open-space allocation, frontage/streetscape obligations)</li><li>Exact CB-1/PD-24 streetscape numbers: sidewalk clear width (ft), street-tree species list and spacing</li><li>Parcel-level SSURGO map-unit polygons for the lot (Web Soil Survey AOI report) — county-association level confirmed only</li><li>Existing tree survey of the 1992 campus stock (drives Art. 17.800 preservation credits and mitigation exposure)</li><li>Survey-grade coordinates/boundary for Lot 11 (geocode is campus-level, confidence medium)</li><li>Tree-removal permit fee and inch-per-inch mitigation basis cited from a secondary source — confirm in the adopted Art. 17.800 text</li></ul></section><section class="outline__sec" id="outline-verification"><h4>Verification</h4><p class="outline__verify">Researched by Fable 5 via Cowork web search on 2026-07-15 (the in-app researcher was network-blocked in this sandbox; rerun `python -m scratch.discovery_live_harness &quot;6501 Legacy Dr, Plano, TX&quot;` on the workstation for a fully in-app run). All facts carry source URLs; the adopted 2024 ordinance number, per-lot conditions for Block E Lot 11, and parcel-level SSURGO map units are flagged as data gaps and MUST be verified against the ordinance text and Web Soil Survey before use.</p></section><section class="outline__sec" id="outline-sources"><h4>Sources</h4><ol class="outline__sources"><li><a href="https://maps.plano.gov/mapitplano/" target="_blank" rel="noopener">City of Plano — Map It Plano official zoning map (&#x27;Zoning &amp; Recent Development Activity&#x27;): site reads PD-24 CB-1</a><span>maps.plano.gov</span></li><li><a href="https://communityimpact.com/plano-north/development/107-acre-mixed-use-development-set-for-former-jcpenney-hq/" target="_blank" rel="noopener">Community Impact — 107-acre mixed-use development set for former JCPenney HQ (council approval, Nov 12 2024)</a><span>communityimpact.com</span></li><li><a href="https://communityimpact.com/dallas-fort-worth/plano-north/development/2024/10/21/107-acre-mixed-use-development-around-jcpenney-hq-heads-to-plano-council/" target="_blank" rel="noopener">Community Impact — 107-acre development heads to Plano council (Oct 21 2024; lots 7R/10R restriction)</a><span>communityimpact.com</span></li><li><a href="https://www.wfaa.com/article/money/business/jcpenney-headquarters-plano-transforming-into-billion-dollar-mixed-use-community/287-91ae5de2-c2c9-4bd9-b776-8dac22031c7a" target="_blank" rel="noopener">WFAA — JCPenney HQ transforming into billion-dollar mixed-use community</a><span>wfaa.com</span></li><li><a href="https://www.localprofile.com/news/22-story-luxury-tower-planned-for-planos-former-jcpenney-headquarters-12446270" target="_blank" rel="noopener">Local Profile — 22-story luxury tower planned for former JCPenney HQ</a><span>localprofile.com</span></li><li><a href="https://www.localprofile.com/business/jcpenneys-plano-headquarters-legacy-7505874" target="_blank" rel="noopener">Local Profile — JCPenney&#x27;s Plano headquarters to reopen at Legacy West</a><span>localprofile.com</span></li><li><a href="https://www.loopnet.com/property/6501-legacy-dr-plano-tx-75024/48085-R1069900E002R1/" target="_blank" rel="noopener">LoopNet property record — 6501 Legacy Dr (parcel 48085-R1069900E002R1)</a><span>loopnet.com</span></li><li><a href="https://www.commercialsearch.com/commercial-property/us/tx/plano/jcpenney-headquarters/" target="_blank" rel="noopener">CommercialSearch — The Campus at Legacy West, 6501 Legacy Drive</a><span>commercialsearch.com</span></li><li><a href="https://streetlights.com/properties/the-parks-at-legacy-west/" target="_blank" rel="noopener">StreetLights Residential — The Parks at Legacy West</a><span>streetlights.com</span></li><li><a href="https://planomagazine.com/park-jcpenney-office-redevelopment/" target="_blank" rel="noopener">Plano Magazine — Council approves items for JCPenney office redevelopment + Mendomi Park</a><span>planomagazine.com</span></li><li><a href="https://communityimpact.com/dallas-fort-worth/plano-north/government/2026/01/19/plano-eyes-legacy-granite-park-area-master-plan-amid-market-changes-major-developments/" target="_blank" rel="noopener">Community Impact — Plano eyes Legacy/Granite Park area master plan (Jan 2026)</a><span>communityimpact.com</span></li><li><a href="https://planthardiness.ars.usda.gov/" target="_blank" rel="noopener">USDA Plant Hardiness Zone Map (2023)</a><span>planthardiness.ars.usda.gov</span></li><li><a href="https://ccmgatx.org/resources/articles/article-repository/2024/january/gardening-in-collin-county-embracing-zone-8b/" target="_blank" rel="noopener">Collin County Master Gardeners — Gardening in Collin County: Embracing Zone 8b</a><span>ccmgatx.org</span></li><li><a href="https://www.plantmaps.com/hardiness-zones-for-plano-texas" target="_blank" rel="noopener">PlantMaps — Plano, Texas hardiness zones</a><span>plantmaps.com</span></li><li><a href="https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states" target="_blank" rel="noopener">EPA — Level III and IV Ecoregions of the Continental United States</a><span>epa.gov</span></li><li><a href="https://casoilresource.lawr.ucdavis.edu/sde/?series=Houston+Black" target="_blank" rel="noopener">UC Davis SoilWeb — Houston Black series (Texas state soil)</a><span>casoilresource.lawr.ucdavis.edu</span></li><li><a href="https://websoilsurvey.nrcs.usda.gov/app/" target="_blank" rel="noopener">USDA-NRCS Web Soil Survey (SSURGO)</a><span>websoilsurvey.nrcs.usda.gov</span></li><li><a href="https://texashistory.unt.edu/ark:/67531/metapth19802/" target="_blank" rel="noopener">Soil survey of Collin County, Texas (Portal to Texas History)</a><span>texashistory.unt.edu</span></li><li><a href="https://www.plano.gov/1277/Zoning-Ordinance" target="_blank" rel="noopener">City of Plano — Zoning Ordinance</a><span>plano.gov</span></li><li><a href="https://content.civicplus.com/api/assets/30515285-b21e-4939-b3b6-727a564c700f?cache=1800" target="_blank" rel="noopener">Plano Zoning Ordinance — Article 17, Landscaping and Tree Preservation</a><span>content.civicplus.com</span></li><li><a href="https://www.planotexas.org/legacy" target="_blank" rel="noopener">Plano Economic Development — Legacy</a><span>planotexas.org</span></li><li><a href="https://library.municode.com/tx/plano" target="_blank" rel="noopener">Plano Code of Ordinances (Municode)</a><span>library.municode.com</span></li></ol></section></div>
+  </div>
+</article>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Send us an address.</h2>
+      <p class="band__text">We'll run it and send the outline back, gaps list and all.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="mailto:hello@logicsystems.tech?subject=Site%20Discovery%20on%20an%20address">Email an address</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">27</span><span class="stat__label">sources cited in the filmed run</span></div><div class="stat reveal"><span class="stat__num">12</span><span class="stat__label">data gaps the same run named instead of guessing</span></div><div class="stat reveal"><span class="stat__num">6</span><span class="stat__label">sections, every time: ecoregion, zone, soils, neighborhood, character, PD</span></div>
+  
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/code-exhibit/">Code Exhibit</a><span>Address and a site plan in, a cited landscape code requirements exhibit out.</span></li><li><a href="/tools/plant-imagery/">Plant Palette Imagery</a><span>Turns the plant list into the office&#x27;s preliminary plant palette sheets, one labeled photo per species.</span></li><li><a href="/tools/bloom-chart/">Bloom Chart</a><span>A seasonal-interest graphic from the approved palette: color by month and a species-by-month matrix.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__next" href="/tools/code-exhibit/">Code Exhibit →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

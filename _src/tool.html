@@ -1,0 +1,56 @@
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> {{cat}} {{command}}</p>
+  <h1 class="page-head__title reveal">{{name}}</h1>
+  <p class="page-head__tags reveal">{{tags}}</p>
+  <p class="page-head__lede reveal">{{lede}}</p>
+  {{jump}}
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal">{{summary}}</div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul>{{inputs}}</ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul>{{outputs}}</ul>
+      </div>
+    </div>
+
+    {{how_block}}
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal">{{limits}}</ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal">{{requires}}</ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    {{film}}
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+{{feature}}
+
+<section class="stats stats--tool">
+  {{facts}}
+  {{facts_note}}
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal">{{related}}</ul>
+  <nav class="pager reveal" aria-label="Other tools">{{pager}}<a class="pager__all" href="/tools/">All tools</a></nav>
+</section>

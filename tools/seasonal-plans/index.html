@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seasonal Color Plans | Logic Systems</title>
+<meta name="description" content="Seasonal Color Plans turns a finished planting plan PDF into four illustrative season plans and an animated year GIF, with each bed painted from the species&#x27; bloom, foliage, and dormancy data.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/seasonal-plans/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Seasonal Color Plans | Logic Systems">
+<meta property="og:description" content="Seasonal Color Plans turns a finished planting plan PDF into four illustrative season plans and an animated year GIF, with each bed painted from the species&#x27; bloom, foliage, and dormancy data.">
+<meta property="og:url" content="https://logicsystems.tech/tools/seasonal-plans/">
+<meta property="og:image" content="https://logicsystems.tech/media/seasonal-plans/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seasonal Color Plans | Logic Systems">
+<meta name="twitter:description" content="Seasonal Color Plans turns a finished planting plan PDF into four illustrative season plans and an animated year GIF, with each bed painted from the species&#x27; bloom, foliage, and dormancy data.">
+<meta name="twitter:image" content="https://logicsystems.tech/media/seasonal-plans/share.jpg">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Seasonal Color Plans", "description": "Seasonal Color Plans turns a finished planting plan PDF into four illustrative season plans and an animated year GIF, with each bed painted from the species' bloom, foliage, and dormancy data.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/seasonal-plans/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}, "image": "https://logicsystems.tech/media/seasonal-plans/share.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Seasonal Color Plans", "item": "https://logicsystems.tech/tools/seasonal-plans/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 2 · Concept and Schematic Design · In the desktop app </p>
+  <h1 class="page-head__title reveal">Seasonal Color Plans</h1>
+  <p class="page-head__tags reveal">Four seasons · Animated year · From the planting sheet</p>
+  <p class="page-head__lede reveal">Spring, summer, fall, and winter plans drawn from the finished planting sheet, each bed painted with what that species looks like on that date, plus a 72-frame GIF that walks the whole growing year.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">Where the color comes from</a><a href="#example">A full run</a><a href="#render">Season a render</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>The tool reads the planting sheet's geometry and callouts, resolves each planting area to its species, and renders the plan four times on the dates that best show each season. A bed's color on a given day comes from the species' data: bloom color ramping in and out over its window, evergreen tone, fall color, straw grasses, bare winter mulch, winter berries. Tree canopies are drawn as lobed crowns that turn and drop.</p><p>Then it renders 72 frames through the year and assembles the GIF, so the client package can show the garden moving from March to March in six and a half seconds.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>The finished planting plan PDF and the sheet to draw (LP101, LP102, ...)</li>
+<li>Or the office's finished illustrative render as a JPG or PNG, recolored instead of redrawn</li>
+<li>The species' bloom and season data, shared with the Bloom Chart and reviewed the same way</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>Four JPG plans: spring, summer, fall, winter</li>
+<li>An animated GIF of the full year, 72 frames</li>
+<li>A planting-areas table and a what-the-drawing-gave-us table, so you know what was drawn and what was inferred</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>A callout reading "(3) ULM CRA" with only one traceable canopy symbol draws one canopy; the other two are listed as synthesized at the callout tip. The notes table tells you how many.</li>
+<li>Tree canopy size is capped at install-plus-a-few-years, not mature spread, so live oaks don't swallow the sheet.</li>
+<li>The office's scalloped tree symbol is still detected imperfectly; it is the open improvement on this tool.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>An internet connection the first time a species' season data is researched</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot reveal" data-video="/media/seasonal-plans.mp4" data-youtube="">
+  <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Seasonal Color Plans demo">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Screen recording · 62 s</span>
+  </div>
+  <figcaption><strong>93 planting areas on one sheet become four season plans and a 72-frame year.</strong></figcaption>
+</figure>
+<ul class="film-facts reveal"><li>Real run on sheet LP101 of a Garrison Jones planting plan: 93 planting areas, 25 trees, 28,008 sf of planting</li><li>Season stills on Apr 9, Jul 13, Nov 7, Jan 27; GIF from Mar 7 around the year</li><li>Run took 18 seconds with no AI calls, since season data was already researched. Shown uncut</li></ul>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A planting plan in, <em>a whole year out.</em></h2>
+  <p class="feature__lede reveal">You give it the plan sheets you already have. It reads the plants off them, works out what each one looks like on a given day, and draws the garden through the year.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Make a project</h3>
+        <p>On the dashboard, give the job a name, a project code, and a location, then press <strong>Initialize Project</strong>. Everything a tool produces for that job is filed under it. If the job is already on your project list from an earlier tool, open it and skip this step.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Dashboard</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-1-create-project.png" width="1365" height="445" loading="lazy" alt="The app dashboard: a Projects list holding one project, The Park at Legacy, beside a Create New Project form with Project Name, Project Code, and Location fields and an Initialize Project button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open Seasonal Color Plans</h3>
+        <p>Open the project. Seasonal Color Plans sits in step 2, Concept and Schematic Design, next to the Bloom Chart it shares its plant data with. Press <strong>Open Tool</strong>.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Give it the plan</h3>
+        <p>Press <strong>Draw from a planting-plan PDF</strong> and choose the plan sheets as a vector PDF, the same file the Bloom Chart and the Sun &amp; Shade check read. It draws the sheet with the most plant callouts. To draw a different one, pick it from the Sheet list and press <strong>Re-draw</strong>.</p>
+        <p>Would you sooner keep the rendering your client already knows? Press <strong>Season an illustrative render</strong> and give it that image as a JPG or PNG.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Seasonal Color Plans</div>
+        <div class="shot__scroll"><img src="/media/seasonal-plans/step-3-source.png" width="1368" height="218" loading="lazy" alt="The Seasonal Color Plans screen: buttons for Draw from a planting-plan PDF, Season an illustrative render, and Re-draw, with a Sheet list set to LP101, a GIF frames box set to 72, and a USDA zone box that reads from location."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Watch the real stages</h3>
+        <p>The list on screen is the work as it happens: reading the plan, matching the schedule to the plant library, researching bloom and seasonal color, tracing beds and trees, painting the four plans, building the year. The run in the film on this page took 18 seconds, because every plant on that sheet had already been researched.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · A run in progress</div>
+        <div class="shot__scroll"><img src="/media/seasonal-plans/step-4-progress.png" width="1376" height="355" loading="lazy" alt="A progress panel at 65 percent. Four stages are ticked: reading the planting plan, matching the plant schedule to the library, researching bloom and seasonal color, tracing beds, trees and linework. Painting the four seasonal plans is under way; dissolving the year into a GIF and saving deliverables are still to come."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">05</span>
+        <h3>Play the year</h3>
+        <p>Press <strong>Play the year</strong>, or drag the slider through it. Below it are the four season stills, the site's growing year, and a table of what the drawing gave the tool. The row of buttons downloads the GIF, the four JPGs, and the data file.</p>
+        <p><a class="tour__more" href="#example">See a full run <span aria-hidden="true">↓</span></a></p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · The year, playing</div>
+        <div class="shot__scroll"><img src="/media/seasonal-plans/step-5-play.png" width="1320" height="800" loading="lazy" alt="The result screen part way through the year, on August 16, summer. A plan of the sheet shows beds and tree canopies in summer color, with download buttons for the GIF, each season, and the JSON above it, and a slider below marked spring April 9, summer July 13, fall November 7, winter January 27."></div>
+      </figure>
+    </li>
+  </ol>
+  <p class="tour__note reveal">Screens 3 to 5 are frames from the screen recording on this page, which was filmed in the app's light theme.</p>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> Where the color comes from</p>
+  <h2 class="feature__title reveal">Painted from what each plant <em>does that month.</em></h2>
+  <p class="feature__lede reveal">Nothing on these plans is colored by eye. A bed's color on a given day comes from that species' own data, and the day itself is set by where the site is.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>What it reads</h3>
+      <dl class="source-rows">
+        <div><dt>The sheet</dt><dd>Plant callouts with their leaders, and the plant schedule, read from the PDF's vectors. It is the same reader the Sun &amp; Shade check uses.</dd></div>
+        <div><dt>The plants</dt><dd>Each schedule entry is matched to the plant library. That one upload becomes the palette the Bloom Chart and Plant Palette Imagery use too.</dd></div>
+        <div><dt>Bloom</dt><dd>Bloom months and color, shared with the Bloom Chart.</dd></div>
+        <div><dt>Seasons</dt><dd>Fall color, what holds through winter, and berries, researched once for each species.</dd></div>
+        <div><dt>The site</dt><dd>The growing year comes from the project's Site Discovery result when there is one. Failing that, a zone you type in, then the project's location, then the office default. The result records which one it used.</dd></div>
+      </dl>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>The routine it follows</h3>
+      <ol class="steps">
+        <li><strong>Trace the sheet.</strong> Bed masses, tree canopies, and the drawing's own linework all come from the sheet's vectors.</li>
+        <li><strong>Grow each callout into its bed.</strong> Every callout grows out from its own leader tip until it holds the area the drawing states. The result lists called out against drawn for every plant, so a gap shows.</li>
+        <li><strong>Set the site's year.</strong> Bloom months in the plant library were researched for North Texas. Every window is shifted by the difference between this site's spring and that baseline before anything is drawn.</li>
+        <li><strong>Paint four dates, then the whole year.</strong> One still for each season, then the frames of the year, dissolved into a GIF.</li>
+        <li><strong>Say what it had to infer.</strong> Trees with no canopy symbol it could trace, callouts with no leader, and plants called out over ground with no hatch are counted and written into the run's notes.</li>
+      </ol>
+      <p class="prose-note">Seasoning a render works differently. Nothing is redrawn. Only the vegetation in the office's own image is recolored, each pixel keeps its own brightness, and the project's tree schedule, when it has one, decides how many crowns stay green in winter and which fall colors are dealt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full run</p>
+  <h2 class="feature__title reveal">One sheet, <em>four seasons, one year.</em></h2>
+  <p class="feature__lede reveal">This is sheet LP101 of a Garrison Jones planting plan in Plano, Texas, drawn on September 2, 2026. Everything the run wrote is here: the four plans, the year, the growing calendar, the run's own notes, and every plant's called-out area against what was drawn.</p>
+
+  <article class="outline outline--seasons">
+  <header class="outline__head">
+    <p class="outline__eyebrow">Seasonal color plans · drawn from the sheet</p>
+    <h3 class="outline__title">Sheet LP101, through the year</h3>
+    <p class="outline__meta">Plano, TX · USDA 8a · Generated 2026-09-02 14:54</p>
+    <ul class="outline__counts"><li><b>93</b>planting areas painted</li><li><b>24</b>plants drawn</li><li><b>25</b>tree canopies</li><li><b>28,008</b>square feet of planted ground</li><li><b>72</b>frames in the year</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Parts of this run"><ol><li><a href="#outline-spring">Spring</a></li><li><a href="#outline-summer">Summer</a></li><li><a href="#outline-fall">Fall</a></li><li><a href="#outline-winter">Winter</a></li><li><a href="#outline-year">The year</a></li><li><a href="#outline-growing-year">The site&#x27;s growing year</a></li><li><a href="#outline-drawing">What the drawing gave us</a></li><li><a href="#outline-areas">Planting areas drawn</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-spring"><h4>Spring</h4><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/plan-spring.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the spring plan at full size"><img src="/media/seasonal-plans/plan-spring-1600.jpg" width="1600" height="1260" loading="lazy" alt="Spring plan of sheet LP101 on Apr 9: planting beds and tree canopies painted in that day's colors. Showing: Chinese Fringe Flower in bloom, Purple Daydream® Dwarf Loropetalum in bloom, Catlin&#x27;s Giant Carpet Bugle in bloom, Texas Redbud in bloom, Katrina® African Iris in bloom."></a><figcaption>Apr 9 · 3,708 × 2,920 px · <a href="/media/seasonal-plans/plan-spring.jpg" target="_blank" rel="noopener">Open at full size</a></figcaption></figure><p class="outline__label">Showing on Apr 9</p><ul class="season__showing"><li><i style="background:#bf9ea2"></i>Chinese Fringe Flower<span>in bloom</span></li><li><i style="background:#b74a8a"></i>Purple Daydream® Dwarf Loropetalum<span>in bloom</span></li><li><i style="background:#625e9c"></i>Catlin&#x27;s Giant Carpet Bugle<span>in bloom</span></li><li><i style="background:#b45277"></i>Texas Redbud<span>in bloom</span></li><li><i style="background:#7da265"></i>Katrina® African Iris<span>in bloom</span></li></ul></section><section class="outline__sec" id="outline-summer"><h4>Summer</h4><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/plan-summer.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the summer plan at full size"><img src="/media/seasonal-plans/plan-summer-1600.jpg" width="1600" height="1260" loading="lazy" alt="Summer plan of sheet LP101 on Jul 13: planting beds and tree canopies painted in that day's colors. Showing: Evergreen Giant Lilyturf in bloom, Bushy Skullcap in bloom, Purple and Bloom Sage in bloom, Katrina® African Iris in bloom, Turk&#x27;s Cap in bloom, Chapel Hill Yellow Lantana in bloom."></a><figcaption>Jul 13 · 3,708 × 2,920 px · <a href="/media/seasonal-plans/plan-summer.jpg" target="_blank" rel="noopener">Open at full size</a></figcaption></figure><p class="outline__label">Showing on Jul 13</p><ul class="season__showing"><li><i style="background:#9a92a5"></i>Evergreen Giant Lilyturf<span>in bloom</span></li><li><i style="background:#7e74b7"></i>Bushy Skullcap<span>in bloom</span></li><li><i style="background:#53679a"></i>Purple and Bloom Sage<span>in bloom</span></li><li><i style="background:#c6d0ab"></i>Katrina® African Iris<span>in bloom</span></li><li><i style="background:#aa4737"></i>Turk&#x27;s Cap<span>in bloom</span></li><li><i style="background:#c6b84c"></i>Chapel Hill Yellow Lantana<span>in bloom</span></li></ul></section><section class="outline__sec" id="outline-fall"><h4>Fall</h4><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/plan-fall.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the fall plan at full size"><img src="/media/seasonal-plans/plan-fall-1600.jpg" width="1600" height="1260" loading="lazy" alt="Fall plan of sheet LP101 on Nov 7: planting beds and tree canopies painted in that day's colors. Showing: CG Carpet Bugle &amp; Dwarf Crested Iris fall color, Leopard Plant in bloom, Purple and Bloom Sage fall color, Chapel Hill Yellow Lantana fall color, Little Lime® Panicle Hydrangea fall color, Turk&#x27;s Cap in bloom."></a><figcaption>Nov 7 · 3,708 × 2,920 px · <a href="/media/seasonal-plans/plan-fall.jpg" target="_blank" rel="noopener">Open at full size</a></figcaption></figure><p class="outline__label">Showing on Nov 7</p><ul class="season__showing"><li><i style="background:#c8912f"></i>CG Carpet Bugle &amp; Dwarf Crested Iris<span>fall color</span></li><li><i style="background:#bdb846"></i>Leopard Plant<span>in bloom</span></li><li><i style="background:#659653"></i>Purple and Bloom Sage<span>fall color</span></li><li><i style="background:#659653"></i>Chapel Hill Yellow Lantana<span>fall color</span></li><li><i style="background:#c4956a"></i>Little Lime® Panicle Hydrangea<span>fall color</span></li><li><i style="background:#7f7b4a"></i>Turk&#x27;s Cap<span>in bloom</span></li></ul></section><section class="outline__sec" id="outline-winter"><h4>Winter</h4><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/plan-winter.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the winter plan at full size"><img src="/media/seasonal-plans/plan-winter-1600.jpg" width="1600" height="1260" loading="lazy" alt="Winter plan of sheet LP101 on Jan 27: planting beds and tree canopies painted in that day's colors. Showing: Upright White Rosemary in bloom, Nellie R. Stevens Holly berries, Possumhaw berries, Yaupon Holly berries."></a><figcaption>Jan 27 · 3,708 × 2,920 px · <a href="/media/seasonal-plans/plan-winter.jpg" target="_blank" rel="noopener">Open at full size</a></figcaption></figure><p class="outline__label">Showing on Jan 27</p><ul class="season__showing"><li><i style="background:#afbcbe"></i>Upright White Rosemary<span>in bloom</span></li><li><i style="background:#785632"></i>Nellie R. Stevens Holly<span>berries</span></li><li><i style="background:#9b5e42"></i>Possumhaw<span>berries</span></li><li><i style="background:#7e6942"></i>Yaupon Holly<span>berries</span></li></ul></section><section class="outline__sec" id="outline-year"><h4>The year</h4><figure class="media-slot media-slot--fit " data-video="/media/seasonal-plans/plan-year.mp4" data-loop data-youtube=""><div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play the year on sheet LP101" style="aspect-ratio: 1236 / 972"><img class="media-slot__poster" src="/media/seasonal-plans/plan-year-poster.jpg" width="1236" height="973" loading="lazy" alt=""><span class="media-slot__play" aria-hidden="true"></span><span class="media-slot__hint">72 frames · 6.5 s</span></div><figcaption>72 frames from Mar 7, 90 ms each. <a href="/media/seasonal-plans/plan-year.gif" download>Download the GIF as the tool wrote it (14.0 MB)</a></figcaption></figure></section><section class="outline__sec" id="outline-growing-year"><h4>The site&#x27;s growing year</h4><dl class="outline__facts"><dt>Location</dt><dd>Plano, TX</dd><dt>USDA zone</dt><dd>8a (location text)</dd><dt>Last frost</dt><dd>Mar 15</dd><dt>Leaf-out</dt><dd>Mar 19</dd><dt>Peak fall color</dt><dd>Nov 7</dd><dt>First frost</dt><dd>Nov 15</dd><dt>Bloom shift vs. North Texas</dt><dd>0 days</dd></dl></section><section class="outline__sec" id="outline-drawing"><h4>What the drawing gave us</h4><dl class="outline__facts"><dt>Sheet</dt><dd>LP101</dd><dt>Sheet scale</dt><dd>1&quot;=10&#x27;</dd><dt>Plan size</dt><dd>348.8 × 238.9 ft</dd><dt>Planted ground</dt><dd>28,008 sf</dd><dt>Trees drawn</dt><dd>25</dd><dt>Plants on the schedule</dt><dd>44</dd></dl><p class="outline__label">Notes from the run</p><ul class="limits outline__gaps"><li>1 of 119 callouts had no traceable leader — placed at the callout text instead</li><li>20 trees had no canopy symbol the reader could trace — drawn at the species&#x27; mature spread on the callout</li><li>ILE NEL was called out for 779 sf but only 286 sf of it is hatched on the sheet — the rest is drawn on unhatched ground (lawn, planters) and is not coloured</li><li>ZOY PAL was called out for 694 sf but only 23 sf of it is hatched on the sheet — the rest is drawn on unhatched ground (lawn, planters) and is not coloured</li></ul></section><section class="outline__sec" id="outline-areas"><h4>Planting areas drawn</h4><p class="outline__label">Called out on the sheet against drawn by the tool, per plant</p><div class="table-wrap"><table class="data-table season__areas"><thead><tr><th>Code</th><th>Plant</th><th>Areas</th><th>Called out</th><th>Drawn</th></tr></thead><tbody><tr><td>LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>18</td><td>2,109 sf</td><td>2,449 sf</td></tr><tr><td>LOR GRE</td><td>Chinese Fringe Flower</td><td>7</td><td>1,746 sf</td><td>1,073 sf</td></tr><tr><td>EUO COL</td><td>Purple-leaf Wintercreeper</td><td>7</td><td>872 sf</td><td>1,049 sf</td></tr><tr><td>BUX WGN</td><td>Wintergreen Korean Boxwood</td><td>6</td><td>709 sf</td><td>924 sf</td></tr><tr><td>ILE NAN</td><td>Dwarf Yaupon Holly</td><td>5</td><td>717 sf</td><td>916 sf</td></tr><tr><td>LOR UNI</td><td>Purple Daydream® Dwarf Loropetalum</td><td>3</td><td>581 sf</td><td>855 sf</td></tr><tr><td>MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>5</td><td>538 sf</td><td>836 sf</td></tr><tr><td>HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>5</td><td>452 sf</td><td>746 sf</td></tr><tr><td>IRI CRI</td><td>CG Carpet Bugle &amp; Dwarf Crested Iris</td><td>3</td><td>662 sf</td><td>677 sf</td></tr><tr><td>SAB MIN</td><td>Dwarf Palmetto</td><td>4</td><td>541 sf</td><td>668 sf</td></tr><tr><td>SAL PBL</td><td>Purple and Bloom Sage</td><td>5</td><td>766 sf</td><td>591 sf</td></tr><tr><td>SCU WRI</td><td>Bushy Skullcap</td><td>3</td><td>381 sf</td><td>488 sf</td></tr><tr><td>CYR FA2</td><td>Holly Fern</td><td>1</td><td>204 sf</td><td>388 sf</td></tr><tr><td>CYR FAL</td><td>Holly Fern</td><td>3</td><td>395 sf</td><td>383 sf</td></tr><tr><td>POD MAC</td><td>Yew Podocarpus</td><td>3</td><td>179 sf</td><td>377 sf</td></tr><tr><td>ILE NEL</td><td>Nellie R. Stevens Holly</td><td>1</td><td>779 sf</td><td>286 sf</td></tr><tr><td>FAR JAP</td><td>Leopard Plant</td><td>3</td><td>117 sf</td><td>284 sf</td></tr><tr><td>LAN CH9</td><td>Chapel Hill Yellow Lantana</td><td>2</td><td>136 sf</td><td>193 sf</td></tr><tr><td>MAL DRU</td><td>Turk&#x27;s Cap</td><td>1</td><td>87 sf</td><td>190 sf</td></tr><tr><td>AJU CAT</td><td>Catlin&#x27;s Giant Carpet Bugle</td><td>3</td><td>60 sf</td><td>175 sf</td></tr><tr><td>CEP PRO</td><td>Prostrate Plum Yew</td><td>2</td><td>119 sf</td><td>166 sf</td></tr><tr><td>FAT JPN</td><td>Japanese Fatsia</td><td>1</td><td>87 sf</td><td>95 sf</td></tr><tr><td>SEA SAC</td><td>Seasonal Color Varies Varies Specified by owner</td><td>1</td><td>39 sf</td><td>54 sf</td></tr><tr><td>ZOY PAL</td><td>Palisades Zoysia Sod N/A Final grade to be achieved and installed per specifications</td><td>1</td><td>694 sf</td><td>23 sf</td></tr></tbody></table></div></section></div>
+  </div>
+</article>
+
+  <h3 class="feature__sub reveal" id="render">Or season the render you already have</h3>
+  <p class="feature__lede reveal">The same project's finished illustrative render, turned through the year on August 7, 2026. The paving, buildings, cars, and linework are the render's own pixels. Only the planting changes.</p>
+
+  <article class="outline outline--seasons">
+  <header class="outline__head">
+    <p class="outline__eyebrow">Seasonal color plans · seasoned render</p>
+    <h3 class="outline__title">The office&#x27;s render, through the year</h3>
+    <p class="outline__meta">Plano, TX · USDA 8a · Generated 2026-08-07 15:38</p>
+    <ul class="outline__counts"><li><b>56</b>tree crowns found</li><li><b>5</b>kept evergreen</li><li><b>95</b>trees on the schedule</li><li><b>60</b>frames in the year</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Parts of this run"><ol><li><a href="#outline-render-seasons">Four seasons</a></li><li><a href="#outline-render-year">The year</a></li><li><a href="#outline-render-read">What it read</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-render-seasons"><h4>Four seasons</h4><div class="season__strip"><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/render-spring-large.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the spring render larger"><img src="/media/seasonal-plans/render-spring-900.jpg" width="643" height="900" loading="lazy" alt="The illustrative render recolored for spring, Apr 9."></a><figcaption><strong>Spring</strong> · Apr 9</figcaption></figure><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/render-summer-large.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the summer render larger"><img src="/media/seasonal-plans/render-summer-900.jpg" width="643" height="900" loading="lazy" alt="The illustrative render recolored for summer, Jul 13."></a><figcaption><strong>Summer</strong> · Jul 13</figcaption></figure><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/render-fall-large.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the fall render larger"><img src="/media/seasonal-plans/render-fall-900.jpg" width="643" height="900" loading="lazy" alt="The illustrative render recolored for fall, Nov 7."></a><figcaption><strong>Fall</strong> · Nov 7</figcaption></figure><figure class="sheet"><a class="sheet__page" href="/media/seasonal-plans/render-winter-large.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open the winter render larger"><img src="/media/seasonal-plans/render-winter-900.jpg" width="643" height="900" loading="lazy" alt="The illustrative render recolored for winter, Jan 27."></a><figcaption><strong>Winter</strong> · Jan 27</figcaption></figure></div></section><section class="outline__sec" id="outline-render-year"><h4>The year</h4><figure class="media-slot media-slot--fit media-slot--portrait" data-video="/media/seasonal-plans/render-year.mp4" data-loop data-youtube=""><div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play the year on the render" style="aspect-ratio: 856 / 1200"><img class="media-slot__poster" src="/media/seasonal-plans/render-year-poster.jpg" width="857" height="1200" loading="lazy" alt=""><span class="media-slot__play" aria-hidden="true"></span><span class="media-slot__hint">60 frames · 5.4 s</span></div><figcaption>60 frames from Mar 7, 90 ms each. <a href="/media/seasonal-plans/render-year.gif" download>Download the GIF as the tool wrote it (9.1 MB)</a></figcaption></figure></section><section class="outline__sec" id="outline-render-read"><h4>What it read</h4><dl class="outline__facts"><dt>Render size</dt><dd>4,500 × 6,300 px</dd><dt>Tree canopy</dt><dd>5.49% of the image</dd><dt>Lawn</dt><dd>12.56% of the image</dd><dt>Crowns found</dt><dd>56</dd><dt>Kept evergreen</dt><dd>5</dd><dt>Evergreen share</dt><dd>15.8%, from the project schedule</dd><dt>Trees on the schedule</dt><dd>95</dd></dl><p class="outline__label">Notes from the run</p><ul class="limits outline__gaps"><li>Only vegetation is recolored — paving, buildings, cars, linework and the aerial context are the render&#x27;s own pixels.</li><li>Evergreen share and fall colors came from the project schedule.</li></ul></section></div>
+  </div>
+</article>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a planting plan.</h2>
+      <p class="band__text">On a 30-minute call we'll run it and you can watch its year get drawn.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">93</span><span class="stat__label">planting areas painted per season on the filmed sheet</span></div><div class="stat reveal"><span class="stat__num">72</span><span class="stat__label">frames in the year GIF</span></div><div class="stat reveal"><span class="stat__num">28,008</span><span class="stat__label">square feet of planting resolved to species on that sheet</span></div>
+  
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/bloom-chart/">Bloom Chart</a><span>A seasonal-interest graphic from the approved palette: color by month and a species-by-month matrix.</span></li><li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a><span>Reads the colored planting sketch and re-hatches every bed in the open DD drawing. A first draft you correct.</span></li><li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a><span>Upload the finished planting plan and get a per-plant report of what will thrive and what will sulk.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/bloom-chart/">← Bloom Chart</a><a class="pager__next" href="/tools/sketch-to-schedule/">Sketch to Schedule →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

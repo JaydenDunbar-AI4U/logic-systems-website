@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://logicsystems.tech/</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://logicsystems.tech/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/about/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/app/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/book/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/changelog/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/contact/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/customers/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/faq/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/legal/privacy/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/legal/terms/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/pricing/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/security/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/auto-label/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/bloom-chart/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/code-exhibit/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/crm/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/dd-to-cd/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/plant-imagery/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/seasonal-plans/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/set-hyperlinks/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/site-discovery/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/sketch-to-schedule/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://logicsystems.tech/tools/sun-shade/</loc><lastmod>2026-11-27</lastmod></url>
 </urlset>

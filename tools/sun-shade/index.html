@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sun &amp; Shade Check | Logic Systems</title>
+<meta name="description" content="Sun &amp; Shade Check simulates a year of building shadows across the site, reads every plant callout on the finished CD set, and flags plants placed in the wrong light or beside opposing water needs.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/sun-shade/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Sun &amp; Shade Check | Logic Systems">
+<meta property="og:description" content="Sun &amp; Shade Check simulates a year of building shadows across the site, reads every plant callout on the finished CD set, and flags plants placed in the wrong light or beside opposing water needs.">
+<meta property="og:url" content="https://logicsystems.tech/tools/sun-shade/">
+<meta property="og:image" content="https://logicsystems.tech/media/sun-shade/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sun &amp; Shade Check | Logic Systems">
+<meta name="twitter:description" content="Sun &amp; Shade Check simulates a year of building shadows across the site, reads every plant callout on the finished CD set, and flags plants placed in the wrong light or beside opposing water needs.">
+<meta name="twitter:image" content="https://logicsystems.tech/media/sun-shade/share.jpg">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sun & Shade Check", "description": "Sun & Shade Check simulates a year of building shadows across the site, reads every plant callout on the finished CD set, and flags plants placed in the wrong light or beside opposing water needs.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/sun-shade/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}, "image": "https://logicsystems.tech/media/sun-shade/share.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Sun & Shade Check", "item": "https://logicsystems.tech/tools/sun-shade/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 5 · Review and QA · In the desktop app </p>
+  <h1 class="page-head__title reveal">Sun &amp; Shade Check</h1>
+  <p class="page-head__tags reveal">Shadow simulation · Thrive check · Hydrozones · Finished CD set</p>
+  <p class="page-head__lede reveal">A year of building shadows across the site, checked against every plant callout on the finished sheets. You find out what will thrive and what will sulk before install day, not two summers after.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">What a flag means</a><a href="#example">A full report</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>The tool starts from a shade study of the site: building masses with heights, run through a solar-position model hourly from 10:00 to 18:00 for all 365 days, following the architect's shadow-study convention. That gives a sun-hours map at two-foot resolution.</p><p>Then it reads the finished CD set. Every callout on every engineer-scale sheet is pulled from the vector text, traced along its leader to the plant it points at, and registered onto the shade map automatically. Each plant's measured light is checked against the species' light needs from the plant library, and low-water plants drawn within a set distance of high-water plants are flagged as hydrozone conflicts. That is a check on the planting; it does not read the irrigation plan.</p><p>The report is a numbered map plus a table per problem, so a drafter can go straight to callout 37 on LP102. Plants with no horticultural data say "no data" rather than passing quietly.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>The finished planting plan set as a vector PDF</li>
+<li>A site sketch with each building filled in as a solid color, plus its scale, location, north, and a height per color</li>
+<li>The plant library's light and water data, which the office can review and correct in the app</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>A run summary: callouts checked, skipped and why, light pass/fail counts, water conflicts</li>
+<li>A numbered problem map and table for wrong-light plants</li>
+<li>A numbered hydrozone map and species-pair table for opposing water needs</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>Sheets at detail scales (a terrace at 1/8"=1') cannot land in the ground-level frame and are reported as unchecked, with the reason.</li>
+<li>The shade study is built once per site from building masses; trees' future canopy growth is not yet in the shipped check.</li>
+<li>Plants missing light or water data in the library show as "no data" until someone fills them in.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>A site sketch with the buildings filled in as solid color masses; the shade study is computed from it in the app</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot reveal" data-video="/media/sun-shade.mp4" data-youtube="">
+  <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Sun &amp; Shade Check demo">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Screen recording · 58 s</span>
+  </div>
+  <figcaption><strong>254 of 262 callouts on a three-sheet plan checked against a year of shadows, 68 flagged.</strong></figcaption>
+</figure>
+<ul class="film-facts reveal"><li>Real run on a seven-sheet Garrison Jones CD set (LP101 to LP103 checked, LP104 skipped as a detail-scale sheet)</li><li>Light: 169 ok, 68 wrong light (62 too shady), 17 no data. Water: 53 callouts in low-beside-high adjacency</li><li>Run took 20 seconds; the shade grid for the site was already computed. Shown uncut</li></ul>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A site sketch and a plan set in, <em>every plant checked.</em></h2>
+  <p class="feature__lede reveal">This one needs no project. You give it the site once, then any finished planting plan for that site.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Open Sun / Shade</h3>
+        <p>It sits in the app's top bar, next to the dashboard. There is no project to make first.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Import the site sketch</h3>
+        <p>Import the site plan as a PNG, a JPG, or a PDF, with each building filled as a solid yellow, magenta, green, or cyan mass: one color for each building height. Then give it the drawing scale, the site's latitude and longitude, which way north points, and a height for each color. The year-round shadow study is computed in the app in about a minute.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Make the site maps</h3>
+        <p><strong>Generate All 4 Maps</strong> draws the shade study (average hours a day in shadow), a clean export of the same, a three-category map of full sun, partial, and shade, and an intense summer sun map for noon to 4pm, June through August.</p>
+      </div>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Analyze the finished plan</h3>
+        <p>Drop in the CD planting-plan set as a PDF and press <strong>Analyze Plan PDF</strong>. It reads every label on every sheet, matches each one to the plan's own schedule, lines each sheet up with the shade study, and checks every plant. You set how close two plants must be to count as neighbors.</p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · A finished run</div>
+        <div class="shot__scroll"><img src="/media/sun-shade/run-summary.png" width="1272" height="444" loading="lazy" alt="The plan analysis panel after a run: a chosen PDF, the adjacent-within box set to 12 feet, a five-line run summary, the three sheets marked registered with a confidence, and four tallies reading 68 wrong light, 169 suit their light, 17 no data or mix, and 40 low-to-high adjacencies."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">05</span>
+        <h3>Go to the numbers</h3>
+        <p>Every red number on the map matches a row in the table under it. The row says what that spot gets and what the plant needs, so a drafter can go straight to the callout on the sheet.</p>
+        <p><a class="tour__more" href="#example">See a full report <span aria-hidden="true">↓</span></a></p>
+      </div>
+      <figure class="shot shot--light reveal">
+        <div class="shot__bar">The app · Light problems</div>
+        <div class="shot__scroll"><img src="/media/sun-shade/light-table.png" width="1272" height="836" loading="lazy" alt="The light problems table: numbered rows giving the sheet, the label and plant, the light the spot gets, hours of intense sun, the light the plant needs, and a sentence such as gets only 6 percent sun, needs at least part shade."></div>
+      </figure>
+    </li>
+  </ol>
+  <p class="tour__note reveal">The two screens are frames from the screen recording on this page, which was filmed in the app's light theme before the site import in step 2 was added.</p>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> What a flag means</p>
+  <h2 class="feature__title reveal">Two checks, <em>spelled out.</em></h2>
+  <p class="feature__lede reveal">A flag is only useful if you know what is behind it. Here is exactly what each one measures, and what it cannot see.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>The light check</h3>
+      <ol class="steps">
+        <li><strong>Shadows come from the buildings.</strong> The colored masses on your sketch, at the heights you typed. Trees, buildings off the sketch, and terrain cast no shadow in the study.</li>
+        <li><strong>The sun is stepped through the year.</strong> Hourly from 10am to 6pm on all 365 days, for the site's latitude and longitude. A second pass covers noon to 4pm in June, July, and August.</li>
+        <li><strong>Each spot gets a class.</strong> Direct sun for 62 percent or more of those hours is full sun. 45 percent is part sun, 28 percent part shade, and less is full shade.</li>
+        <li><strong>Each plant has a band.</strong> The deepest shade it performs in, up to the most sun it tolerates, from the plant library.</li>
+        <li><strong>Outside the band is a flag.</strong> Too shady, too much sun, or afternoon scorch: a shade plant taking two or more hours of that intense summer sun.</li>
+      </ol>
+    </div>
+
+    <div class="method__col reveal">
+      <h3 id="hydrozones">The hydrozone check</h3>
+      <ol class="steps">
+        <li><strong>Each plant has a water use.</strong> Low, medium, or high, from the plant library.</li>
+        <li><strong>Neighbors are plants drawn close together.</strong> Within the distance you set, measured between the points their labels lead to. A callout for 28 plants is one point.</li>
+        <li><strong>Low next to high is flagged.</strong> That is the pair that ends up over-watered or under-watered on a shared zone. Medium next to either extreme is counted as minor.</li>
+        <li><strong>It is not an irrigation review.</strong> It never reads the irrigation plan. It does not know your valves, your zones, your bed edges, or drip from spray. It is a check on the planting, done before the irrigation is drawn around it.</li>
+      </ol>
+      <p class="prose-note">Where the plant data comes from: USDA PLANTS where it has the species, AI research for the rest, each value kept with its source. Both checks are only as good as that data, so review it in the Plant Library before a report goes to a client. The full report below lists the value used for every plant.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full report</p>
+  <h2 class="feature__title reveal">Three sheets, <em>254 callouts.</em></h2>
+  <p class="feature__lede reveal">One run on a finished Garrison Jones planting-plan set in Plano, Texas, on September 2, 2026. Every flagged row is here, along with the light band and water use the run assumed for each plant, so you can judge the flags for yourself.</p>
+
+  <article class="outline outline--sun">
+  <header class="outline__head">
+    <p class="outline__eyebrow">Sun &amp; shade check · a finished plan</p>
+    <h3 class="outline__title">254 labels against a year of shadow</h3>
+    <p class="outline__meta">Run 2026-09-02 · Adjacent within 12.0 ft</p>
+    <ul class="outline__counts"><li><b>254</b>labels checked</li><li><b>169</b>suit their light</li><li><b>68</b>in the wrong light</li><li><b>53</b>beside opposing water use</li><li><b>17</b>with no data</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Parts of this report"><ol><li><a href="#outline-summary">Run summary</a></li><li><a href="#outline-light-map">Light map</a></li><li><a href="#outline-light-rows">Plants in the wrong light</a></li><li><a href="#outline-water-map">Water map</a></li><li><a href="#outline-water-pairs">Opposing water use, by plant pair</a></li><li><a href="#outline-water-rows">Labels in low-to-high adjacency</a></li><li><a href="#outline-assumed">What it assumed for each plant</a></li><li><a href="#outline-no-data">Not checked</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-summary"><h4>Run summary</h4><p class="outline__label">The summary as the run wrote it</p><ul class="limits outline__gaps"><li>254 of 262 labels checked on LP101, LP102, LP103 · 8 skipped (detail-level sheet)</li><li>Light: 169 ok · 68 wrong light (62 too shady, 3 too much sun, 3 afternoon scorch) · 17 no data/mix</li><li>Most affected: LOR GRE ×8 · LAG WHI ×7 · MYR PUS ×7 · SCU WRI ×6</li><li>Water: 53 labels in low↔high adjacency (27 species pairs) · 92 minor</li><li>Positions: 240 read at the leader tip (the plant) · 14 at the label · 11 moved off building masses</li></ul><dl class="outline__facts"><dt>Plants on the schedule</dt><dd>44</dd><dt>Labels read</dt><dd>262</dd><dt>Labels checked</dt><dd>254</dd><dt>Sheets lined up, and how sure</dt><dd>LP101 (63%), LP102 (58%), LP103 (64%)</dd><dt>Sheets not checked</dt><dd>LP104: 8 labels, sheet is not at an engineer scale (detail/terrace level) — outside the ground site frame</dd><dt>Adjacent means within</dt><dd>12.0 ft</dd></dl></section><section class="outline__sec" id="outline-light-map"><h4>Light map</h4><figure class="sheet"><a class="sheet__page" href="/media/sun-shade/light-map.png" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open this image at full size"><img src="/media/sun-shade/light-map.png" width="1236" height="824" loading="lazy" alt="The site plan with building masses in color and the year&#x27;s shadow drawn in grey. Red numbered markers sit on each plant in the wrong light; green dots mark plants that suit their light."></a><figcaption>As it appeared on screen in the recorded run. Each red number matches a row in the table below.</figcaption></figure></section><section class="outline__sec" id="outline-light-rows"><h4>Plants in the wrong light</h4><div class="table-wrap"><table class="data-table sun__rows"><thead><tr><th>No.</th><th>Sheet</th><th>Label</th><th>Plant</th><th>Spot gets</th><th>Intense sun</th><th>Plant needs</th><th>What the run said</th></tr></thead><tbody><tr><td>1</td><td>LP102</td><td>(28) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>2</td><td>LP102</td><td>(24) FAR JAP</td><td>Giant Leopard Plant</td><td>part sun</td><td>3.6 h</td><td>full shade to part sun</td><td>~3.6h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part sun — scorch risk</td></tr><tr><td>3</td><td>LP102</td><td>(1) ILE DEC</td><td>Possumhaw</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>4</td><td>LP102</td><td>(18) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>5</td><td>LP102</td><td>(36) SCU WRI</td><td>Bushy Skullcap</td><td>part shade</td><td>3.8 h</td><td>part sun to full sun</td><td>gets only ~44% sun (part shade); needs at least part sun</td></tr><tr><td>6</td><td>LP102</td><td>(2) ILE VO2</td><td>Yaupon Holly Tree</td><td>full shade</td><td>2.1 h</td><td>part shade to full sun</td><td>gets only ~27% sun (full shade); needs at least part shade</td></tr><tr><td>7</td><td>LP102</td><td>(24) FAR JAP</td><td>Giant Leopard Plant</td><td>full shade</td><td>2.2 h</td><td>full shade to part sun</td><td>~2.2h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part sun — scorch risk</td></tr><tr><td>8</td><td>LP102</td><td>(2) ILE VO2</td><td>Yaupon Holly Tree</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade · label sits over the building mass; checked at the nearest open ground</td></tr><tr><td>9</td><td>LP102</td><td>(17) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>2.2 h</td><td>part shade to full sun</td><td>gets only ~25% sun (full shade); needs at least part shade</td></tr><tr><td>10</td><td>LP102</td><td>(50) SCU WRI</td><td>Bushy Skullcap</td><td>part shade</td><td>2.6 h</td><td>part sun to full sun</td><td>gets only ~29% sun (part shade); needs at least part sun</td></tr><tr><td>11</td><td>LP102</td><td>(31) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>1.8 h</td><td>part shade to full sun</td><td>gets only ~21% sun (full shade); needs at least part shade</td></tr><tr><td>12</td><td>LP102</td><td>(2) QUE SHU</td><td>Shumard Oak</td><td>full shade</td><td>1.7 h</td><td>part shade to full sun</td><td>gets only ~20% sun (full shade); needs at least part shade</td></tr><tr><td>13</td><td>LP102</td><td>(3) ILE DEC</td><td>Possumhaw</td><td>full shade</td><td>0.3 h</td><td>part shade to full sun</td><td>gets only ~6% sun (full shade); needs at least part shade</td></tr><tr><td>14</td><td>LP102</td><td>(16) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>full shade</td><td>0.4 h</td><td>part shade to full sun</td><td>gets only ~7% sun (full shade); needs at least part shade</td></tr><tr><td>15</td><td>LP102</td><td>(2) ULM CRA</td><td>Cedar Elm</td><td>full shade</td><td>1.5 h</td><td>part shade to full sun</td><td>gets only ~19% sun (full shade); needs at least part shade</td></tr><tr><td>16</td><td>LP103</td><td>(10) SAB MIN</td><td>Dwarf Palmetto</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade · label sits over the building mass; checked at the nearest open ground</td></tr><tr><td>17</td><td>LP103</td><td>(20) DIE NOL</td><td>Katrina® African Iris</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~16% sun (full shade); needs at least part shade</td></tr><tr><td>18</td><td>LP102</td><td>(7) HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>full shade</td><td>1.5 h</td><td>part shade to full sun</td><td>gets only ~18% sun (full shade); needs at least part shade</td></tr><tr><td>19</td><td>LP103</td><td>(17) DIE NOL</td><td>Katrina® African Iris</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~3% sun (full shade); needs at least part shade</td></tr><tr><td>20</td><td>LP103</td><td>(2) SAB MIN</td><td>Dwarf Palmetto</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~12% sun (full shade); needs at least part shade</td></tr><tr><td>21</td><td>LP103</td><td>(2) BET NIG</td><td>Dura Heat® River Birch</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~21% sun (full shade); needs at least part shade</td></tr><tr><td>22</td><td>LP103</td><td>(2) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~6% sun (full shade); needs at least part shade</td></tr><tr><td>23</td><td>LP102</td><td>(134) SCU WRI</td><td>Bushy Skullcap</td><td>full shade</td><td>2.2 h</td><td>part sun to full sun</td><td>gets only ~25% sun (full shade); needs at least part sun</td></tr><tr><td>24</td><td>LP103</td><td>(5) DIE NOL</td><td>Katrina® African Iris</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~23% sun (full shade); needs at least part shade</td></tr><tr><td>25</td><td>LP103</td><td>(8) SAB MIN</td><td>Dwarf Palmetto</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>26</td><td>LP103</td><td>(33) SCU WRI</td><td>Bushy Skullcap</td><td>full shade</td><td>0.0 h</td><td>part sun to full sun</td><td>gets only ~24% sun (full shade); needs at least part sun</td></tr><tr><td>27</td><td>LP103</td><td>(1) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>full shade</td><td>0.4 h</td><td>full sun to full sun</td><td>gets only ~27% sun (full shade); needs at least full sun</td></tr><tr><td>28</td><td>LP103</td><td>(7) SAL PBL</td><td>Purple and Bloom Sage</td><td>full shade</td><td>0.0 h</td><td>part sun to full sun</td><td>gets only ~0% sun (full shade); needs at least part sun</td></tr><tr><td>29</td><td>LP103</td><td>(47) SCU WRI</td><td>Bushy Skullcap</td><td>part shade</td><td>0.8 h</td><td>part sun to full sun</td><td>gets only ~35% sun (part shade); needs at least part sun</td></tr><tr><td>30</td><td>LP102</td><td>(2) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>full shade</td><td>1.4 h</td><td>part shade to full sun</td><td>gets only ~17% sun (full shade); needs at least part shade · label sits over the building mass; checked at the nearest open ground</td></tr><tr><td>31</td><td>LP102</td><td>(2) ILE DEC</td><td>Possumhaw</td><td>full shade</td><td>1.9 h</td><td>part shade to full sun</td><td>gets only ~22% sun (full shade); needs at least part shade</td></tr><tr><td>32</td><td>LP102</td><td>(32) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>1.9 h</td><td>part shade to full sun</td><td>gets only ~22% sun (full shade); needs at least part shade</td></tr><tr><td>33</td><td>LP103</td><td>(16) SCU WRI</td><td>Bushy Skullcap</td><td>part shade</td><td>0.8 h</td><td>part sun to full sun</td><td>gets only ~37% sun (part shade); needs at least part sun</td></tr><tr><td>34</td><td>LP103</td><td>(1) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>part shade</td><td>0.8 h</td><td>full sun to full sun</td><td>gets only ~38% sun (part shade); needs at least full sun</td></tr><tr><td>35</td><td>LP102</td><td>(59) SAL PBL</td><td>Purple and Bloom Sage</td><td>full shade</td><td>2.1 h</td><td>part sun to full sun</td><td>gets only ~28% sun (full shade); needs at least part sun</td></tr><tr><td>36</td><td>LP103</td><td>(1) FAT JPN</td><td>Japanese Fatsia</td><td>full sun</td><td>1.9 h</td><td>full shade to part sun</td><td>gets ~70% sun (full sun); tolerates up to part sun</td></tr><tr><td>37</td><td>LP103</td><td>(1) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>part sun</td><td>1.1 h</td><td>full sun to full sun</td><td>gets only ~53% sun (part sun); needs at least full sun</td></tr><tr><td>38</td><td>LP103</td><td>(1) FAT JPN</td><td>Japanese Fatsia</td><td>full sun</td><td>1.8 h</td><td>full shade to part sun</td><td>gets ~66% sun (full sun); tolerates up to part sun</td></tr><tr><td>39</td><td>LP101</td><td>(2) BET NIG</td><td>Dura Heat® River Birch</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~24% sun (full shade); needs at least part shade</td></tr><tr><td>40</td><td>LP103</td><td>(2) FAT JPN</td><td>Japanese Fatsia</td><td>full sun</td><td>2.0 h</td><td>full shade to part sun</td><td>gets ~69% sun (full sun); tolerates up to part sun; ALSO ~2.0h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part sun — scorch risk · label sits over the building mass; checked at the nearest open ground</td></tr><tr><td>41</td><td>LP101</td><td>(80) SAL PBL</td><td>Purple and Bloom Sage</td><td>part shade</td><td>0.8 h</td><td>part sun to full sun</td><td>gets only ~43% sun (part shade); needs at least part sun</td></tr><tr><td>42</td><td>LP101</td><td>(6) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>43</td><td>LP101</td><td>(30) ILE NAN</td><td>Dwarf Yaupon Holly</td><td>full shade</td><td>1.0 h</td><td>part shade to full sun</td><td>gets only ~18% sun (full shade); needs at least part shade</td></tr><tr><td>44</td><td>LP101</td><td>(5) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~3% sun (full shade); needs at least part shade</td></tr><tr><td>45</td><td>LP101</td><td>(20) SAB MIN</td><td>Dwarf Palmetto</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade · label sits over the building mass; checked at the nearest open ground</td></tr><tr><td>46</td><td>LP101</td><td>(7) POD MAC</td><td>Yew Podocarpus</td><td>full shade</td><td>2.1 h</td><td>part shade to full sun</td><td>gets only ~28% sun (full shade); needs at least part shade</td></tr><tr><td>47</td><td>LP101</td><td>(3) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>full shade</td><td>2.2 h</td><td>full sun to full sun</td><td>gets only ~26% sun (full shade); needs at least full sun</td></tr><tr><td>48</td><td>LP101</td><td>(5) FAR JAP</td><td>Giant Leopard Plant</td><td>full shade</td><td>2.2 h</td><td>full shade to part sun</td><td>~2.2h of intense summer-afternoon sun (12-4pm Jun-Aug); tolerates at most part sun — scorch risk</td></tr><tr><td>49</td><td>LP101</td><td>(8) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>full shade</td><td>1.4 h</td><td>part shade to full sun</td><td>gets only ~17% sun (full shade); needs at least part shade</td></tr><tr><td>50</td><td>LP101</td><td>(7) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~5% sun (full shade); needs at least part shade</td></tr><tr><td>51</td><td>LP101</td><td>(1) ULM PRI</td><td>Princeton American Elm</td><td>full shade</td><td>2.1 h</td><td>part shade to full sun</td><td>gets only ~24% sun (full shade); needs at least part shade</td></tr><tr><td>52</td><td>LP101</td><td>(122) EUO COL</td><td>Purple-leaf Wintercreeper</td><td>full shade</td><td>0.8 h</td><td>part shade to full sun</td><td>gets only ~14% sun (full shade); needs at least part shade</td></tr><tr><td>53</td><td>LP101</td><td>(57) EUO COL</td><td>Purple-leaf Wintercreeper</td><td>full shade</td><td>0.8 h</td><td>part shade to full sun</td><td>gets only ~14% sun (full shade); needs at least part shade</td></tr><tr><td>54</td><td>LP101</td><td>(7) HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>55</td><td>LP101</td><td>(1) ULM CRA</td><td>Cedar Elm</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>56</td><td>LP101</td><td>(6) POD MAC</td><td>Yew Podocarpus</td><td>full shade</td><td>1.0 h</td><td>part shade to full sun</td><td>gets only ~6% sun (full shade); needs at least part shade</td></tr><tr><td>57</td><td>LP101</td><td>(16) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>0.6 h</td><td>part shade to full sun</td><td>gets only ~11% sun (full shade); needs at least part shade</td></tr><tr><td>58</td><td>LP101</td><td>(1) ILE DEC</td><td>Possumhaw</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~7% sun (full shade); needs at least part shade</td></tr><tr><td>59</td><td>LP101</td><td>(1) ULM CRA</td><td>Cedar Elm</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>60</td><td>LP101</td><td>(8) HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~0% sun (full shade); needs at least part shade</td></tr><tr><td>61</td><td>LP101</td><td>(11) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>1.1 h</td><td>part shade to full sun</td><td>gets only ~12% sun (full shade); needs at least part shade</td></tr><tr><td>62</td><td>LP101</td><td>(84) EUO COL</td><td>Purple-leaf Wintercreeper</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~8% sun (full shade); needs at least part shade</td></tr><tr><td>63</td><td>LP101</td><td>(1) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>part sun</td><td>1.6 h</td><td>full sun to full sun</td><td>gets only ~56% sun (part sun); needs at least full sun</td></tr><tr><td>64</td><td>LP101</td><td>(2) ILE DEC</td><td>Possumhaw</td><td>full shade</td><td>0.4 h</td><td>part shade to full sun</td><td>gets only ~12% sun (full shade); needs at least part shade</td></tr><tr><td>65</td><td>LP101</td><td>(7) HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~7% sun (full shade); needs at least part shade · label sits over the building mass; checked at the nearest open ground</td></tr><tr><td>66</td><td>LP101</td><td>(7) LOR GRE</td><td>Loropetalum</td><td>full shade</td><td>0.0 h</td><td>part shade to full sun</td><td>gets only ~11% sun (full shade); needs at least part shade</td></tr><tr><td>67</td><td>LP101</td><td>(1) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>part sun</td><td>1.6 h</td><td>full sun to full sun</td><td>gets only ~53% sun (part sun); needs at least full sun</td></tr><tr><td>68</td><td>LP101</td><td>(3) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>part sun</td><td>1.6 h</td><td>full sun to full sun</td><td>gets only ~53% sun (part sun); needs at least full sun</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-water-map"><h4>Water map</h4><figure class="sheet"><a class="sheet__page" href="/media/sun-shade/water-map.png" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open this image at full size"><img src="/media/sun-shade/water-map.png" width="1236" height="824" loading="lazy" alt="The same site plan with every plant label colored by water use: low, medium, or high. Lines join low-water plants to high-water plants drawn within the set distance."></a><figcaption>As it appeared on screen in the recorded run. Lines join low-water and high-water plants drawn close together.</figcaption></figure></section><section class="outline__sec" id="outline-water-pairs"><h4>Opposing water use, by plant pair</h4><div class="table-wrap"><table class="data-table sun__pairs"><thead><tr><th>One plant</th><th>Water</th><th>Its neighbor</th><th>Water</th><th>Places</th></tr></thead><tbody><tr><td>Katrina® African Iris<i>DIE NOL</i></td><td>low</td><td>Japanese Pachysandra<i>PAC TER</i></td><td>high</td><td>4</td></tr><tr><td>Little Lime® Panicle Hydrangea<i>HYD J23</i></td><td>high</td><td>Evergreen Giant Lilyturf<i>LIR GIA</i></td><td>low</td><td>3</td></tr><tr><td>Claudia Wannamaker Magnolia<i>MAG CLA</i></td><td>high</td><td>Purple and Bloom Sage<i>SAL PBL</i></td><td>low</td><td>2</td></tr><tr><td>Dura Heat® River Birch<i>BET NIG</i></td><td>high</td><td>Katrina® African Iris<i>DIE NOL</i></td><td>low</td><td>2</td></tr><tr><td>Dwarf Southern Wax Myrtle<i>MYR PUS</i></td><td>low</td><td>Dwarf Palmetto<i>SAB MIN</i></td><td>high</td><td>2</td></tr><tr><td>Katrina® African Iris<i>DIE NOL</i></td><td>low</td><td>Dwarf Palmetto<i>SAB MIN</i></td><td>high</td><td>2</td></tr><tr><td>Claudia Wannamaker Magnolia<i>MAG CLA</i></td><td>high</td><td>Turk&#x27;s Cap<i>MAL DRU</i></td><td>low</td><td>2</td></tr><tr><td>Purple Daydream® Dwarf Loropetalum<i>LOR UNI</i></td><td>low</td><td>Dwarf Palmetto<i>SAB MIN</i></td><td>high</td><td>2</td></tr><tr><td>Claudia Wannamaker Magnolia<i>MAG CLA</i></td><td>high</td><td>Dwarf Southern Wax Myrtle<i>MYR PUS</i></td><td>low</td><td>2</td></tr><tr><td>Evergreen Giant Lilyturf<i>LIR GIA</i></td><td>low</td><td>Dwarf Palmetto<i>SAB MIN</i></td><td>high</td><td>2</td></tr><tr><td>Turk&#x27;s Cap<i>MAL DRU</i></td><td>low</td><td>Dwarf Palmetto<i>SAB MIN</i></td><td>high</td><td>1</td></tr><tr><td>Texas Redbud<i>CER TXA</i></td><td>low</td><td>Claudia Wannamaker Magnolia<i>MAG CLA</i></td><td>high</td><td>1</td></tr><tr><td>Texas Redbud<i>CER TXA</i></td><td>low</td><td>Japanese Pachysandra<i>PAC TER</i></td><td>high</td><td>1</td></tr><tr><td>Katrina® African Iris<i>DIE NOL</i></td><td>low</td><td>Pond Cypress<i>TAX ASE</i></td><td>high</td><td>1</td></tr><tr><td>Dwarf Palmetto<i>SAB MIN</i></td><td>high</td><td>Purple and Bloom Sage<i>SAL PBL</i></td><td>low</td><td>1</td></tr><tr><td>Evergreen Giant Lilyturf<i>LIR GIA</i></td><td>low</td><td>Japanese Pachysandra<i>PAC TER</i></td><td>high</td><td>1</td></tr><tr><td>Bushy Skullcap<i>SCU WRI</i></td><td>low</td><td>Princeton American Elm<i>ULM PRI</i></td><td>high</td><td>1</td></tr><tr><td>Japanese Pachysandra<i>PAC TER</i></td><td>high</td><td>Purple and Bloom Sage<i>SAL PBL</i></td><td>low</td><td>1</td></tr><tr><td>Purple Daydream® Dwarf Loropetalum<i>LOR UNI</i></td><td>low</td><td>Pond Cypress<i>TAX ASE</i></td><td>high</td><td>1</td></tr><tr><td>Little Lime® Panicle Hydrangea<i>HYD J23</i></td><td>high</td><td>Natchez Crape Myrtle (Multi-Trunk)<i>LAG WHI</i></td><td>low</td><td>1</td></tr><tr><td>Dwarf Yaupon Holly<i>ILE NAN</i></td><td>low</td><td>Dwarf Palmetto<i>SAB MIN</i></td><td>high</td><td>1</td></tr><tr><td>Dura Heat® River Birch<i>BET NIG</i></td><td>high</td><td>Bushy Skullcap<i>SCU WRI</i></td><td>low</td><td>1</td></tr><tr><td>Dwarf Southern Wax Myrtle<i>MYR PUS</i></td><td>low</td><td>Japanese Pachysandra<i>PAC TER</i></td><td>high</td><td>1</td></tr><tr><td>Evergreen Giant Lilyturf<i>LIR GIA</i></td><td>low</td><td>Claudia Wannamaker Magnolia<i>MAG CLA</i></td><td>high</td><td>1</td></tr><tr><td>Evergreen Giant Lilyturf<i>LIR GIA</i></td><td>low</td><td>Princeton American Elm<i>ULM PRI</i></td><td>high</td><td>1</td></tr><tr><td>Katrina® African Iris<i>DIE NOL</i></td><td>low</td><td>Creeping Jenny<i>LYS NUM</i></td><td>high</td><td>1</td></tr><tr><td>Natchez Crape Myrtle (Multi-Trunk)<i>LAG WHI</i></td><td>low</td><td>Japanese Pachysandra<i>PAC TER</i></td><td>high</td><td>1</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-water-rows"><h4>Labels in low-to-high adjacency</h4><div class="table-wrap"><table class="data-table sun__water"><thead><tr><th>No.</th><th>Sheet</th><th>Label</th><th>Plant</th><th>Water</th></tr></thead><tbody><tr><td>1</td><td>LP103</td><td>(43) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>2</td><td>LP103</td><td>(337 sf) LOR UNI</td><td>Purple Daydream® Dwarf Loropetalum</td><td>low</td></tr><tr><td>3</td><td>LP103</td><td>(5) TAX ASE</td><td>Pond Cypress</td><td>high</td></tr><tr><td>4</td><td>LP103</td><td>(35 sf) LOR UNI</td><td>Purple Daydream® Dwarf Loropetalum</td><td>low</td></tr><tr><td>5</td><td>LP103</td><td>(4) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>6</td><td>LP103</td><td>(10) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>7</td><td>LP103</td><td>(20) DIE NOL</td><td>Katrina® African Iris</td><td>low</td></tr><tr><td>8</td><td>LP102</td><td>(7) HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>high</td></tr><tr><td>9</td><td>LP103</td><td>(28) PAC TER</td><td>Japanese Pachysandra</td><td>high</td></tr><tr><td>10</td><td>LP102</td><td>(88) LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>low</td></tr><tr><td>11</td><td>LP103</td><td>(17) DIE NOL</td><td>Katrina® African Iris</td><td>low</td></tr><tr><td>12</td><td>LP103</td><td>(2) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>13</td><td>LP103</td><td>(7) LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>low</td></tr><tr><td>14</td><td>LP103</td><td>(2) BET NIG</td><td>Dura Heat® River Birch</td><td>high</td></tr><tr><td>15</td><td>LP103</td><td>(15) PAC TER</td><td>Japanese Pachysandra</td><td>high</td></tr><tr><td>16</td><td>LP103</td><td>(2) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>low</td></tr><tr><td>17</td><td>LP103</td><td>(5) DIE NOL</td><td>Katrina® African Iris</td><td>low</td></tr><tr><td>18</td><td>LP103</td><td>(8) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>19</td><td>LP103</td><td>(33) SCU WRI</td><td>Bushy Skullcap</td><td>low</td></tr><tr><td>20</td><td>LP103</td><td>(4) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>low</td></tr><tr><td>21</td><td>LP103</td><td>(6) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>22</td><td>LP103</td><td>(38) PAC TER</td><td>Japanese Pachysandra</td><td>high</td></tr><tr><td>23</td><td>LP103</td><td>(1) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>low</td></tr><tr><td>24</td><td>LP103</td><td>(7) SAL PBL</td><td>Purple and Bloom Sage</td><td>low</td></tr><tr><td>25</td><td>LP103</td><td>(13) MAL DRU</td><td>Turk&#x27;s Cap</td><td>low</td></tr><tr><td>26</td><td>LP103</td><td>(29) DIE NOL</td><td>Katrina® African Iris</td><td>low</td></tr><tr><td>27</td><td>LP103</td><td>(2) MAG CLA</td><td>Claudia Wannamaker Magnolia</td><td>high</td></tr><tr><td>28</td><td>LP103</td><td>(86) PAC TER</td><td>Japanese Pachysandra</td><td>high</td></tr><tr><td>29</td><td>LP103</td><td>(1) CER TXA</td><td>Texas Redbud</td><td>low</td></tr><tr><td>30</td><td>LP103</td><td>(26) SAL PBL</td><td>Purple and Bloom Sage</td><td>low</td></tr><tr><td>31</td><td>LP103</td><td>(15) MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>low</td></tr><tr><td>32</td><td>LP103</td><td>(3) MAG CLA</td><td>Claudia Wannamaker Magnolia</td><td>high</td></tr><tr><td>33</td><td>LP103</td><td>(86) MAL DRU</td><td>Turk&#x27;s Cap</td><td>low</td></tr><tr><td>34</td><td>LP103</td><td>(12) DIE NOL</td><td>Katrina® African Iris</td><td>low</td></tr><tr><td>35</td><td>LP103</td><td>(32) LYS NUM</td><td>Creeping Jenny</td><td>high</td></tr><tr><td>36</td><td>LP103</td><td>(23) LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>low</td></tr><tr><td>37</td><td>LP103</td><td>(2) MAG CLA</td><td>Claudia Wannamaker Magnolia</td><td>high</td></tr><tr><td>38</td><td>LP103</td><td>(3) CER TXA</td><td>Texas Redbud</td><td>low</td></tr><tr><td>39</td><td>LP103</td><td>(17) DIE NOL</td><td>Katrina® African Iris</td><td>low</td></tr><tr><td>40</td><td>LP103</td><td>(4) TAX ASE</td><td>Pond Cypress</td><td>high</td></tr><tr><td>41</td><td>LP101</td><td>(30) ILE NAN</td><td>Dwarf Yaupon Holly</td><td>low</td></tr><tr><td>42</td><td>LP101</td><td>(20) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>43</td><td>LP101</td><td>(5) SAB MIN</td><td>Dwarf Palmetto</td><td>high</td></tr><tr><td>44</td><td>LP101</td><td>(45) LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>low</td></tr><tr><td>45</td><td>LP101</td><td>(250) SCU WRI</td><td>Bushy Skullcap</td><td>low</td></tr><tr><td>46</td><td>LP101</td><td>(4) ULM PRI</td><td>Princeton American Elm</td><td>high</td></tr><tr><td>47</td><td>LP101</td><td>(1) ULM PRI</td><td>Princeton American Elm</td><td>high</td></tr><tr><td>48</td><td>LP101</td><td>(30) LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>low</td></tr><tr><td>49</td><td>LP101</td><td>(9) HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>high</td></tr><tr><td>50</td><td>LP101</td><td>(1) LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>low</td></tr><tr><td>51</td><td>LP101</td><td>(24) LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>low</td></tr><tr><td>52</td><td>LP101</td><td>(7) HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>high</td></tr><tr><td>53</td><td>LP101</td><td>(22) LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>low</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-assumed"><h4>What it assumed for each plant</h4><p class="outline__label">The light band and water use the plant library held on the day of the run</p><div class="table-wrap"><table class="data-table sun__species"><thead><tr><th>Code</th><th>Plant</th><th>Light it tolerates</th><th>Water use</th><th>Labels</th><th>Wrong light</th><th>Low-to-high</th></tr></thead><tbody><tr><td>AJU CAT</td><td>Catlin&#x27;s Giant Carpet Bugle</td><td>full shade to part sun</td><td>medium</td><td>3</td><td>0</td><td>0</td></tr><tr><td>BET NIG</td><td>Dura Heat® River Birch</td><td>part shade to full sun</td><td>high</td><td>3</td><td>2</td><td>1</td></tr><tr><td>BUX WGN</td><td>Wintergreen Korean Boxwood</td><td>part shade to full sun</td><td>medium</td><td>6</td><td>0</td><td>0</td></tr><tr><td>CEP PRO</td><td>Prostrate Plum Yew</td><td>full shade to part sun</td><td>medium</td><td>3</td><td>0</td><td>0</td></tr><tr><td>CER TXA</td><td>Texas Redbud</td><td>part shade to full sun</td><td>low</td><td>3</td><td>0</td><td>2</td></tr><tr><td>CYR FA2</td><td>Holly Fern</td><td>full shade to part sun</td><td>medium</td><td>1</td><td>0</td><td>0</td></tr><tr><td>CYR FAL</td><td>Holly Fern</td><td>full shade to part sun</td><td>medium</td><td>4</td><td>0</td><td>0</td></tr><tr><td>DIE NOL</td><td>Katrina® African Iris</td><td>part shade to full sun</td><td>low</td><td>9</td><td>3</td><td>6</td></tr><tr><td>EUO COL</td><td>Purple-leaf Wintercreeper</td><td>part shade to full sun</td><td>medium</td><td>7</td><td>3</td><td>0</td></tr><tr><td>FAR JAP</td><td>Giant Leopard Plant</td><td>full shade to part sun</td><td>medium</td><td>10</td><td>3</td><td>0</td></tr><tr><td>FAT JPN</td><td>Japanese Fatsia</td><td>full shade to part sun</td><td>medium</td><td>5</td><td>3</td><td>0</td></tr><tr><td>HYD J23</td><td>Little Lime® Panicle Hydrangea</td><td>part shade to full sun</td><td>high</td><td>6</td><td>4</td><td>3</td></tr><tr><td>ILE DEC</td><td>Possumhaw</td><td>part shade to full sun</td><td>medium</td><td>7</td><td>5</td><td>0</td></tr><tr><td>ILE NAN</td><td>Dwarf Yaupon Holly</td><td>part shade to full sun</td><td>low</td><td>5</td><td>1</td><td>1</td></tr><tr><td>ILE NEL</td><td>Nellie R. Stevens Holly</td><td>part shade to full sun</td><td>medium</td><td>1</td><td>0</td><td>0</td></tr><tr><td>ILE VO2</td><td>Yaupon Holly Tree</td><td>part shade to full sun</td><td>low</td><td>2</td><td>2</td><td>0</td></tr><tr><td>IRI CRI</td><td>CG Carpet Bugle &amp; Dwarf Crested Iris</td><td>no data</td><td>unknown</td><td>4</td><td>0</td><td>0</td></tr><tr><td>LAG WHI</td><td>Natchez Crape Myrtle (Multi-Trunk)</td><td>full sun to full sun</td><td>low</td><td>7</td><td>7</td><td>2</td></tr><tr><td>LAN CH9</td><td>Chapel Hill Yellow Lantana</td><td>part sun to full sun</td><td>low</td><td>2</td><td>0</td><td>0</td></tr><tr><td>LIR GIA</td><td>Evergreen Giant Lilyturf</td><td>full shade to full sun</td><td>low</td><td>35</td><td>0</td><td>7</td></tr><tr><td>LOR GRE</td><td>Loropetalum</td><td>part shade to full sun</td><td>medium</td><td>14</td><td>8</td><td>0</td></tr><tr><td>LOR UNI</td><td>Purple Daydream® Dwarf Loropetalum</td><td>part shade to full sun</td><td>low</td><td>5</td><td>0</td><td>2</td></tr><tr><td>LYS NUM</td><td>Creeping Jenny</td><td>full shade to full sun</td><td>high</td><td>1</td><td>0</td><td>1</td></tr><tr><td>MAG CLA</td><td>Claudia Wannamaker Magnolia</td><td>part sun to full sun</td><td>high</td><td>4</td><td>0</td><td>3</td></tr><tr><td>MAH AQU</td><td>Oregon Grape</td><td>full shade to full sun</td><td>low</td><td>5</td><td>0</td><td>0</td></tr><tr><td>MAL DRU</td><td>Turk&#x27;s Cap</td><td>full shade to full sun</td><td>low</td><td>3</td><td>0</td><td>2</td></tr><tr><td>MYR PUS</td><td>Dwarf Southern Wax Myrtle</td><td>part shade to full sun</td><td>low</td><td>17</td><td>7</td><td>3</td></tr><tr><td>PAC TER</td><td>Japanese Pachysandra</td><td>full shade to part sun</td><td>high</td><td>6</td><td>0</td><td>4</td></tr><tr><td>PLN MX1</td><td>Plant Mix 1 / Carex tumulicola, Salvia rosmarinus, Dichondra argentea</td><td>no data</td><td>unknown</td><td>5</td><td>0</td><td>0</td></tr><tr><td>PLN MX2</td><td>Plant Mix 2 / Helleborus iburgensis, Cyrtomium falcatum, Lysimachia nummularia, Liriope muscari</td><td>no data</td><td>unknown</td><td>3</td><td>0</td><td>0</td></tr><tr><td>PLN MX3</td><td>Plant Mix 3 / Aspidistra elatior, Dichondra argentea</td><td>no data</td><td>unknown</td><td>2</td><td>0</td><td>0</td></tr><tr><td>PLN MX4</td><td>Plant Mix 4 / Carex tumulicola, Indigofera</td><td>no data</td><td>unknown</td><td>2</td><td>0</td><td>0</td></tr><tr><td>POD MAC</td><td>Yew Podocarpus</td><td>part shade to full sun</td><td>medium</td><td>3</td><td>2</td><td>0</td></tr><tr><td>QUE SHU</td><td>Shumard Oak</td><td>part shade to full sun</td><td>medium</td><td>7</td><td>1</td><td>0</td></tr><tr><td>QUE VSP</td><td>Specimen Southern Live Oak</td><td>part shade to full sun</td><td>medium</td><td>1</td><td>0</td><td>0</td></tr><tr><td>SAB MIN</td><td>Dwarf Palmetto</td><td>part shade to full sun</td><td>high</td><td>11</td><td>4</td><td>8</td></tr><tr><td>SAL PBL</td><td>Purple and Bloom Sage</td><td>part sun to full sun</td><td>low</td><td>9</td><td>3</td><td>2</td></tr><tr><td>SCU WRI</td><td>Bushy Skullcap</td><td>part sun to full sun</td><td>low</td><td>11</td><td>6</td><td>2</td></tr><tr><td>SEA SAC</td><td>Seasonal Color</td><td>no data</td><td>unknown</td><td>1</td><td>0</td><td>0</td></tr><tr><td>TAX ASE</td><td>Pond Cypress</td><td>part shade to full sun</td><td>high</td><td>3</td><td>0</td><td>2</td></tr><tr><td>ULM CRA</td><td>Cedar Elm</td><td>part shade to full sun</td><td>medium</td><td>8</td><td>3</td><td>0</td></tr><tr><td>ULM PRI</td><td>Princeton American Elm</td><td>part shade to full sun</td><td>high</td><td>4</td><td>1</td><td>2</td></tr><tr><td>ZOY PAL</td><td>Zoysia &#x27;Palisades&#x27;</td><td>part shade to full sun</td><td>medium</td><td>6</td><td>0</td><td>0</td></tr></tbody></table></div></section><section class="outline__sec" id="outline-no-data"><h4>Not checked</h4><p class="outline__label">Labels the run could not judge, and why</p><ul class="limits outline__gaps"><li>LP101 · (101) IRI CRI: planting mix / placeholder — not a single species</li><li>LP101 · (332) IRI CRI: planting mix / placeholder — not a single species</li><li>LP101 · (332) IRI CRI: planting mix / placeholder — not a single species</li><li>LP101 · (6 sf) PLN MX1: planting mix / placeholder — not a single species</li><li>LP101 · (21 sf) PLN MX1: planting mix / placeholder — not a single species</li><li>LP101 · (7 sf) PLN MX1: planting mix / placeholder — not a single species</li><li>LP101 · (7 sf) PLN MX1: planting mix / placeholder — not a single species</li><li>LP101 · (39 sf) SEA SAC: planting mix / placeholder — not a single species</li><li>LP102 · (14 sf) PLN MX1: planting mix / placeholder — not a single species</li><li>LP103 · (217) IRI CRI: planting mix / placeholder — not a single species</li><li>LP103 · (14 sf) PLN MX2: planting mix / placeholder — not a single species</li><li>LP103 · (14 sf) PLN MX2: planting mix / placeholder — not a single species</li><li>LP103 · (3 sf) PLN MX3: planting mix / placeholder — not a single species · label sits over the building mass; checked at the nearest open ground</li><li>LP103 · (2 sf) PLN MX4: planting mix / placeholder — not a single species</li><li>LP103 · (3 sf) PLN MX3: planting mix / placeholder — not a single species</li><li>LP103 · (2 sf) PLN MX4: planting mix / placeholder — not a single species</li><li>LP103 · (14 sf) PLN MX2: planting mix / placeholder — not a single species</li></ul></section></div>
+  </div>
+</article>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a finished plan.</h2>
+      <p class="band__text">On a 30-minute call we'll run it against its site and walk the flags with you.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">254</span><span class="stat__label">callouts checked in one run on a three-sheet plan; 8 more reported as unchecked with the reason</span></div><div class="stat reveal"><span class="stat__num">3,285</span><span class="stat__label">shadow samples per year behind the sun map: 9 hours a day, 365 days</span></div><div class="stat reveal"><span class="stat__num">2 ft</span><span class="stat__label">shade grid resolution across the whole site</span></div>
+  
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/bloom-chart/">Bloom Chart</a><span>A seasonal-interest graphic from the approved palette: color by month and a species-by-month matrix.</span></li><li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a><span>Four illustrative color plans and a year-long GIF, painted from what each species looks like on that day.</span></li><li><a href="/tools/auto-label/">Auto-Label</a><span>One command labels a finished CD planting sheet with office-style callouts that never cross.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/dd-to-cd/">← DD to CD Plant Placer</a><a class="pager__next" href="/tools/set-hyperlinks/">Set Hyperlinks →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

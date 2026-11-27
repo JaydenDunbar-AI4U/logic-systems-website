@@ -127,6 +127,7 @@
   const navLinks = [...document.querySelectorAll(".site-nav a")];
   const sectionFor = new Map();
   navLinks.forEach((a) => {
+    if (!a.hash || a.pathname !== location.pathname) return; // page links, not sections
     const sec = document.querySelector(a.hash);
     if (sec) sectionFor.set(sec, a);
   });
@@ -212,11 +213,24 @@
   document.querySelectorAll(".media-slot").forEach((slot) => {
     const frame = slot.querySelector(".media-slot__frame");
     if (!frame) return;
+    const original = frame.innerHTML;
     const activate = () => {
       const src = (slot.dataset.video || "").trim();
       const yt = (slot.dataset.youtube || "").trim();
       if (src) {
-        frame.innerHTML = `<video src="${src}" controls autoplay playsinline></video>`;
+        const v = document.createElement("video");
+        v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = "metadata";
+        if (slot.hasAttribute("data-loop")) { v.loop = true; v.muted = true; }
+        v.src = src;
+        v.addEventListener("error", () => {
+          /* file not filmed yet: restore the placeholder honestly */
+          frame.innerHTML = original;
+          frame.classList.add("media-slot__frame--missing", "media-slot__frame--nudge");
+          const hint = frame.querySelector(".media-slot__hint");
+          if (hint) hint.textContent = "Not filmed yet";
+        }, { once: true });
+        frame.innerHTML = "";
+        frame.appendChild(v);
       } else if (yt) {
         frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1" title="Demo video" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
       } else {

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plant Palette Imagery | Logic Systems</title>
+<meta name="description" content="Plant Palette Imagery builds the office&#x27;s preliminary plant palette sheets from a project plant list: one attributed photo per species on the studio&#x27;s template, with a swap loop for any photo.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/plant-imagery/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Plant Palette Imagery | Logic Systems">
+<meta property="og:description" content="Plant Palette Imagery builds the office&#x27;s preliminary plant palette sheets from a project plant list: one attributed photo per species on the studio&#x27;s template, with a swap loop for any photo.">
+<meta property="og:url" content="https://logicsystems.tech/tools/plant-imagery/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plant Palette Imagery | Logic Systems">
+<meta name="twitter:description" content="Plant Palette Imagery builds the office&#x27;s preliminary plant palette sheets from a project plant list: one attributed photo per species on the studio&#x27;s template, with a swap loop for any photo.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Plant Palette Imagery", "description": "Plant Palette Imagery builds the office's preliminary plant palette sheets from a project plant list: one attributed photo per species on the studio's template, with a swap loop for any photo.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/plant-imagery/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Plant Palette Imagery", "item": "https://logicsystems.tech/tools/plant-imagery/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 2 · Concept and Schematic Design · In the desktop app </p>
+  <h1 class="page-head__title reveal">Plant Palette Imagery</h1>
+  <p class="page-head__tags reveal">Preliminary palette sheets · Office template · Attributed photos · Swap loop</p>
+  <p class="page-head__lede reveal">An easy way to show the developer and the site owner the color and character of the plants on the plan. One labeled photo per plant, on the office's own palette page, built straight from the plant list.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">Where it looks</a><a href="#example">A full set</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>The sheet layout was measured from a real Garrison Jones palette page, down to the template's own typeface. Species flow in office order; sod and mixes are never pictured. Each photo is center-cropped to an identical box with the Title Case common name beneath it, and the footer carries the firm mark, project, sheet title, client, and date.</p><p>Photos come from the office's own image library first, then from the app's cache, then from Wikipedia, Wikimedia Commons, and iNaturalist with the source and attribution saved in a JSON sidecar. Relevance gates keep unrelated images out; a species with no acceptable photo renders an IMAGE NEEDED tile instead of a wrong picture. Paste a URL or choose a file on any row to swap it, and the swap goes into the office library for next time.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>The project's plant list, from the approved sketch extraction or a planting plan PDF's schedule</li>
+<li>Optional: client name and location for the footer</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>One JPG per palette sheet, 15 species each, in the office template</li>
+<li>A JSON sidecar with every image's source and attribution</li>
+<li>A review table to swap any photo</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>Web photos are only as good as what Wikimedia and iNaturalist hold for a cultivar; the swap loop exists because some will need a better shot.</li>
+<li>Photos found on the web carry their own licences. The tool records each one; where a sheet may be used is the studio's call, and any photo can be swapped for your own.</li>
+<li>The template is Garrison Jones'. Yours would be measured from your own palette page during onboarding.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>The Logic Systems desktop app on Windows and a license seat</li>
+<li>An internet connection the first time a species' photo is fetched</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot reveal" data-video="/media/plant-imagery.mp4" data-youtube="">
+  <div class="media-slot__frame" role="button" data-cursor="Play" tabindex="0" aria-label="Play Plant Palette Imagery demo">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Screen recording · 35 s</span>
+  </div>
+  <figcaption><strong>36 species on three palette sheets, every photo attributed.</strong></figcaption>
+</figure>
+<ul class="film-facts reveal"><li>Real run on the 44-line schedule of a Garrison Jones planting plan; 7 sod and mix lines skipped on purpose</li><li>36 of 36 species pictured, 0 missing</li><li>Ran in under a second because every photo was already in the office library cache. Shown uncut</li></ul>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">A plant list in, <em>palette sheets out.</em></h2>
+  <p class="feature__lede reveal">There is nothing to lay out and no photos to go hunting for. You name the project, open the tool, and point it at the plants. These are the real screens.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Make a project</h3>
+        <p>On the dashboard, give the job a name, a project code, and a location, then press <strong>Initialize Project</strong>. Everything a tool produces for that job is filed under it. If the job is already on your project list from an earlier tool, open it and skip this step.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Dashboard</div>
+        <div class="shot__scroll"><img src="/media/site-discovery/step-1-create-project.png" width="1365" height="445" loading="lazy" alt="The app dashboard: a Projects list holding one project, The Park at Legacy, beside a Create New Project form with Project Name, Project Code, and Location fields and an Initialize Project button."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open Plant Palette Imagery</h3>
+        <p>Open the project and choose Plant Palette Imagery from its tools. The top of the screen is three buttons. <strong>Sheets from planting-plan PDF</strong> and <strong>Generate sheets</strong> are the two ways to start, and <strong>Re-render</strong> redraws the sheets later from the photos already on disk.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Plant Palette Imagery</div>
+        <div class="shot__scroll"><img src="/media/plant-imagery/step-2-open-tool.png" width="1384" height="310" loading="lazy" alt="The Plant Palette Imagery screen for The Park at Legacy: a short description of the concept plant palette pages, and three buttons reading Sheets from planting-plan PDF, Generate sheets, and Re-render offline."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Point it at the plants</h3>
+        <p>If the project already has a plant list, press <strong>Generate sheets</strong>. If it does not, press <strong>Sheets from planting-plan PDF</strong> and hand it the planting plan: it reads the plant schedule straight out of the set and pictures exactly those plants. The three footer fields are optional. Client, client location, and sheet title print on every sheet and are remembered for the project.</p>
+      </div>
+      <figure class="shot reveal">
+        <div class="shot__bar">The app · Plant Palette Imagery</div>
+        <div class="shot__scroll"><img src="/media/plant-imagery/step-3-plant-source.png" width="1384" height="428" loading="lazy" alt="Two cards on the Plant Palette Imagery screen. Sheet footer has optional Client, Client Location, and Sheet Title fields. No sheets yet explains the two ways to build them and that photos are found automatically, with an IMAGE NEEDED tile where the web has none."></div>
+      </figure>
+    </li>
+
+    <li class="tour__step tour__step--last">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Check it, swap what you like</h3>
+        <p>Page through the sheets. Under them is a review table with one row per plant. Paste an image link or choose a file on any row and press <strong>Swap</strong>, then <strong>Re-render</strong>. Your photo goes into the office library and is used on every sheet after that. The sheets save as JPGs, with a JSON file beside them listing where every photo came from.</p>
+        <p><a class="tour__more" href="#example">See a full set <span aria-hidden="true">↓</span></a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> Where it looks</p>
+  <h2 class="feature__title reveal">The office's own page, <em>filled in for you.</em></h2>
+  <p class="feature__lede reveal">The sheet is not our design. It was measured from a palette page the landscape architects at Garrison Jones already send to clients, down to the typeface, and the tool rebuilds that page from the plant list. Where it looks for photos, and what it refuses to place, is the same on every run. <a href="/customers/">How the tools get built</a>.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>Where a photo comes from, in order</h3>
+      <dl class="source-rows">
+        <div><dt>Your library</dt><dd>Photos the office has saved or swapped in. These always win.</dd></div>
+        <div><dt>Wikipedia</dt><dd>The lead photo of the plant's own article, looked up by botanical name.</dd></div>
+        <div><dt>Commons</dt><dd>A Wikimedia Commons file search, when Wikipedia has no photo to give.</dd></div>
+        <div><dt>iNaturalist</dt><dd>The plant's photos there, when the first two come up empty.</dd></div>
+        <div><dt>No photo</dt><dd>An IMAGE NEEDED tile. You fill it by swapping in a photo of your own.</dd></div>
+      </dl>
+      <p class="prose-note">The source page, author, and license of every fetched photo are saved in the JSON beside the sheets. Nothing is printed on the sheet face.</p>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>The routine it follows</h3>
+      <ol class="steps">
+        <li><strong>Start from the plants on the plan.</strong> The project's own plant list, or the schedule read out of a planting-plan PDF. Sod and seed mixes are left off the sheets.</li>
+        <li><strong>Lay them out the office's way.</strong> Fifteen plants to a sheet, five across and three down. Trees first, then grasses, then shrubs and groundcover. The plant's name sits under its photo, and the firm's mark, project, client, and date go in the footer.</li>
+        <li><strong>Look each plant up the way a person would.</strong> A schedule name often carries a cultivar or trade name that no photo source files a page under. So each source is tried with the full botanical name, then without the cultivar, then with genus and species alone, then with the common name.</li>
+        <li><strong>Turn down a photo that does not check out.</strong> A Wikipedia page has to read as a page about a plant. A Commons file has to carry a distinctive word from the plant's name in its own title. An iNaturalist result has to be a plant, with a photo under a Creative Commons license.</li>
+        <li><strong>Keep your corrections.</strong> A photo you swap in is saved to the office library and outranks every fetched source from then on.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A full set</p>
+  <h2 class="feature__title reveal">What goes in <em>the client package.</em></h2>
+  <p class="feature__lede reveal">This is a complete set, made from the plant schedule of a Garrison Jones planting plan in Plano, Texas. Nothing is trimmed. All three sheets are here as the tool rendered them, followed by the photo record it saved. Open any sheet to see it at full size.</p>
+
+  <article class="outline outline--sheets">
+  <header class="outline__head">
+    <p class="outline__eyebrow">Preliminary Plant Palette</p>
+    <h3 class="outline__title">36 plants on 3 sheets</h3>
+    <p class="outline__meta">Plano, TX · Generated 2026-09-02</p>
+    <ul class="outline__counts"><li><b>36</b>plants pictured</li><li><b>3</b>sheets</li><li><b>20</b>photos from iNaturalist</li><li><b>15</b>photos from Wikipedia</li><li><b>1</b>photo from Wikimedia Commons</li></ul>
+  </header>
+  <div class="outline__body">
+    <nav class="outline__index" aria-label="Sheets in this set"><ol><li><a href="#outline-sheet-1">Sheet 1</a></li><li><a href="#outline-sheet-2">Sheet 2</a></li><li><a href="#outline-sheet-3">Sheet 3</a></li><li><a href="#outline-photo-record">Photo record</a></li></ol></nav>
+    <div class="outline__sections"><section class="outline__sec" id="outline-sheet-1"><h4>Sheet 1</h4><figure class="sheet"><a class="sheet__page" href="/media/plant-imagery/sheet-1.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open sheet 1 of 3 at full size"><img src="/media/plant-imagery/sheet-1-1600.jpg" width="1600" height="1143" loading="lazy" alt="Palette sheet 1 of 3: a grid of labeled plant photos. Shumard Oak, Southern Live Oak, Pond Cypress, Princeton American Elm, Cedar Elm, Claudia Wannamaker Magnolia, Dura Heat River Birch, Texas Redbud, Possumhaw, Yaupon Holly, Natchez Crape Myrtle, Prostrate Plum Yew, Holly Fern, Little Lime Panicle Hydrangea, Chapel Hill Yellow Lantana."></a><figcaption>15 plants · trees, then shrubs and groundcover · <a href="/media/plant-imagery/sheet-1.jpg" target="_blank" rel="noopener">Open at full size</a></figcaption></figure><p class="outline__label">On this sheet</p><ol class="sheet__plants"><li>Shumard Oak</li><li>Southern Live Oak</li><li>Pond Cypress</li><li>Princeton American Elm</li><li>Cedar Elm</li><li>Claudia Wannamaker Magnolia</li><li>Dura Heat River Birch</li><li>Texas Redbud</li><li>Possumhaw</li><li>Yaupon Holly</li><li>Natchez Crape Myrtle</li><li>Prostrate Plum Yew</li><li>Holly Fern</li><li>Little Lime Panicle Hydrangea</li><li>Chapel Hill Yellow Lantana</li></ol></section><section class="outline__sec" id="outline-sheet-2"><h4>Sheet 2</h4><figure class="sheet"><a class="sheet__page" href="/media/plant-imagery/sheet-2.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open sheet 2 of 3 at full size"><img src="/media/plant-imagery/sheet-2-1600.jpg" width="1600" height="1143" loading="lazy" alt="Palette sheet 2 of 3: a grid of labeled plant photos. Turk&#x27;s Cap, Purple And Bloom Sage, Wintergreen Korean Boxwood, Katrina African Iris, Leopard Plant, Japanese Fatsia, Dwarf Yaupon Holly, Nellie R. Stevens Holly, Chinese Fringe Flower, Purple Daydream Dwarf Loropetalum, Oregon Grape, Dwarf Southern Wax Myrtle, Yew Podocarpus, Upright White Rosemary, Dwarf Palmetto."></a><figcaption>15 plants · shrubs and groundcover · <a href="/media/plant-imagery/sheet-2.jpg" target="_blank" rel="noopener">Open at full size</a></figcaption></figure><p class="outline__label">On this sheet</p><ol class="sheet__plants"><li>Turk&#x27;s Cap</li><li>Purple And Bloom Sage</li><li>Wintergreen Korean Boxwood</li><li>Katrina African Iris</li><li>Leopard Plant</li><li>Japanese Fatsia</li><li>Dwarf Yaupon Holly</li><li>Nellie R. Stevens Holly</li><li>Chinese Fringe Flower</li><li>Purple Daydream Dwarf Loropetalum</li><li>Oregon Grape</li><li>Dwarf Southern Wax Myrtle</li><li>Yew Podocarpus</li><li>Upright White Rosemary</li><li>Dwarf Palmetto</li></ol></section><section class="outline__sec" id="outline-sheet-3"><h4>Sheet 3</h4><figure class="sheet"><a class="sheet__page" href="/media/plant-imagery/sheet-3.jpg" target="_blank" rel="noopener" data-cursor="Enlarge" aria-label="Open sheet 3 of 3 at full size"><img src="/media/plant-imagery/sheet-3-1600.jpg" width="1600" height="1143" loading="lazy" alt="Palette sheet 3 of 3: a grid of labeled plant photos. Catlin&#x27;s Giant Carpet Bugle, Purple-leaf Wintercreeper, Evergreen Giant Lilyturf, Creeping Jenny, Japanese Pachysandra, Bushy Skullcap."></a><figcaption>6 plants · shrubs and groundcover · <a href="/media/plant-imagery/sheet-3.jpg" target="_blank" rel="noopener">Open at full size</a></figcaption></figure><p class="outline__label">On this sheet</p><ol class="sheet__plants"><li>Catlin&#x27;s Giant Carpet Bugle</li><li>Purple-leaf Wintercreeper</li><li>Evergreen Giant Lilyturf</li><li>Creeping Jenny</li><li>Japanese Pachysandra</li><li>Bushy Skullcap</li></ol></section><section class="outline__sec" id="outline-photo-record"><h4>Photo record</h4><p class="outline__label">Saved beside the sheets, one row per plant</p><div class="table-wrap"><table class="data-table sheet__record"><thead><tr><th>Plant</th><th>Sheet</th><th>Photo source</th><th>Licence as recorded</th><th>Credit as recorded</th></tr></thead><tbody><tr><td>Shumard Oak<i>Quercus shumardii</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Quercus_shumardii" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Southern Live Oak<i>Quercus virginiana</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Quercus_virginiana" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Pond Cypress<i>Taxodium ascendens</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Taxodium_ascendens" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Princeton American Elm<i>Ulmus americana &#x27;Princeton&#x27;</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Ulmus_americana_&#x27;Princeton&#x27;" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Cedar Elm<i>Ulmus crassifolia</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Ulmus_crassifolia" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Claudia Wannamaker Magnolia<i>Magnolia grandiflora `Claudia Wannamaker`</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Magnolia_grandiflora" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Dura Heat River Birch<i>Betula nigra `BNMTF`</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Betula_nigra" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Texas Redbud<i>Cercis canadensis texensis</i></td><td>S1</td><td><a href="https://www.inaturalist.org/taxa/48500" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC</td><td>© Chuck Sexton, some rights reserved (CC BY-NC), uploaded by Chuck Sexton</td></tr><tr><td>Possumhaw<i>Ilex decidua</i></td><td>S1</td><td><a href="https://www.inaturalist.org/taxa/120006" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC</td><td>© Thomas Shahan, some rights reserved (CC BY-NC), uploaded by Thomas Shahan</td></tr><tr><td>Yaupon Holly<i>Ilex vomitoria</i></td><td>S1</td><td><a href="https://www.inaturalist.org/taxa/119955" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY</td><td>© Laura Clark, some rights reserved (CC BY), uploaded by Laura Clark</td></tr><tr><td>Natchez Crape Myrtle<i>Lagerstroemia indica x fauriei &#x27;Natchez&#x27;</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Lagerstroemia_indica" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Prostrate Plum Yew<i>Cephalotaxus harringtonia &#x27;Prostrata&#x27;</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Cephalotaxus_harringtonii" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Holly Fern<i>Cyrtomium falcatum</i></td><td>S1</td><td><a href="https://www.inaturalist.org/taxa/76595" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC-SA</td><td>© Jani Järvi, some rights reserved (CC BY-NC-SA), uploaded by Jani Järvi</td></tr><tr><td>Little Lime Panicle Hydrangea<i>Hydrangea paniculata &#x27;Jane&#x27;</i></td><td>S1</td><td><a href="https://en.wikipedia.org/wiki/Hydrangea_paniculata" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Chapel Hill Yellow Lantana<i>Lantana x &#x27;Chapel Hill Yellow&#x27;</i></td><td>S1</td><td><a href="https://www.inaturalist.org/taxa/370492" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC</td><td>© Dwight Bohlmeyer, some rights reserved (CC BY-NC), uploaded by Dwight Bohlmeyer</td></tr><tr><td>Turk&#x27;s Cap<i>Malvaviscus drummondii</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/120942" target="_blank" rel="noopener">iNaturalist</a></td><td>All rights reserved</td><td>© Lex García, all rights reserved, uploaded by Lex García</td></tr><tr><td>Purple And Bloom Sage<i>Salvia guaranitica &#x27;Purple and Bloom&#x27;</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/346173" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY</td><td>© Tomás Carranza Perales, some rights reserved (CC BY), uploaded by Tomás Carranza Perales</td></tr><tr><td>Wintergreen Korean Boxwood<i>Buxus sinica insularis &#x27;Wintergreen&#x27;</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/1582517" target="_blank" rel="noopener">iNaturalist</a></td><td>All rights reserved</td><td>© Taewoo Kim, all rights reserved, uploaded by Taewoo Kim</td></tr><tr><td>Katrina African Iris<i>Dietes x &#x27;Nola Alba&#x27;</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/1603039" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC</td><td>© Weverton Jr., some rights reserved (CC BY-NC), uploaded by Weverton Jr.</td></tr><tr><td>Leopard Plant<i>Farfugium japonicum</i></td><td>S2</td><td><a href="https://en.wikipedia.org/wiki/Farfugium_japonicum" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Japanese Fatsia<i>Fatsia japonica</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/126735" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC-SA</td><td>© Napocesco, some rights reserved (CC BY-NC-SA)</td></tr><tr><td>Dwarf Yaupon Holly<i>Ilex vomitoria &#x27;Nana&#x27;</i></td><td>S2</td><td><a href="https://en.wikipedia.org/wiki/Ilex_vomitoria" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Nellie R. Stevens Holly<i>Ilex x &#x27;Nellie R. Stevens&#x27;</i></td><td>S2</td><td><a href="https://commons.wikimedia.org/wiki/File:Ilex_x_Nellie_R_0zz.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></td><td>CC BY-SA 4.0</td><td>Photo by David J. Stang</td></tr><tr><td>Chinese Fringe Flower<i>Loropetalum chinense</i></td><td>S2</td><td><a href="https://en.wikipedia.org/wiki/Loropetalum_chinense" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Purple Daydream Dwarf Loropetalum<i>Loropetalum chinense rubrum &#x27;PIILC-III&#x27;</i></td><td>S2</td><td><a href="https://en.wikipedia.org/wiki/Loropetalum_chinense" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Oregon Grape<i>Mahonia aquifolium</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/126887" target="_blank" rel="noopener">iNaturalist</a></td><td>All rights reserved</td><td>© Riley Cameron, all rights reserved, uploaded by Riley Cameron</td></tr><tr><td>Dwarf Southern Wax Myrtle<i>Myrica pusilla</i></td><td>S2</td><td><a href="https://en.wikipedia.org/wiki/Myrica_cerifera" target="_blank" rel="noopener">Wikipedia</a></td><td>See source page</td><td>Not recorded</td></tr><tr><td>Yew Podocarpus<i>Podocarpus macrophyllus</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/135329" target="_blank" rel="noopener">iNaturalist</a></td><td>All rights reserved</td><td>© Agnes Trekker, all rights reserved, uploaded by Agnes Trekker</td></tr><tr><td>Upright White Rosemary<i>Rosmarinus officinalis &#x27;Upright White&#x27;</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/636795" target="_blank" rel="noopener">iNaturalist</a></td><td>All rights reserved</td><td>© Frank Walther, all rights reserved, uploaded by Frank Walther</td></tr><tr><td>Dwarf Palmetto<i>Sabal minor</i></td><td>S2</td><td><a href="https://www.inaturalist.org/taxa/81804" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY</td><td>© Larry D. Moore, some rights reserved (CC BY)</td></tr><tr><td>Catlin&#x27;s Giant Carpet Bugle<i>Ajuga reptans &#x27;Catlin&#x27;s Giant&#x27;</i></td><td>S3</td><td><a href="https://www.inaturalist.org/taxa/56099" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY</td><td>© Nasser Halaweh, some rights reserved (CC BY), uploaded by Nasser Halaweh</td></tr><tr><td>Purple-leaf Wintercreeper<i>Euonymus fortunei &#x27;Colorata&#x27;</i></td><td>S3</td><td><a href="https://www.inaturalist.org/taxa/130893" target="_blank" rel="noopener">iNaturalist</a></td><td>All rights reserved</td><td>© Carolyn LaMotte, all rights reserved, uploaded by Carolyn LaMotte</td></tr><tr><td>Evergreen Giant Lilyturf<i>Liriope muscari &#x27;Evergreen Giant&#x27;</i></td><td>S3</td><td><a href="https://www.inaturalist.org/taxa/223938" target="_blank" rel="noopener">iNaturalist</a></td><td>All rights reserved</td><td>© yongzhe, all rights reserved, uploaded by yongzhe</td></tr><tr><td>Creeping Jenny<i>Lysimachia nummularia</i></td><td>S3</td><td><a href="https://www.inaturalist.org/taxa/51809" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC</td><td>© miroslavamalovcova, some rights reserved (CC BY-NC)</td></tr><tr><td>Japanese Pachysandra<i>Pachysandra terminalis</i></td><td>S3</td><td><a href="https://www.inaturalist.org/taxa/142928" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-SA</td><td>© Algirdas, some rights reserved (CC BY-SA)</td></tr><tr><td>Bushy Skullcap<i>Scutellaria wrightii</i></td><td>S3</td><td><a href="https://www.inaturalist.org/taxa/53913" target="_blank" rel="noopener">iNaturalist</a></td><td>CC BY-NC</td><td>© Bob O&#x27;Kennon, some rights reserved (CC BY-NC), uploaded by Bob O&#x27;Kennon</td></tr></tbody></table></div></section></div>
+  </div>
+</article>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a planting plan.</h2>
+      <p class="band__text">On a 30-minute call we'll run it and you can watch the sheets build.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">36 / 36</span><span class="stat__label">species pictured in the filmed run, with source and attribution saved</span></div><div class="stat reveal"><span class="stat__num">15</span><span class="stat__label">species per sheet, in the office&#x27;s five-by-three template</span></div>
+  
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/site-discovery/">Site Discovery</a><span>Type an address on day one and get back a sourced project-discovery outline.</span></li><li><a href="/tools/bloom-chart/">Bloom Chart</a><span>A seasonal-interest graphic from the approved palette: color by month and a species-by-month matrix.</span></li><li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a><span>Claude Vision reads the planting sketch into a reviewed plant list, then exports the schedule in the office&#x27;s formats.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/code-exhibit/">← Code Exhibit</a><a class="pager__next" href="/tools/bloom-chart/">Bloom Chart →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

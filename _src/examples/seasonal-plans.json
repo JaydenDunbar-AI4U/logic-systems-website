@@ -1,0 +1,618 @@
+{
+  "_about": "Seasonal Color Plans results shown in full on /tools/seasonal-plans/. Values are copied from the two result files the app wrote (drawn from the sheet, and seasoned render). The project's name and number are deliberately not included here; they do still appear inside the images.",
+  "gate": {
+    "cleared": false,
+    "notes": [
+      "the four plan images print the client project's name and number in their header and footer",
+      "the plans and the illustrative render are a studio client's drawings",
+      "walkthrough steps 3 to 5 are frames from the screen recording (light theme); step 5 shows the same plan header"
+    ]
+  },
+  "generated_at": "2026-09-02 14:54",
+  "sheet": "LP101",
+  "available_sheets": [
+    "LP101",
+    "LP102",
+    "LP103"
+  ],
+  "schedule_plants": 44,
+  "plan": {
+    "scale": "1\"=10'",
+    "plan_size_ft": [
+      348.8,
+      238.9
+    ],
+    "planted_sf": 28008.2,
+    "areas": [
+      {
+        "code": "LIR GIA",
+        "name": "Evergreen Giant Lilyturf",
+        "areas": 18,
+        "called_sf": 2108.7,
+        "drawn_sf": 2448.6
+      },
+      {
+        "code": "LOR GRE",
+        "name": "Chinese Fringe Flower",
+        "areas": 7,
+        "called_sf": 1745.8999999999999,
+        "drawn_sf": 1073.0
+      },
+      {
+        "code": "EUO COL",
+        "name": "Purple-leaf Wintercreeper",
+        "areas": 7,
+        "called_sf": 872.1,
+        "drawn_sf": 1048.7
+      },
+      {
+        "code": "BUX WGN",
+        "name": "Wintergreen Korean Boxwood",
+        "areas": 6,
+        "called_sf": 709.3000000000001,
+        "drawn_sf": 924.3
+      },
+      {
+        "code": "ILE NAN",
+        "name": "Dwarf Yaupon Holly",
+        "areas": 5,
+        "called_sf": 717.0,
+        "drawn_sf": 916.3
+      },
+      {
+        "code": "LOR UNI",
+        "name": "Purple Daydream® Dwarf Loropetalum",
+        "areas": 3,
+        "called_sf": 581.0,
+        "drawn_sf": 855.2
+      },
+      {
+        "code": "MYR PUS",
+        "name": "Dwarf Southern Wax Myrtle",
+        "areas": 5,
+        "called_sf": 537.9000000000001,
+        "drawn_sf": 836.1999999999999
+      },
+      {
+        "code": "HYD J23",
+        "name": "Little Lime® Panicle Hydrangea",
+        "areas": 5,
+        "called_sf": 452.1,
+        "drawn_sf": 745.9000000000001
+      },
+      {
+        "code": "IRI CRI",
+        "name": "CG Carpet Bugle & Dwarf Crested Iris",
+        "areas": 3,
+        "called_sf": 662.5,
+        "drawn_sf": 676.8
+      },
+      {
+        "code": "SAB MIN",
+        "name": "Dwarf Palmetto",
+        "areas": 4,
+        "called_sf": 541.0,
+        "drawn_sf": 667.6999999999999
+      },
+      {
+        "code": "SAL PBL",
+        "name": "Purple and Bloom Sage",
+        "areas": 5,
+        "called_sf": 765.5,
+        "drawn_sf": 590.8
+      },
+      {
+        "code": "SCU WRI",
+        "name": "Bushy Skullcap",
+        "areas": 3,
+        "called_sf": 381.0,
+        "drawn_sf": 487.70000000000005
+      },
+      {
+        "code": "CYR FA2",
+        "name": "Holly Fern",
+        "areas": 1,
+        "called_sf": 204.4,
+        "drawn_sf": 387.9
+      },
+      {
+        "code": "CYR FAL",
+        "name": "Holly Fern",
+        "areas": 3,
+        "called_sf": 395.2,
+        "drawn_sf": 383.0
+      },
+      {
+        "code": "POD MAC",
+        "name": "Yew Podocarpus",
+        "areas": 3,
+        "called_sf": 179.3,
+        "drawn_sf": 377.1
+      },
+      {
+        "code": "ILE NEL",
+        "name": "Nellie R. Stevens Holly",
+        "areas": 1,
+        "called_sf": 779.4,
+        "drawn_sf": 286.2
+      },
+      {
+        "code": "FAR JAP",
+        "name": "Leopard Plant",
+        "areas": 3,
+        "called_sf": 116.89999999999999,
+        "drawn_sf": 283.9
+      },
+      {
+        "code": "LAN CH9",
+        "name": "Chapel Hill Yellow Lantana",
+        "areas": 2,
+        "called_sf": 136.4,
+        "drawn_sf": 192.79999999999998
+      },
+      {
+        "code": "MAL DRU",
+        "name": "Turk's Cap",
+        "areas": 1,
+        "called_sf": 86.6,
+        "drawn_sf": 190.4
+      },
+      {
+        "code": "AJU CAT",
+        "name": "Catlin's Giant Carpet Bugle",
+        "areas": 3,
+        "called_sf": 59.699999999999996,
+        "drawn_sf": 174.7
+      },
+      {
+        "code": "CEP PRO",
+        "name": "Prostrate Plum Yew",
+        "areas": 2,
+        "called_sf": 119.0,
+        "drawn_sf": 165.7
+      },
+      {
+        "code": "FAT JPN",
+        "name": "Japanese Fatsia",
+        "areas": 1,
+        "called_sf": 86.6,
+        "drawn_sf": 95.2
+      },
+      {
+        "code": "SEA SAC",
+        "name": "Seasonal Color Varies Varies Specified by owner",
+        "areas": 1,
+        "called_sf": 39.0,
+        "drawn_sf": 54.1
+      },
+      {
+        "code": "ZOY PAL",
+        "name": "Palisades Zoysia Sod N/A Final grade to be achieved and installed per specifications",
+        "areas": 1,
+        "called_sf": 694.0,
+        "drawn_sf": 22.9
+      }
+    ],
+    "canopies": {
+      "total": 25,
+      "by_code": {
+        "QUE VSP": 1,
+        "ILE DEC": 2,
+        "BET NIG": 2,
+        "ULM CRA": 6,
+        "QUE SHU": 2,
+        "LAG WHI": 3,
+        "ULM PRI": 4,
+        "TAX ASE": 1,
+        "PLN MX1": 4
+      }
+    },
+    "seasons": {
+      "spring": {
+        "day": 99,
+        "date": "Apr 9",
+        "showing": [
+          {
+            "code": "LOR GRE",
+            "name": "Chinese Fringe Flower",
+            "note": "in bloom",
+            "hex": "#bf9ea2"
+          },
+          {
+            "code": "LOR UNI",
+            "name": "Purple Daydream® Dwarf Loropetalum",
+            "note": "in bloom",
+            "hex": "#b74a8a"
+          },
+          {
+            "code": "AJU CAT",
+            "name": "Catlin's Giant Carpet Bugle",
+            "note": "in bloom",
+            "hex": "#625e9c"
+          },
+          {
+            "code": "CER TXA",
+            "name": "Texas Redbud",
+            "note": "in bloom",
+            "hex": "#b45277"
+          },
+          {
+            "code": "DIE NOL",
+            "name": "Katrina® African Iris",
+            "note": "in bloom",
+            "hex": "#7da265"
+          }
+        ]
+      },
+      "summer": {
+        "day": 194,
+        "date": "Jul 13",
+        "showing": [
+          {
+            "code": "LIR GIA",
+            "name": "Evergreen Giant Lilyturf",
+            "note": "in bloom",
+            "hex": "#9a92a5"
+          },
+          {
+            "code": "SCU WRI",
+            "name": "Bushy Skullcap",
+            "note": "in bloom",
+            "hex": "#7e74b7"
+          },
+          {
+            "code": "SAL PBL",
+            "name": "Purple and Bloom Sage",
+            "note": "in bloom",
+            "hex": "#53679a"
+          },
+          {
+            "code": "DIE NOL",
+            "name": "Katrina® African Iris",
+            "note": "in bloom",
+            "hex": "#c6d0ab"
+          },
+          {
+            "code": "MAL DRU",
+            "name": "Turk's Cap",
+            "note": "in bloom",
+            "hex": "#aa4737"
+          },
+          {
+            "code": "LAN CH9",
+            "name": "Chapel Hill Yellow Lantana",
+            "note": "in bloom",
+            "hex": "#c6b84c"
+          }
+        ]
+      },
+      "fall": {
+        "day": 311,
+        "date": "Nov 7",
+        "showing": [
+          {
+            "code": "IRI CRI",
+            "name": "CG Carpet Bugle & Dwarf Crested Iris",
+            "note": "fall color",
+            "hex": "#c8912f"
+          },
+          {
+            "code": "FAR JAP",
+            "name": "Leopard Plant",
+            "note": "in bloom",
+            "hex": "#bdb846"
+          },
+          {
+            "code": "SAL PBL",
+            "name": "Purple and Bloom Sage",
+            "note": "fall color",
+            "hex": "#659653"
+          },
+          {
+            "code": "LAN CH9",
+            "name": "Chapel Hill Yellow Lantana",
+            "note": "fall color",
+            "hex": "#659653"
+          },
+          {
+            "code": "HYD J23",
+            "name": "Little Lime® Panicle Hydrangea",
+            "note": "fall color",
+            "hex": "#c4956a"
+          },
+          {
+            "code": "MAL DRU",
+            "name": "Turk's Cap",
+            "note": "in bloom",
+            "hex": "#7f7b4a"
+          }
+        ]
+      },
+      "winter": {
+        "day": 27,
+        "date": "Jan 27",
+        "showing": [
+          {
+            "code": "ROS UPW",
+            "name": "Upright White Rosemary",
+            "note": "in bloom",
+            "hex": "#afbcbe"
+          },
+          {
+            "code": "ILE NEL",
+            "name": "Nellie R. Stevens Holly",
+            "note": "berries",
+            "hex": "#785632"
+          },
+          {
+            "code": "ILE DEC",
+            "name": "Possumhaw",
+            "note": "berries",
+            "hex": "#9b5e42"
+          },
+          {
+            "code": "ILE VO2",
+            "name": "Yaupon Holly",
+            "note": "berries",
+            "hex": "#7e6942"
+          }
+        ]
+      }
+    },
+    "calendar": {
+      "location": "Plano, TX",
+      "usda_zone": "8a",
+      "zone_source": "location_text",
+      "latitude": null,
+      "longitude": null,
+      "ecoregion": "",
+      "last_frost": "Mar 15",
+      "first_frost": "Nov 15",
+      "leaf_out": "Mar 19",
+      "fall_peak": "Nov 7",
+      "bloom_shift_days": 0,
+      "season_days": {
+        "spring": "Apr 9",
+        "summer": "Jul 13",
+        "fall": "Nov 7",
+        "winter": "Jan 27"
+      },
+      "season_doy": {
+        "spring": 99,
+        "summer": 194,
+        "fall": 311,
+        "winter": 27
+      }
+    },
+    "notes": [
+      "1 of 119 callouts had no traceable leader — placed at the callout text instead",
+      "20 trees had no canopy symbol the reader could trace — drawn at the species' mature spread on the callout",
+      "ILE NEL was called out for 779 sf but only 286 sf of it is hatched on the sheet — the rest is drawn on unhatched ground (lawn, planters) and is not coloured",
+      "ZOY PAL was called out for 694 sf but only 23 sf of it is hatched on the sheet — the rest is drawn on unhatched ground (lawn, planters) and is not coloured"
+    ]
+  },
+  "seasons": [
+    {
+      "season": "spring",
+      "date": "Apr 9",
+      "image": {
+        "page": {
+          "src": "/media/seasonal-plans/plan-spring-1600.jpg",
+          "width": 1600,
+          "height": 1260
+        },
+        "full": {
+          "src": "/media/seasonal-plans/plan-spring.jpg",
+          "width": 3708,
+          "height": 2920
+        }
+      }
+    },
+    {
+      "season": "summer",
+      "date": "Jul 13",
+      "image": {
+        "page": {
+          "src": "/media/seasonal-plans/plan-summer-1600.jpg",
+          "width": 1600,
+          "height": 1260
+        },
+        "full": {
+          "src": "/media/seasonal-plans/plan-summer.jpg",
+          "width": 3708,
+          "height": 2920
+        }
+      }
+    },
+    {
+      "season": "fall",
+      "date": "Nov 7",
+      "image": {
+        "page": {
+          "src": "/media/seasonal-plans/plan-fall-1600.jpg",
+          "width": 1600,
+          "height": 1260
+        },
+        "full": {
+          "src": "/media/seasonal-plans/plan-fall.jpg",
+          "width": 3708,
+          "height": 2920
+        }
+      }
+    },
+    {
+      "season": "winter",
+      "date": "Jan 27",
+      "image": {
+        "page": {
+          "src": "/media/seasonal-plans/plan-winter-1600.jpg",
+          "width": 1600,
+          "height": 1260
+        },
+        "full": {
+          "src": "/media/seasonal-plans/plan-winter.jpg",
+          "width": 3708,
+          "height": 2920
+        }
+      }
+    }
+  ],
+  "gif": {
+    "frames": 72,
+    "duration_ms": 90,
+    "start_day": "Mar 7",
+    "gif": "/media/seasonal-plans/plan-year.gif",
+    "gif_mb": 14.0,
+    "mp4": "/media/seasonal-plans/plan-year.mp4",
+    "poster": "/media/seasonal-plans/plan-year-poster.jpg",
+    "width": 1236,
+    "height": 973,
+    "seconds": 6.5
+  },
+  "unresolved": [],
+  "research": {
+    "bloom": {
+      "researched": 0,
+      "errors": []
+    },
+    "season": {
+      "researched": 0,
+      "errors": []
+    }
+  },
+  "render": {
+    "generated_at": "2026-08-07 15:38",
+    "source_size": [
+      4500,
+      6300
+    ],
+    "schedule_plants": 44,
+    "segments": {
+      "work_size": [
+        1571,
+        2200
+      ],
+      "green_pct": 18.05,
+      "canopy_pct": 5.49,
+      "lawn_pct": 12.56,
+      "blobs": 56,
+      "crown_radius_px": 35.0
+    },
+    "tree_mix": {
+      "evergreen_share": 0.158,
+      "trees_counted": 95,
+      "source": "project schedule"
+    },
+    "crowns": {
+      "total": 56,
+      "evergreen": 5
+    },
+    "calendar": {
+      "location": "Plano, TX",
+      "usda_zone": "8a",
+      "zone_source": "location_text",
+      "latitude": null,
+      "longitude": null,
+      "ecoregion": "",
+      "last_frost": "Mar 15",
+      "first_frost": "Nov 15",
+      "leaf_out": "Mar 19",
+      "fall_peak": "Nov 7",
+      "bloom_shift_days": 0,
+      "season_days": {
+        "spring": "Apr 9",
+        "summer": "Jul 13",
+        "fall": "Nov 7",
+        "winter": "Jan 27"
+      },
+      "season_doy": {
+        "spring": 99,
+        "summer": 194,
+        "fall": 311,
+        "winter": 27
+      }
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "date": "Apr 9",
+        "image": {
+          "page": {
+            "src": "/media/seasonal-plans/render-spring-900.jpg",
+            "width": 643,
+            "height": 900
+          },
+          "full": {
+            "src": "/media/seasonal-plans/render-spring-large.jpg",
+            "width": 2143,
+            "height": 3000
+          }
+        }
+      },
+      {
+        "season": "summer",
+        "date": "Jul 13",
+        "image": {
+          "page": {
+            "src": "/media/seasonal-plans/render-summer-900.jpg",
+            "width": 643,
+            "height": 900
+          },
+          "full": {
+            "src": "/media/seasonal-plans/render-summer-large.jpg",
+            "width": 2143,
+            "height": 3000
+          }
+        }
+      },
+      {
+        "season": "fall",
+        "date": "Nov 7",
+        "image": {
+          "page": {
+            "src": "/media/seasonal-plans/render-fall-900.jpg",
+            "width": 643,
+            "height": 900
+          },
+          "full": {
+            "src": "/media/seasonal-plans/render-fall-large.jpg",
+            "width": 2143,
+            "height": 3000
+          }
+        }
+      },
+      {
+        "season": "winter",
+        "date": "Jan 27",
+        "image": {
+          "page": {
+            "src": "/media/seasonal-plans/render-winter-900.jpg",
+            "width": 643,
+            "height": 900
+          },
+          "full": {
+            "src": "/media/seasonal-plans/render-winter-large.jpg",
+            "width": 2143,
+            "height": 3000
+          }
+        }
+      }
+    ],
+    "gif": {
+      "frames": 60,
+      "duration_ms": 90,
+      "start_day": "Mar 7",
+      "gif": "/media/seasonal-plans/render-year.gif",
+      "gif_mb": 9.1,
+      "mp4": "/media/seasonal-plans/render-year.mp4",
+      "poster": "/media/seasonal-plans/render-year-poster.jpg",
+      "width": 857,
+      "height": 1200,
+      "seconds": 5.4
+    },
+    "notes": [
+      "Only vegetation is recolored — paving, buildings, cars, linework and the aerial context are the render's own pixels.",
+      "Evergreen share and fall colors came from the project schedule."
+    ]
+  }
+}

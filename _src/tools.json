@@ -1,0 +1,505 @@
+[
+  {
+    "slug": "auto-label",
+    "name": "Auto-Label",
+    "category": "autocad",
+    "phase": "cd",
+    "command": "LABELALL · LABELREMOVE",
+    "tags": "Land F/X callouts · MLeaders · Work areas · Matchlines",
+    "short": "One command labels a finished CD planting sheet with office-style callouts that never cross.",
+    "lede": "Open the finished CD, run one command, and every plant block and hatch gets its Land F/X-style leader callout. A second command takes them back out and leaves the office's own callouts alone.",
+    "meta_description": "Auto-Label places plant callouts on a finished CD planting sheet in one AutoCAD command: Land F/X-style leaders, column-stacked labels, no crossings, scaled per work area.",
+    "summary": "<p>Auto-Label reads the plant blocks and planting hatches already in the drawing and places one callout per group: an MLeader with the count and plant code, styled to the office standard. Labels stack in tidy columns at a shared x, leaders are routed so none cross, and each work area's title scale sets the text height, so a 1\"=10' area and a 1\"=20' area on the same sheet both plot right.</p><p>Counts follow the office convention. Plants are counted. Seed and sod areas are labeled by square feet with the office's number format. Text heights, label spacing, and the plants-per-square-foot density table were measured from Garrison Jones' plotted sheets, not guessed.</p><p>Every label the tool places carries a hidden marker. <strong>Remove Labels</strong> deletes only those, so a drafter's own callouts survive. A label a drafter copies with COPY or MIRROR is recognized as theirs, not the tool's, and is never deleted.</p>",
+    "inputs": [
+      "A CD planting sheet open in AutoCAD, with plant blocks and Land F/X plant-area hatches placed",
+      "Optional L-WORK-AREA polylines with scale titles, so each area gets its own text height",
+      "Matchlines on the sheet, including inside xrefs, which the tool keeps leaders clear of"
+    ],
+    "outputs": [
+      "One native MLeader per plant group, on the office's label layer, in the office's style",
+      "A progress window during the run and a summary dialog at the end",
+      "A run log the office can keep (counts placed, skipped, removed)"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["The rules it labels by", "#method"]],
+    "limits": [
+      "Runs on CDs, not DD drawings: it needs real plant blocks and hatches to count.",
+      "A label you EXPLODE loses its marker and becomes permanently indistinguishable from an office label.",
+      "Some work-area layouts still produce a handful of acute leader angles that a drafter will want to nudge.",
+      "Large xref-heavy sheets scan under a time budget; if it runs out, you get partial results and a loud warning, never a frozen AutoCAD."
+    ],
+    "requires": [
+      "AutoCAD (Windows) with Land F/X, on each workstation",
+      "The Logic Systems plugin, installed by a one-file installer; adds the GJ Auto ribbon tab",
+      "A license seat; the plugin checks in with the license server when it runs"
+    ],
+    "film": null,
+    "film_pending": "This one runs inside AutoCAD, so the film is a desktop recording. Coming soon.",
+    "facts": [
+      {"num": "260", "label": "callouts placed by one LABELALL run on a live Garrison Jones CD sheet"},
+      {"num": "0", "label": "crossed leaders in that run; crossings are a hard constraint in the router, not a cleanup pass"},
+      {"num": "181", "label": "tool labels removed by one LABELREMOVE run on another live sheet, with zero office labels touched"}
+    ],
+    "facts_note": "From the tool's own run logs. Ask and we'll walk you through the drawing.",
+    "related": ["dd-to-cd", "sun-shade", "set-hyperlinks"]
+  },
+  {
+    "slug": "dd-to-cd",
+    "name": "DD to CD Plant Placer",
+    "category": "autocad",
+    "phase": "cd",
+    "command": "DDTOCD",
+    "tags": "Vision AI · Land F/X plant areas · Your .lfx palette",
+    "short": "Reads the colored planting sketch and re-hatches every bed in the open DD drawing. A first draft you correct.",
+    "lede": "The designer's colored sketch goes in. The open DD drawing comes out hatched bed by bed with the matching Land F/X plant areas, split along the masses the sketch actually draws. Lawn and trees are never touched.",
+    "meta_description": "DD to CD Plant Placer reads a colored planting sketch and re-hatches each bed in the open AutoCAD DD drawing with the right Land F/X plant area, as a first draft for the drafter to correct.",
+    "summary": "<p>The Placer registers the sketch image to the DD drawing's bed outlines, traces each painted mass in the sketch, resolves its label against the project's own Land F/X palette, and draws a native plant-area hatch for every bed, or part of a bed, that the paint covers. Where a bed holds two colors, the split follows the curve the designer drew, not a straight cut.</p><p>Paint that has no bed border underneath it (tree wells, courtyard planters, walkway bridges) becomes its own curve-fitted hatch. Lawn stays as the DD shows it. Trees are left alone.</p><p>This is the tool we are most careful about describing. The geometry is reliable. The plant assigned to each bed is a strong first guess that a drafter reviews, because sketches are informal and offices change species between DD and CD. We call the output a first draft you correct, and we price and demo it that way.</p>",
+    "inputs": [
+      "The DD planting drawing open in AutoCAD, with bed outlines drawn",
+      "The designer's colored planting sketch as a JPG or PDF",
+      "The project's Land F/X palette (.lfx) so plant codes resolve to real plant areas"
+    ],
+    "outputs": [
+      "One Land F/X plant-area hatch per bed or bed part, with the project's hatch patterns",
+      "A summary dialog: beds found, hatches drawn, unresolved codes, lawn left as-is",
+      "An offline preview mode that renders the exact polylines before anything touches the drawing"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["What it does to the drawing", "#method"], ["A logged run", "#example"]],
+    "limits": [
+      "Plant-per-bed accuracy against a finished CD is capped by how much the office changes between sketch and CD; a drafter still confirms every assignment.",
+      "Very pale washes in the sketch are a documented tracer limit; the tool will skip them rather than guess.",
+      "A sketch label the palette doesn't contain is placed as unresolved and listed in the summary, never silently mapped to a lookalike.",
+      "Needs the project .lfx. Without it the run stops rather than using a generic palette."
+    ],
+    "requires": [
+      "AutoCAD (Windows) with Land F/X, on each workstation",
+      "The Logic Systems plugin (GJ Auto ribbon tab) and a license seat",
+      "An internet connection: the sketch is read by Claude's vision model for that run"
+    ],
+    "film": null,
+    "film_pending": "This one runs inside AutoCAD, so the film is a desktop recording. Coming soon.",
+    "facts": [
+      {"num": "221", "label": "plant-area hatches drawn from one sketch across 105 beds in a single logged run"},
+      {"num": "1.0", "label": "intersection-over-union between the sketch's painted masses and the drawn hatches in sketch mode: the shapes are exact"},
+      {"num": "60", "label": "hatches in that run flagged unresolved because the sketch said SECTION, a label the palette had no plant for"}
+    ],
+    "facts_note": "From the tool's dd_to_cd_report. The unresolved count is on this page on purpose.",
+    "related": ["auto-label", "sketch-to-schedule", "seasonal-plans"]
+  },
+  {
+    "slug": "site-discovery",
+    "name": "Site Discovery",
+    "category": "browser",
+    "phase": "pre-design",
+    "command": "",
+    "tags": "Ecoregion · USDA zone · NRCS soils · Neighborhood · PD status",
+    "short": "Type an address on day one and get back a sourced project-discovery outline.",
+    "lede": "The kickoff research most studios do by hand on day one, from nothing but a property address, with a source link on every finding and an explicit list of what it could not confirm.",
+    "meta_description": "Site Discovery turns a property address into a sourced project-discovery outline: EPA ecoregion, USDA zone, NRCS soil units, neighborhood character, and Planned Development status.",
+    "summary": "<p>Site Discovery runs two research passes at once over the public web: one for the physical site (geocode, EPA Omernik ecoregion, USDA hardiness and AHS heat zone, NRCS Web Soil Survey map units and their planting implications) and one for the place (neighborhood, character, and whether the parcel sits inside a Planned Development, with the PD's landscape-relevant requirements when it does).</p><p>The outline is saved as a PDF, a Markdown file that drops into a report or Notion, and a JSON file. Every finding keeps its source. Every gap is listed as a gap. When a city's zoning is only reachable through an interactive map, the tool says so and gives you the map link and the planning department's contact, rather than inventing an ordinance number.</p>",
+    "inputs": [
+      "A property address, plus optional city, county, project type, and notes",
+      "Nothing to upload"
+    ],
+    "outputs": [
+      "A project-discovery outline as PDF, Markdown, and JSON",
+      "Six sections: ecoregion, climate zone, soils, neighborhood, character, PD status and requirements",
+      "A sources list, a data-gaps list, and a verification note"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["Where it looks", "#method"], ["A full outline", "#example"]],
+    "limits": [
+      "It is web research. If a fact is not on the public web, it is listed as a gap, not filled in.",
+      "A run takes several minutes; the film on this page cuts a four-minute wait.",
+      "PD ordinance numbers in interactive-map-only cities come back as unconfirmed with next steps, by design."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "An internet connection; research runs on Claude with web search"
+    ],
+    "film": {
+      "file": "site-discovery.mp4",
+      "length": "38 s",
+      "caption": "A Plano address becomes a sourced outline with 27 sources and 12 named data gaps.",
+      "facts": [
+        "Real run on 7501 Windrose Ave, Plano, TX",
+        "Result: Texas Blackland Prairies, USDA 8b, 2 NRCS soil units, inside the Legacy West PD with 4 requirements pulled",
+        "Run took 4 minutes 7 seconds; the wait is cut once, nothing is sped up"
+      ]
+    },
+    "facts": [
+      {"num": "27", "label": "sources cited in the filmed run"},
+      {"num": "12", "label": "data gaps the same run named instead of guessing"},
+      {"num": "6", "label": "sections, every time: ecoregion, zone, soils, neighborhood, character, PD"}
+    ],
+    "facts_note": "",
+    "related": ["code-exhibit", "plant-imagery", "bloom-chart"]
+  },
+  {
+    "slug": "sun-shade",
+    "name": "Sun & Shade Check",
+    "category": "browser",
+    "phase": "review",
+    "command": "",
+    "tags": "Shadow simulation · Thrive check · Hydrozones · Finished CD set",
+    "short": "Upload the finished planting plan and get a per-plant report of what will thrive and what will sulk.",
+    "lede": "A year of building shadows across the site, checked against every plant callout on the finished sheets. You find out what will thrive and what will sulk before install day, not two summers after.",
+    "meta_description": "Sun & Shade Check simulates a year of building shadows across the site, reads every plant callout on the finished CD set, and flags plants placed in the wrong light or beside opposing water needs.",
+    "summary": "<p>The tool starts from a shade study of the site: building masses with heights, run through a solar-position model hourly from 10:00 to 18:00 for all 365 days, following the architect's shadow-study convention. That gives a sun-hours map at two-foot resolution.</p><p>Then it reads the finished CD set. Every callout on every engineer-scale sheet is pulled from the vector text, traced along its leader to the plant it points at, and registered onto the shade map automatically. Each plant's measured light is checked against the species' light needs from the plant library, and low-water plants drawn within a set distance of high-water plants are flagged as hydrozone conflicts. That is a check on the planting; it does not read the irrigation plan.</p><p>The report is a numbered map plus a table per problem, so a drafter can go straight to callout 37 on LP102. Plants with no horticultural data say \"no data\" rather than passing quietly.</p>",
+    "inputs": [
+      "The finished planting plan set as a vector PDF",
+      "A site sketch with each building filled in as a solid color, plus its scale, location, north, and a height per color",
+      "The plant library's light and water data, which the office can review and correct in the app"
+    ],
+    "outputs": [
+      "A run summary: callouts checked, skipped and why, light pass/fail counts, water conflicts",
+      "A numbered problem map and table for wrong-light plants",
+      "A numbered hydrozone map and species-pair table for opposing water needs"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["What a flag means", "#method"], ["A full report", "#example"]],
+    "share_image": "/media/sun-shade/share.jpg",
+    "limits": [
+      "Sheets at detail scales (a terrace at 1/8\"=1') cannot land in the ground-level frame and are reported as unchecked, with the reason.",
+      "The shade study is built once per site from building masses; trees' future canopy growth is not yet in the shipped check.",
+      "Plants missing light or water data in the library show as \"no data\" until someone fills them in."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "A site sketch with the buildings filled in as solid color masses; the shade study is computed from it in the app"
+    ],
+    "film": {
+      "file": "sun-shade.mp4",
+      "length": "58 s",
+      "caption": "254 of 262 callouts on a three-sheet plan checked against a year of shadows, 68 flagged.",
+      "facts": [
+        "Real run on a seven-sheet Garrison Jones CD set (LP101 to LP103 checked, LP104 skipped as a detail-scale sheet)",
+        "Light: 169 ok, 68 wrong light (62 too shady), 17 no data. Water: 53 callouts in low-beside-high adjacency",
+        "Run took 20 seconds; the shade grid for the site was already computed. Shown uncut"
+      ]
+    },
+    "facts": [
+      {"num": "254", "label": "callouts checked in one run on a three-sheet plan; 8 more reported as unchecked with the reason"},
+      {"num": "3,285", "label": "shadow samples per year behind the sun map: 9 hours a day, 365 days"},
+      {"num": "2 ft", "label": "shade grid resolution across the whole site"}
+    ],
+    "facts_note": "",
+    "related": ["auto-label", "seasonal-plans", "bloom-chart"]
+  },
+  {
+    "slug": "code-exhibit",
+    "name": "Code Exhibit",
+    "category": "browser",
+    "phase": "concept",
+    "command": "",
+    "tags": "Landscape code · Citations · Annotated site plan",
+    "short": "Address and a site plan in, a cited landscape code requirements exhibit out.",
+    "lede": "A landscape code requirements exhibit for the entitlement conversation: eight requirement categories with code-section citations and source links, and numbered callouts anchored on your site plan.",
+    "meta_description": "Code Exhibit researches a city's landscape code for an address and composes a requirements exhibit with citations, source links, and numbered callouts on the site plan graphic.",
+    "summary": "<p>Code Exhibit reads the site plan graphic with a vision model (streets, features, parking) while a second pass researches the municipal landscape code across eight categories: sidewalks, street buffers and trees, site trees, site landscape area, parking lot landscape, screening, tree mitigation, and thoroughfare classification.</p><p>The two are composed into one exhibit: an outline per category with the code section and a link to the source, the arithmetic applied to your site's numbers where the code gives a formula, assumptions stated, and eight to fourteen numbered callouts placed on the plan. Deliverables are a PNG of the annotated plan, a printable HTML exhibit, and JSON.</p>",
+    "inputs": [
+      "A property address, plus optional project type, zoning, acreage, and parking count",
+      "A site plan graphic (PNG, JPG, or PDF page)"
+    ],
+    "outputs": [
+      "An annotated site plan PNG with a legend and numbered callouts",
+      "A printable HTML exhibit with the requirements outline, citations, and source links",
+      "JSON for anything downstream"
+    ],
+    "how": [
+      "Open Code Exhibit on the project, confirm the address, and upload the site plan graphic.",
+      "Add what you know (zoning, acreage, spaces) so the arithmetic uses real numbers.",
+      "Click Run and wait; this is the slowest research in the kit.",
+      "Review the outline against the code yourself before it goes to a client or a city."
+    ],
+    "limits": [
+      "Currently unreliable. The research step is timing out on recent runs and is being reworked; the film and timing numbers are withheld until it is fixed.",
+      "Code research is web research: a city whose code is only in a PDF scan or behind a portal comes back thin, with the gap stated.",
+      "An exhibit is a research aid for a licensed professional, not a compliance determination."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "An internet connection; research runs on Claude with web search"
+    ],
+    "film": null,
+    "film_pending": "Withheld while the research step is reworked. We don't film tools that aren't passing their own runs.",
+    "facts": [
+      {"num": "8", "label": "requirement categories researched for every address"},
+      {"num": "8–14", "label": "numbered callouts anchored on the plan per exhibit"}
+    ],
+    "facts_note": "No run-count claims for this tool until it is back to passing reliably.",
+    "related": ["site-discovery", "sketch-to-schedule"]
+  },
+  {
+    "slug": "sketch-to-schedule",
+    "name": "Sketch to Schedule",
+    "category": "browser",
+    "phase": "dd",
+    "command": "",
+    "tags": "Claude Vision · Plant library match · Land F/X entry · Excel · AutoLISP",
+    "short": "Claude Vision reads the planting sketch into a reviewed plant list, then exports the schedule in the office's formats.",
+    "lede": "The sketch becomes a plant list you review and approve, then a Land F/X entry sheet, a CSV, an Excel schedule, and an AutoLISP table ready to drop on the sheet.",
+    "meta_description": "Sketch to Schedule extracts a plant list from a planting sketch with Claude Vision, matches it against the office plant library for review, and exports Land F/X, CSV, Excel, and AutoLISP schedule files.",
+    "summary": "<p>Upload the planting sketch and an optional palette image sheet. The vision pass lists the plant labels and quantities it can read, then each one is fuzzy-matched against the master plant library by botanical name, common name, and code. Hits are marked as library matches; misses get a generated code and are flagged for you.</p><p>The list lands on a review page, and the exports are built from the list a person approved. The app also has an Auto-Pilot switch that approves the list for you; leave it off until you trust the read on your own sketches. From the approved list the app writes the Land F/X plant CSV and manual-entry sheet (Land F/X has no import API on cloud installs, so the entry sheet is the honest path), an Excel schedule in the office's layout with trees showing spread and shrubs showing spacing, and an AutoLISP schedule table a drafter loads onto the sheet.</p>",
+    "inputs": [
+      "The planting sketch as a JPG or PDF, any resolution",
+      "Optional: the palette image sheet, which improves label matching"
+    ],
+    "outputs": [
+      "A reviewed and approved plant list, with library matches and generated codes marked",
+      "Land F/X plant CSV and manual-entry sheet",
+      "An Excel plant schedule and an AutoLISP schedule table for AutoCAD"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["What it writes", "#method"], ["Why no example", "#example"]],
+    "limits": [
+      "A sketch with hand lettering the model cannot read can come back with gaps for you to fill.",
+      "Land F/X cloud installs cannot be written directly, so the Land F/X step produces entry files rather than a silent database write.",
+      "On a large hand-lettered sketch the read can list plants that are not on the drawing. That happened on the studio's own sketch and it is the open defect on this tool. The review page is where it is caught.",
+      "A reply cut short by the model can come back as an empty list. Running the read again is the fix today."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "An internet connection for the vision read"
+    ],
+    "film_pending": "Withheld. In the recorded run the plant list did not match the lettering on the sketch, and we don't show a tool that isn't passing its own run.",
+    "facts": [
+      {"num": "75%", "label": "confidence under which a row is marked for your review"},
+      {"num": "5", "label": "kinds of file written from one approved list: plant list, Land F/X CSV, entry sheet, Excel, AutoLISP table"}
+    ],
+    "facts_note": "",
+    "related": ["dd-to-cd", "plant-imagery", "bloom-chart"]
+  },
+  {
+    "slug": "plant-imagery",
+    "name": "Plant Palette Imagery",
+    "category": "browser",
+    "phase": "concept",
+    "command": "",
+    "tags": "Preliminary palette sheets · Office template · Attributed photos · Swap loop",
+    "short": "Turns the plant list into the office's preliminary plant palette sheets, one labeled photo per species.",
+    "lede": "An easy way to show the developer and the site owner the color and character of the plants on the plan. One labeled photo per plant, on the office's own palette page, built straight from the plant list.",
+    "meta_description": "Plant Palette Imagery builds the office's preliminary plant palette sheets from a project plant list: one attributed photo per species on the studio's template, with a swap loop for any photo.",
+    "summary": "<p>The sheet layout was measured from a real Garrison Jones palette page, down to the template's own typeface. Species flow in office order; sod and mixes are never pictured. Each photo is center-cropped to an identical box with the Title Case common name beneath it, and the footer carries the firm mark, project, sheet title, client, and date.</p><p>Photos come from the office's own image library first, then from the app's cache, then from Wikipedia, Wikimedia Commons, and iNaturalist with the source and attribution saved in a JSON sidecar. Relevance gates keep unrelated images out; a species with no acceptable photo renders an IMAGE NEEDED tile instead of a wrong picture. Paste a URL or choose a file on any row to swap it, and the swap goes into the office library for next time.</p>",
+    "inputs": [
+      "The project's plant list, from the approved sketch extraction or a planting plan PDF's schedule",
+      "Optional: client name and location for the footer"
+    ],
+    "outputs": [
+      "One JPG per palette sheet, 15 species each, in the office template",
+      "A JSON sidecar with every image's source and attribution",
+      "A review table to swap any photo"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["Where it looks", "#method"], ["A full set", "#example"]],
+    "limits": [
+      "Web photos are only as good as what Wikimedia and iNaturalist hold for a cultivar; the swap loop exists because some will need a better shot.",
+      "Photos found on the web carry their own licences. The tool records each one; where a sheet may be used is the studio's call, and any photo can be swapped for your own.",
+      "The template is Garrison Jones'. Yours would be measured from your own palette page during onboarding."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "An internet connection the first time a species' photo is fetched"
+    ],
+    "film": {
+      "file": "plant-imagery.mp4",
+      "length": "35 s",
+      "caption": "36 species on three palette sheets, every photo attributed.",
+      "facts": [
+        "Real run on the 44-line schedule of a Garrison Jones planting plan; 7 sod and mix lines skipped on purpose",
+        "36 of 36 species pictured, 0 missing",
+        "Ran in under a second because every photo was already in the office library cache. Shown uncut"
+      ]
+    },
+    "facts": [
+      {"num": "36 / 36", "label": "species pictured in the filmed run, with source and attribution saved"},
+      {"num": "15", "label": "species per sheet, in the office's five-by-three template"}
+    ],
+    "facts_note": "",
+    "related": ["bloom-chart", "sketch-to-schedule", "site-discovery"]
+  },
+  {
+    "slug": "bloom-chart",
+    "name": "Bloom Chart",
+    "category": "browser",
+    "phase": "concept",
+    "command": "",
+    "tags": "Seasonal interest · Garden color by month · Species matrix",
+    "short": "A seasonal-interest graphic from the approved palette: color by month and a species-by-month matrix.",
+    "lede": "One composite sheet that answers the client's question: what does this garden look like in March, and in October? Built from the approved palette, with missing data shown as missing.",
+    "meta_description": "Bloom Chart turns an approved plant palette into a seasonal-interest graphic: a garden-color-by-month strip weighted by quantity and a species-by-month matrix of bloom windows and evergreen tones.",
+    "summary": "<p>The top of the sheet is a twelve-column spectrum strip. Each month stacks the flower colors actually showing that month, with segment height weighted by the square root of the plant quantity so massing reads without a 300-count groundcover erasing the trees, over a base band of the evergreen tones.</p><p>Below it, a rows-by-months matrix in schedule-group order: bloom windows as bars in the flower color with soft fade ends, evergreens as year-round light, medium, or dark green bands, flowering evergreens as both, deciduous plants with a pale in-leaf band. A plant with no researched data gets a dashed \"needs bloom data\" pill. A blank row always means missing data, never \"no interest\".</p><p>Bloom data is researched once per species and then reviewed in a table where the office can correct the window, the color, and the habit and mark it validated.</p>",
+    "inputs": [
+      "The project's approved plant list or a planting plan PDF schedule",
+      "Bloom data per species: researched by the app, then corrected and validated by the office"
+    ],
+    "outputs": [
+      "The composite chart as SVG, PNG, and a printable self-contained HTML",
+      "A review table of every species' bloom window, color, habit, and validation status",
+      "JSON"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["Where the dates come from", "#method"], ["A full chart", "#example"]],
+    "share_image": "/media/bloom-chart/share.jpg",
+    "limits": [
+      "Research is a starting point. Bloom timing varies by cultivar and region; the validation column exists so a horticulturist's correction wins.",
+      "Mixes are skipped: there is no honest single bloom window for a seed mix."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "An internet connection the first time a species is researched"
+    ],
+    "film": {
+      "file": "bloom-chart.mp4",
+      "length": "27 s",
+      "caption": "37 plants from a 44-line schedule as a seasonal-interest graphic.",
+      "facts": [
+        "Real run on a Garrison Jones planting plan's schedule: 6 canopy trees, 5 ornamental trees, 20 shrubs, 6 groundcovers; 7 mix and sod lines skipped",
+        "37 of 37 with data, 1 flagged for review",
+        "Under a second, because bloom data had been researched earlier. Shown uncut"
+      ]
+    },
+    "facts": [
+      {"num": "37 / 37", "label": "species charted with data in the filmed run"},
+      {"num": "12", "label": "months in the color strip, each weighted by what is actually in bloom"}
+    ],
+    "facts_note": "",
+    "related": ["seasonal-plans", "plant-imagery", "sun-shade"]
+  },
+  {
+    "slug": "seasonal-plans",
+    "name": "Seasonal Color Plans",
+    "category": "browser",
+    "phase": "concept",
+    "command": "",
+    "tags": "Four seasons · Animated year · From the planting sheet",
+    "short": "Four illustrative color plans and a year-long GIF, painted from what each species looks like on that day.",
+    "lede": "Spring, summer, fall, and winter plans drawn from the finished planting sheet, each bed painted with what that species looks like on that date, plus a 72-frame GIF that walks the whole growing year.",
+    "meta_description": "Seasonal Color Plans turns a finished planting plan PDF into four illustrative season plans and an animated year GIF, with each bed painted from the species' bloom, foliage, and dormancy data.",
+    "summary": "<p>The tool reads the planting sheet's geometry and callouts, resolves each planting area to its species, and renders the plan four times on the dates that best show each season. A bed's color on a given day comes from the species' data: bloom color ramping in and out over its window, evergreen tone, fall color, straw grasses, bare winter mulch, winter berries. Tree canopies are drawn as lobed crowns that turn and drop.</p><p>Then it renders 72 frames through the year and assembles the GIF, so the client package can show the garden moving from March to March in six and a half seconds.</p>",
+    "inputs": [
+      "The finished planting plan PDF and the sheet to draw (LP101, LP102, ...)",
+      "Or the office's finished illustrative render as a JPG or PNG, recolored instead of redrawn",
+      "The species' bloom and season data, shared with the Bloom Chart and reviewed the same way"
+    ],
+    "outputs": [
+      "Four JPG plans: spring, summer, fall, winter",
+      "An animated GIF of the full year, 72 frames",
+      "A planting-areas table and a what-the-drawing-gave-us table, so you know what was drawn and what was inferred"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["Where the color comes from", "#method"], ["A full run", "#example"], ["Season a render", "#render"]],
+    "share_image": "/media/seasonal-plans/share.jpg",
+    "limits": [
+      "A callout reading \"(3) ULM CRA\" with only one traceable canopy symbol draws one canopy; the other two are listed as synthesized at the callout tip. The notes table tells you how many.",
+      "Tree canopy size is capped at install-plus-a-few-years, not mature spread, so live oaks don't swallow the sheet.",
+      "The office's scalloped tree symbol is still detected imperfectly; it is the open improvement on this tool."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "An internet connection the first time a species' season data is researched"
+    ],
+    "film": {
+      "file": "seasonal-plans.mp4",
+      "length": "62 s",
+      "caption": "93 planting areas on one sheet become four season plans and a 72-frame year.",
+      "facts": [
+        "Real run on sheet LP101 of a Garrison Jones planting plan: 93 planting areas, 25 trees, 28,008 sf of planting",
+        "Season stills on Apr 9, Jul 13, Nov 7, Jan 27; GIF from Mar 7 around the year",
+        "Run took 18 seconds with no AI calls, since season data was already researched. Shown uncut"
+      ]
+    },
+    "facts": [
+      {"num": "93", "label": "planting areas painted per season on the filmed sheet"},
+      {"num": "72", "label": "frames in the year GIF"},
+      {"num": "28,008", "label": "square feet of planting resolved to species on that sheet"}
+    ],
+    "facts_note": "",
+    "related": ["bloom-chart", "sun-shade", "dd-to-cd"]
+  },
+  {
+    "slug": "set-hyperlinks",
+    "name": "Set Hyperlinks",
+    "category": "browser",
+    "phase": "review",
+    "command": "",
+    "tags": "Final CD set · Detail zoom · Page labels · Bookmarks",
+    "short": "Upload the final vector CD set and get it back with every cross-reference clickable.",
+    "lede": "The manual Bluebeam hyperlink pass, gone. Every detail reference, matchline, and sheet callout in the final set becomes a link, and detail links open zoomed to the detail.",
+    "meta_description": "Set Hyperlinks makes every detail reference, matchline, and sheet callout in a final vector CD set clickable, with detail links zoomed to the detail, sheet numbers as page labels, and a bookmark per sheet.",
+    "summary": "<p>The tool reads the vector text of every sheet, indexes sheet numbers and titles from the title blocks, and finds the references: detail callouts like REF. 3/LP501 (compound ones like 4 &amp; 5/LP501 get one link per detail), matchline notes like MATCHLINE LX103, and plain SHEET LP501 references. Each becomes a PDF link. Detail links use a fit-to-rectangle destination, so they open on the target sheet zoomed to that detail, the way a Bluebeam snapshot view would.</p><p>Two bonuses that reviewers notice: the PDF's page labels become the sheet numbers, so the thumbnail strip reads LP101 instead of 1, and every sheet gets a bookmark with its title. A report lists every link and anything it could not resolve.</p>",
+    "inputs": [
+      "The final CD set as a vector PDF (not a scan)"
+    ],
+    "outputs": [
+      "The linked set as a new PDF, original untouched",
+      "A hyperlink report: sheets and titles, every link, unresolved references"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["How it reads a set", "#method"], ["A full report", "#example"]],
+    "limits": [
+      "Needs vector text. A rasterized or scanned set has nothing to read.",
+      "Reference styles are matched by pattern; an office with an unusual callout convention gets a quick pattern added during onboarding."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "No internet needed for a run"
+    ],
+    "film": {
+      "file": "set-hyperlinks.mp4",
+      "length": "25 s",
+      "caption": "A seven-sheet set: 18 cross-references linked, 7 zoomed to their detail, none unresolved.",
+      "facts": [
+        "Real run on a Garrison Jones seven-sheet planting set (LP101 to LP601)",
+        "18 links: 7 detail references with zoom, 11 matchlines; 0 unresolved",
+        "Run took 2 seconds. Shown uncut"
+      ]
+    },
+    "facts": [
+      {"num": "18", "label": "cross-references linked in the filmed seven-sheet set"},
+      {"num": "0", "label": "unresolved references in that run"},
+      {"num": "2 s", "label": "run time for the set"}
+    ],
+    "facts_note": "",
+    "related": ["auto-label", "sun-shade"]
+  },
+  {
+    "slug": "crm",
+    "name": "Relationship CRM",
+    "category": "browser",
+    "phase": "office",
+    "command": "",
+    "tags": "Firm network · Cited dossiers · Notion two-way sync · Outlook import",
+    "short": "The firm's people network, researched from the public web into cited dossiers, synced with Notion.",
+    "lede": "Clients, developers, civil engineers, architects, municipal staff. Add a name and the tool researches them from the public web into a cited dossier, maps who works with whom, and keeps a Notion database in step.",
+    "meta_description": "Relationship CRM keeps a landscape architecture firm's people network: public-web research into cited dossiers, relationship edges, approve-or-reject growth suggestions, two-way Notion sync, and Outlook import.",
+    "summary": "<p>Most studios keep their network in someone's head and an Outlook folder. The CRM gives it a home. Add a person, and the research pass reads public sources into a dossier with citations, adds their employer and the people they are linked to, and proposes new people worth adding, which sit in a queue for a human to approve or reject. Nothing enters the network without that click.</p><p>Research never opens LinkedIn; profile URLs come from search listings only. Identity dedupe handles credential suffixes and company name variants, so a person imported twice merges rather than doubles. The Outlook importer reads an exported mailbox into people and organizations with the same dedupe ladder, and the Notion sync is two-way and fill-blanks-only in both directions, so a human's edits in either system are never overwritten.</p>",
+    "inputs": [
+      "A name and whatever you know (firm, role), or an Outlook mailbox export",
+      "Optional: a Notion database to keep in sync"
+    ],
+    "outputs": [
+      "A dossier per person with citations, affiliations, and relationship edges",
+      "A suggestions queue of new people to approve or reject",
+      "A synced Notion database, created for you if you don't have one"
+    ],
+    "how": [],
+    "jump": [["How it works", "#how-it-works"], ["How it handles people's information", "#method"]],
+    "limits": [
+      "Research is limited to the public web and is cited; it will not scrape LinkedIn or any logged-in source.",
+      "This tool handles real people's information. We don't film it, and we'll talk through its data handling before you turn it on."
+    ],
+    "requires": [
+      "The Logic Systems desktop app on Windows and a license seat",
+      "An internet connection; a Notion integration token if you want the sync"
+    ],
+    "film": null,
+    "film_pending": "Not filmed. The CRM holds real people's data, and a demo would show it.",
+    "facts": [
+      {"num": "688", "label": "people matched and 1 created when the same 80 MB Outlook export was imported a second time: the dedupe holds"}
+    ],
+    "facts_note": "",
+    "related": ["site-discovery"]
+  }
+]

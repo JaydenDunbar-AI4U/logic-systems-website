@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ | Logic Systems</title>
+<meta name="description" content="Answers about Logic Systems tools: AutoCAD and Land F/X requirements, what runs where, offline use, data handling, cancellation, and what the tools can&#x27;t do.">
+
+<link rel="canonical" href="https://logicsystems.tech/faq/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="FAQ | Logic Systems">
+<meta property="og:description" content="Answers about Logic Systems tools: AutoCAD and Land F/X requirements, what runs where, offline use, data handling, cancellation, and what the tools can&#x27;t do.">
+<meta property="og:url" content="https://logicsystems.tech/faq/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FAQ | Logic Systems">
+<meta name="twitter:description" content="Answers about Logic Systems tools: AutoCAD and Land F/X requirements, what runs where, offline use, data handling, cancellation, and what the tools can&#x27;t do.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+
+</head>
+<body class="page">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" class="active" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> FAQ</p>
+  <h1 class="page-head__title reveal">Asked before.</h1>
+  <p class="page-head__lede reveal">The questions studios ask on a first call, answered the same way we'd answer them in the room.</p>
+</section>
+
+<section class="faq">
+  <h2 class="h-section reveal">Fit</h2>
+  <details class="faq__item reveal"><summary>What do we need to run the tools?</summary><p>Windows workstations. The two AutoCAD tools need AutoCAD with Land F/X installed. The other nine run in a small desktop app we install on each workstation. All of it needs an internet connection; see <a href="/security/">Security &amp; data</a> for why.</p></details>
+  <details class="faq__item reveal"><summary>Which AutoCAD versions?</summary><p>The plugin is built for current AutoCAD releases on Windows. Tell us your version on the call and we'll confirm before anything is signed.</p></details>
+  <details class="faq__item reveal"><summary>We don't use Land F/X. Can we still use Auto-Label and the Placer?</summary><p>Not today. Both read Land F/X plant blocks, plant areas, and palettes, and write Land F/X-style callouts. The browser tools don't depend on Land F/X.</p></details>
+  <details class="faq__item reveal"><summary>Is there a Mac or cloud version?</summary><p>No. The tools run on Windows, inside AutoCAD or in a local app. There's no browser-hosted version and no Mac build.</p></details>
+  <details class="faq__item reveal"><summary>Does the app open AutoCAD for us?</summary><p>No, and that's deliberate. You open the drawing, you run the command from the ribbon. The app never launches or drives AutoCAD on its own.</p></details>
+
+  <h2 class="h-section reveal">Output</h2>
+  <details class="faq__item reveal"><summary>Can we issue what the tools produce?</summary><p>Only after your licensed professional reviews it, the same as anything a drafter produces. Outputs are drafts. The agreement says this in plain language and your review is the step we design for, not around.</p></details>
+  <details class="faq__item reveal"><summary>Will the labels look like ours?</summary><p>That's the point of calibration. Text heights, label spacing, count format, and layer names are measured from your plotted sheets during onboarding. If something still looks off, you tell us and we tune it.</p></details>
+  <details class="faq__item reveal"><summary>What if the Placer assigns the wrong plant to a bed?</summary><p>You correct it, which is why we call it a first draft. The geometry is reliable; the plant assignment is a strong first guess that a drafter confirms. Unresolved labels are listed in the summary, never silently mapped to something similar.</p></details>
+  <details class="faq__item reveal"><summary>What happens when a tool can't find something?</summary><p>It tells you. Site Discovery lists data gaps. The Sun &amp; Shade check reports unchecked sheets with the reason. Plant Palette Imagery renders an IMAGE NEEDED tile. Every tool page has a "where it stops" section.</p></details>
+
+  <h2 class="h-section reveal">Data</h2>
+  <details class="faq__item reveal"><summary>Do our drawings get uploaded?</summary><p>No. DWGs never leave the workstation. Some tools send a specific input, like a sketch image or an address, to an AI model for that job. The full table is on the <a href="/security/">Security &amp; data</a> page.</p></details>
+  <details class="faq__item reveal"><summary>Does the AI train on our data?</summary><p>No. The tools use Anthropic's commercial API under terms that don't allow training on your inputs. The agreement commits us to that in writing.</p></details>
+  <details class="faq__item reveal"><summary>Who owns the outputs?</summary><p>You do. Drawings in, drawings out, both yours. Written into the agreement.</p></details>
+  <details class="faq__item reveal"><summary>Why does it need to be online?</summary><p>Licenses check in with our license server per seat, and the AI calls go through that server so no API credentials sit on your computers. No connection, no run. There's no offline mode.</p></details>
+
+  <h2 class="h-section reveal">Buying</h2>
+  <details class="faq__item reveal"><summary>How is it priced?</summary><p>Per tool, per month, for a number of workstations, on an order form under one signed agreement. The full model is on the <a href="/pricing/">pricing page</a>.</p></details>
+  <details class="faq__item reveal"><summary>Is there a trial?</summary><p>Not a self-serve one. What we do instead: bring a real sheet to a call and watch the tool run on it. If it's close, onboarding starts with your drawings and the first month is prorated.</p></details>
+  <details class="faq__item reveal"><summary>How do we cancel?</summary><p>Thirty days' written notice, any time, any tool. Subscriptions are month to month.</p></details>
+  <details class="faq__item reveal"><summary>Who do we talk to when something breaks?</summary><p>Jayden, who built it. Email support with one-business-day response, and scheduled remote sessions when it needs a screen.</p></details>
+  <details class="faq__item reveal"><summary>Who else uses this?</summary><p>One studio so far, the one the tools were built inside. We'd rather say that than imply otherwise. <a href="/customers/">Here's the story.</a></p></details>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

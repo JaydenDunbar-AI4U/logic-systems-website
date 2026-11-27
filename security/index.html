@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security &amp; data | Logic Systems</title>
+<meta name="description" content="What leaves your machine when a Logic Systems tool runs, where it goes, who can see it, and how long it is kept. Written for the principal or IT contact who has to approve the install.">
+
+<link rel="canonical" href="https://logicsystems.tech/security/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Security &amp; data | Logic Systems">
+<meta property="og:description" content="What leaves your machine when a Logic Systems tool runs, where it goes, who can see it, and how long it is kept. Written for the principal or IT contact who has to approve the install.">
+<meta property="og:url" content="https://logicsystems.tech/security/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Security &amp; data | Logic Systems">
+<meta name="twitter:description" content="What leaves your machine when a Logic Systems tool runs, where it goes, who can see it, and how long it is kept. Written for the principal or IT contact who has to approve the install.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+
+</head>
+<body class="page">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" class="active" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> Security &amp; data</p>
+  <h1 class="page-head__title reveal">What leaves<br>your machine.</h1>
+  <p class="page-head__lede reveal">This page is for whoever has to approve the install. It says what each tool sends, to whom, and what happens to it. No certifications are claimed here because none have been earned yet; what's below is the actual design.</p>
+</section>
+
+<section class="prose-page">
+  <h2 class="h-section reveal">The short version</h2>
+  <ul class="checks reveal">
+    <li><strong>Your drawings stay on your workstation.</strong> The AutoCAD tools run locally against the open drawing. No DWG is uploaded anywhere.</li>
+    <li><strong>Some tools send specific inputs to an AI model</strong> for a specific job: a sketch image to be read, a plan page to be analyzed, an address to be researched. Only what that job needs.</li>
+    <li><strong>The AI provider is Anthropic</strong>, through its commercial API, under terms that do not use your inputs to train its models. We don't operate our own model.</li>
+    <li><strong>Every tool checks in with our license server</strong> when it runs. That check carries your sign-in and a signature from a key held on that computer, not your project data.</li>
+    <li><strong>Outputs are yours.</strong> The agreement says so in writing, and we never use a client's name or drawings in marketing without written consent.</li>
+  </ul>
+
+  <h2 class="h-section reveal">What each tool transmits</h2>
+  <div class="table-wrap reveal">
+    <table class="data-table">
+      <thead><tr><th>Tool</th><th>Leaves the workstation</th><th>Goes to</th><th>Stays local</th></tr></thead>
+      <tbody>
+        <tr><td>Auto-Label</td><td>License check only</td><td>Logic Systems license server</td><td>The drawing, every label, the run log</td></tr>
+        <tr><td>DD to CD Plant Placer</td><td>The sketch image; license check</td><td>Anthropic API; license server</td><td>The DD drawing, the palette, all geometry</td></tr>
+        <tr><td>Site Discovery</td><td>The address and your notes; license check</td><td>Anthropic API with web search; license server</td><td>The outline files</td></tr>
+        <tr><td>Code Exhibit</td><td>The address, site numbers, and the site plan graphic; license check</td><td>Anthropic API with web search; license server</td><td>The exhibit files</td></tr>
+        <tr><td>Sketch to Schedule</td><td>The sketch image and optional palette sheet; license check</td><td>Anthropic API; license server</td><td>The plant list, every export</td></tr>
+        <tr><td>Plant Palette Imagery</td><td>Species names, for photo lookup; license check</td><td>Wikipedia, Wikimedia Commons, iNaturalist; license server</td><td>Your project, the sheets, your image library</td></tr>
+        <tr><td>Bloom Chart</td><td>Species names, when bloom data is researched; license check</td><td>Anthropic API; license server</td><td>The palette, the chart, your corrections</td></tr>
+        <tr><td>Seasonal Color Plans</td><td>Species names, when season data is researched; license check</td><td>Anthropic API; license server</td><td>The plan PDF, all renders</td></tr>
+        <tr><td>Sun &amp; Shade Check</td><td>Species names, when plant data is backfilled; license check</td><td>USDA PLANTS API, Anthropic API; license server</td><td>The plan PDF, the shade study, the report</td></tr>
+        <tr><td>Set Hyperlinks</td><td>License check only</td><td>License server</td><td>The PDF set, the linked set, the report</td></tr>
+        <tr><td>Relationship CRM</td><td>Names and firms being researched; Notion sync if you enable it</td><td>Anthropic API with web search; Notion API (optional); license server</td><td>The CRM database, Outlook imports</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose-note reveal">"License check" means your sign-in and a signature from a key held on that computer. Where a tool calls an AI model, the request travels through the license server on its way to Anthropic. The server records the time, the model, and the token counts for each license. It does not record the content.</p>
+
+  <h2 class="h-section reveal">The AI provider</h2>
+  <div class="prose reveal">
+    <p>Tools call Anthropic's Claude models through Anthropic's commercial API. Under those terms, inputs and outputs are not used to train Anthropic's models. Anthropic publishes its own retention policy for API data; as of this writing it describes deletion within a limited period after the request unless the data is flagged for a policy violation. Read it at <a href="https://privacy.claude.com/" target="_blank" rel="noopener">privacy.claude.com</a> rather than taking our paraphrase, and ask us if your office needs a zero-retention arrangement; that is a conversation we can have with the provider.</p>
+    <p>Web research tools (Site Discovery, Code Exhibit, the CRM) use the model's web search. Those searches carry the address or name you typed, the same way a search in a browser would.</p>
+  </div>
+
+  <h2 class="h-section reveal">Licensing and the always-online requirement</h2>
+  <div class="prose reveal">
+    <p>Each workstation is activated once with a license key, and each person signs in with their own account. The tools check in with the Logic Systems license server when they run, and the AI calls are made through that server rather than with a key stored on your machine. That is why an internet connection is required and why there is no offline mode. It is also what lets us revoke a seat the day a subscription ends and keep API credentials off client computers.</p>
+    <p>The license server is a Logic Systems service. Tokens are signed, seats are counted, and a revoked seat stops working at the next check.</p>
+  </div>
+
+  <h2 class="h-section reveal">On your workstation</h2>
+  <ul class="checks reveal">
+    <li>The desktop app binds to localhost only and is not reachable from the network.</li>
+    <li>Project files live in a data folder under the app's install, in plain formats you can open without us: PDF, JPG, SVG, XLSX, CSV, JSON, LISP.</li>
+    <li>Uninstalling removes the tools; your project folders stay where they are.</li>
+    <li>The AutoCAD plugin is a .NET bundle loaded from a trusted path; it does not modify AutoCAD's own files.</li>
+  </ul>
+
+  <h2 class="h-section reveal">What we would tell you if asked</h2>
+  <ul class="checks reveal">
+    <li><strong>No SOC 2, no ISO 27001.</strong> Logic Systems is one person, founded in 2026. A security review of the code was done in August 2026 and the findings were fixed before the current release, but that is self-assessment, not an audit.</li>
+    <li><strong>Incident notice is in the agreement.</strong> If a security incident affects your data, you are notified without undue delay.</li>
+    <li><strong>Subprocessors today:</strong> Anthropic (AI), GitHub (hosts this website), Cloudflare (DNS), Notion (only if you connect the CRM). We'll name any change on request.</li>
+    <li><strong>Portfolio use needs your written OK.</strong> We don't put your logo or your sheets on this site unless you say so.</li>
+  </ul>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Have a questionnaire?</h2>
+      <p class="band__text">Send it. We answer every line in writing, including the ones where the honest answer is "not yet".</p>
+      <p><a class="btn btn--primary" href="/contact/" data-magnet>Send it over</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

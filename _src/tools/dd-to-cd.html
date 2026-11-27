@@ -1,0 +1,85 @@
+<!-- Long-form sections for /tools/dd-to-cd/. The example block is rendered by build.py
+     from _src/examples/dd-to-cd.json. No AutoCAD captures yet: those are the studio's to make. -->
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">One command, <em>in the drawing you have open.</em></h2>
+  <p class="feature__lede reveal">The app never opens or drives AutoCAD. You open the DD drawing, you run the command, and it asks before it changes anything.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Install the ribbon once</h3>
+        <p>From the app, install the AutoCAD plugin on the workstation. After a restart, AutoCAD has a <strong>GJ Auto</strong> ribbon tab.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open the DD drawing</h3>
+        <p>Open the Design Development planting drawing in AutoCAD yourself, with its bed outlines drawn.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Run Convert DD to CD</h3>
+        <p>Press <strong>Convert DD→CD</strong> on the ribbon, or type DDTOCD. Pick the designer's colored sketch and the project's Land F/X palette file. It asks which polylines are the beds the sketch should fill, and it warns you if the palette does not look like this project's.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Read the summary, then correct</h3>
+        <p>When it finishes, a summary says what it drew, what it left alone, what it could not resolve, and how well the sketch lined up with the drawing. Then a drafter goes bed by bed. This is a first draft you correct.</p>
+        <p><a class="tour__more" href="#example">See a logged run <span aria-hidden="true">↓</span></a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> What it does to the drawing</p>
+  <h2 class="feature__title reveal">It fills the beds. <em>It leaves the rest.</em></h2>
+  <p class="feature__lede reveal">A tool that edits a drawing has to be exact about what it touches. These are the rules in the current release.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>How a bed gets its plant</h3>
+      <ol class="steps">
+        <li><strong>Trace the sketch.</strong> Each painted mass on the designer's sketch is traced, and its label is read.</li>
+        <li><strong>Lay the sketch over the drawing.</strong> The sketch is lined up with the drawing's bed outlines, and the fit is measured. A weak fit is reported as a warning. The run still finishes, so you can judge the result.</li>
+        <li><strong>Resolve the label on your palette.</strong> A label is matched to the project's own Land F/X palette. One the palette does not contain is placed as unresolved and listed, never mapped to a lookalike.</li>
+        <li><strong>Split along the designer's line.</strong> Where one bed holds two colors, the split follows the curve the sketch draws.</li>
+      </ol>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>What it will and will not touch</h3>
+      <ol class="steps">
+        <li><strong>A bed is filled to its own edge.</strong> The bed's border is reused vertex for vertex, arcs included, and only the cuts inside it are computed. Measured offline on 106 real bed outlines, the largest spill past an edge was 0.02 inch.</li>
+        <li><strong>Fills are Land F/X areas.</strong> Each one is drawn as the project's Land F/X plant area for that plant, on Land F/X's own layers, so quantities read once.</li>
+        <li><strong>Real Land F/X areas are left alone.</strong> An area a person placed is never deleted and never drawn over. Only this tool's own earlier fills and the concept placeholders are replaced.</li>
+        <li><strong>Only what the sketch covers.</strong> Beds outside the sketch's footprint are not converted.</li>
+        <li><strong>Lawn and trees are not touched.</strong></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="feature feature--example" id="example">
+  <p class="section-label reveal"><span class="arrow">→</span> A logged run</p>
+  <h2 class="feature__title reveal">What one run <em>wrote down.</em></h2>
+  <p class="feature__lede reveal">The tool saves a report of every run. This one is from August 1, 2026, on an earlier release than the current one, on a Garrison Jones drawing. It is here for the numbers a run records, including the 60 hatches it could not resolve. Screenshots of the drawing before and after are not on this page yet.</p>
+
+  {{example_ddcd}}
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Bring a sketch and its DD drawing.</h2>
+      <p class="band__text">On a 30-minute call we'll run it on a copy and go through the summary with you.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>

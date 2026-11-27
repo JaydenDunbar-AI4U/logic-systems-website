@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto-Label | Logic Systems</title>
+<meta name="description" content="Auto-Label places plant callouts on a finished CD planting sheet in one AutoCAD command: Land F/X-style leaders, column-stacked labels, no crossings, scaled per work area.">
+
+<link rel="canonical" href="https://logicsystems.tech/tools/auto-label/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logic Systems">
+<meta property="og:title" content="Auto-Label | Logic Systems">
+<meta property="og:description" content="Auto-Label places plant callouts on a finished CD planting sheet in one AutoCAD command: Land F/X-style leaders, column-stacked labels, no crossings, scaled per work area.">
+<meta property="og:url" content="https://logicsystems.tech/tools/auto-label/">
+<meta property="og:image" content="https://logicsystems.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auto-Label | Logic Systems">
+<meta name="twitter:description" content="Auto-Label places plant callouts on a finished CD planting sheet in one AutoCAD command: Land F/X-style leaders, column-stacked labels, no crossings, scaled per work area.">
+<meta name="twitter:image" content="https://logicsystems.tech/og-image.png">
+<meta name="theme-color" content="#0b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Auto-Label", "description": "Auto-Label places plant callouts on a finished CD planting sheet in one AutoCAD command: Land F/X-style leaders, column-stacked labels, no crossings, scaled per work area.", "applicationCategory": "DesignApplication", "operatingSystem": "Windows", "url": "https://logicsystems.tech/tools/auto-label/", "publisher": {"@type": "Organization", "name": "Logic Systems", "url": "https://logicsystems.tech"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://logicsystems.tech/tools/"}, {"@type": "ListItem", "position": 2, "name": "Auto-Label", "item": "https://logicsystems.tech/tools/auto-label/"}]}</script>
+
+</head>
+<body class="page page--tool">
+
+
+
+<!-- ===== custom cursor ===== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-label" id="cursorLabel" aria-hidden="true"></div>
+
+<!-- ===== scroll progress ===== -->
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ===== grain ===== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== header ===== -->
+<header class="site-header">
+  <a class="logo" href="/" data-magnet aria-label="Logic Systems home">
+    <span class="logo__main">logic</span>&nbsp;<span class="logo__sub">systems</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <ul>
+      <li><a href="/tools/" class="active" data-magnet>Tools</a></li>
+      <li><a href="/pricing/" data-magnet>Pricing</a></li>
+      <li><a href="/security/" data-magnet>Security</a></li>
+      <li><a href="/about/" data-magnet>About</a></li>
+      <li><a href="/faq/" data-magnet>FAQ</a></li>
+      <li data-nav-cta><a href="/book/" data-magnet>Book a call</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="page-head">
+  <p class="section-label reveal"><span class="arrow">→</span> 4 · Construction Documents · Inside AutoCAD <span class="page-head__cmd">LABELALL · LABELREMOVE</span></p>
+  <h1 class="page-head__title reveal">Auto-Label</h1>
+  <p class="page-head__tags reveal">Land F/X callouts · MLeaders · Work areas · Matchlines</p>
+  <p class="page-head__lede reveal">Open the finished CD, run one command, and every plant block and hatch gets its Land F/X-style leader callout. A second command takes them back out and leaves the office's own callouts alone.</p>
+  <nav class="page-head__jump reveal" aria-label="On this page"><a href="#how-it-works">How it works</a><a href="#method">The rules it labels by</a></nav>
+</section>
+
+<section class="tool-body">
+  <div class="tool-body__main">
+    <div class="prose reveal"><p>Auto-Label reads the plant blocks and planting hatches already in the drawing and places one callout per group: an MLeader with the count and plant code, styled to the office standard. Labels stack in tidy columns at a shared x, leaders are routed so none cross, and each work area's title scale sets the text height, so a 1"=10' area and a 1"=20' area on the same sheet both plot right.</p><p>Counts follow the office convention. Plants are counted. Seed and sod areas are labeled by square feet with the office's number format. Text heights, label spacing, and the plants-per-square-foot density table were measured from Garrison Jones' plotted sheets, not guessed.</p><p>Every label the tool places carries a hidden marker. <strong>Remove Labels</strong> deletes only those, so a drafter's own callouts survive. A label a drafter copies with COPY or MIRROR is recognized as theirs, not the tool's, and is never deleted.</p></div>
+
+    <div class="io reveal">
+      <div class="io__col">
+        <h2>What goes in</h2>
+        <ul><li>A CD planting sheet open in AutoCAD, with plant blocks and Land F/X plant-area hatches placed</li>
+<li>Optional L-WORK-AREA polylines with scale titles, so each area gets its own text height</li>
+<li>Matchlines on the sheet, including inside xrefs, which the tool keeps leaders clear of</li></ul>
+      </div>
+      <div class="io__col">
+        <h2>What comes out</h2>
+        <ul><li>One native MLeader per plant group, on the office's label layer, in the office's style</li>
+<li>A progress window during the run and a summary dialog at the end</li>
+<li>A run log the office can keep (counts placed, skipped, removed)</li></ul>
+      </div>
+    </div>
+
+    
+
+    <h2 class="h-section reveal">Where it stops</h2>
+    <p class="prose-note reveal">Every tool ships with known limits. Here are this one's, as of the current release.</p>
+    <ul class="limits reveal"><li>Runs on CDs, not DD drawings: it needs real plant blocks and hatches to count.</li>
+<li>A label you EXPLODE loses its marker and becomes permanently indistinguishable from an office label.</li>
+<li>Some work-area layouts still produce a handful of acute leader angles that a drafter will want to nudge.</li>
+<li>Large xref-heavy sheets scan under a time budget; if it runs out, you get partial results and a loud warning, never a frozen AutoCAD.</li></ul>
+
+    <h2 class="h-section reveal">What it needs</h2>
+    <ul class="limits reveal"><li>AutoCAD (Windows) with Land F/X, on each workstation</li>
+<li>The Logic Systems plugin, installed by a one-file installer; adds the GJ Auto ribbon tab</li>
+<li>A license seat; the plugin checks in with the license server when it runs</li></ul>
+  </div>
+
+  <aside class="tool-body__side">
+    <h2 class="h-section reveal">See it run</h2>
+    <figure class="media-slot media-slot--pending reveal" data-video="" data-youtube="">
+  <div class="media-slot__frame" role="button" tabindex="0" aria-label="Film not available yet">
+    <span class="media-slot__play" aria-hidden="true"></span>
+    <span class="media-slot__hint">Not filmed yet</span>
+  </div>
+  <figcaption>This one runs inside AutoCAD, so the film is a desktop recording. Coming soon.</figcaption>
+</figure>
+    <div class="side-cta reveal">
+      <p>Want this on your own drawings?</p>
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="btn btn--ghost" href="/pricing/">How it's priced</a>
+    </div>
+  </aside>
+</section>
+
+<section class="feature" id="how-it-works">
+  <p class="section-label reveal"><span class="arrow">→</span> How it works</p>
+  <h2 class="feature__title reveal">Two commands, <em>on the sheet you have open.</em></h2>
+  <p class="feature__lede reveal">The app never opens or drives AutoCAD. You open the planting sheet, you press the button, and you can watch it work.</p>
+
+  <ol class="tour">
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">01</span>
+        <h3>Install the ribbon once</h3>
+        <p>From the app, install the AutoCAD plugin on the workstation. After a restart, AutoCAD has a <strong>GJ Auto</strong> ribbon tab.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">02</span>
+        <h3>Open the planting sheet</h3>
+        <p>Open the finished CD planting plan in AutoCAD yourself, with its plant blocks and Land F/X plant areas placed.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">03</span>
+        <h3>Press Label All</h3>
+        <p>Press <strong>Label All</strong> on the ribbon, or type LABELALL. If the drawing has no scale set, it asks you which scale to label at. A progress window advances label by label, and each stage is echoed on the AutoCAD command line.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">04</span>
+        <h3>Review, and move what you like</h3>
+        <p>The labels are ordinary AutoCAD leaders. Move or edit any of them. Run Label All again and it clears its own earlier labels first, so you never get doubles.</p>
+      </div>
+    </li>
+    <li class="tour__step">
+      <div class="tour__text reveal">
+        <span class="tour__num">05</span>
+        <h3>Take them back out</h3>
+        <p><strong>Remove Labels</strong>, or LABELREMOVE, deletes only the labels this tool placed. The office's own callouts stay.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" id="method">
+  <p class="section-label reveal"><span class="arrow">→</span> The rules it labels by</p>
+  <h2 class="feature__title reveal">Labeled the way <em>the office labels.</em></h2>
+  <p class="feature__lede reveal">The rules below were measured from Garrison Jones' own plotted sheets and tuned on its live CD sets. On your drawings they would be measured from yours. <a href="/customers/">How the tools get built</a>.</p>
+
+  <div class="method">
+    <div class="method__col reveal">
+      <h3>What goes on a label</h3>
+      <dl class="source-rows">
+        <div><dt>Plants</dt><dd>Counted, and labeled with the count and the plant code.</dd></div>
+        <div><dt>Seed and sod</dt><dd>Labeled by square feet, in the office's number format.</dd></div>
+        <div><dt>Text size</dt><dd>Set by the drawing's own scale. It is read from AutoCAD and never guessed. If none is set, you are asked.</dd></div>
+        <div><dt>Work areas</dt><dd>Each work area on the sheet is found on its own, and labels inside it are sized to that area's scale.</dd></div>
+        <div><dt>A marker</dt><dd>Every label it places carries a hidden marker, which is how Remove Labels knows which ones are its own.</dd></div>
+      </dl>
+    </div>
+
+    <div class="method__col reveal">
+      <h3>Where a label goes</h3>
+      <ol class="steps">
+        <li><strong>One callout for each group.</strong> Plants of one kind that sit together share a callout.</li>
+        <li><strong>Leaders never cross.</strong> That is a hard rule in the layout, not a cleanup pass afterwards.</li>
+        <li><strong>Labels stack in columns.</strong> They share an x position with even spacing, the way a drafter lines them up.</li>
+        <li><strong>Matchlines are kept clear.</strong> Including matchlines that live inside an xref.</li>
+        <li><strong>It writes down what it did.</strong> Every run saves a log of what was placed, skipped, and removed.</li>
+      </ol>
+      <p class="prose-note">Before-and-after pictures of a labeled sheet are not on this page yet. The numbers at the bottom of the page come from the tool's own run logs.</p>
+    </div>
+  </div>
+
+  <div class="band band--inset reveal">
+    <div class="band__inner">
+      <h2 class="band__title">Send a sheet you'd like labeled.</h2>
+      <p class="band__text">Or bring it to a 30-minute call and watch the labels go on.</p>
+      <p><a class="btn btn--primary" href="/book/" data-magnet>Book a call</a> <a class="btn btn--ghost" href="/pricing/">How it's priced</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats stats--tool">
+  <div class="stat reveal"><span class="stat__num">260</span><span class="stat__label">callouts placed by one LABELALL run on a live Garrison Jones CD sheet</span></div><div class="stat reveal"><span class="stat__num">0</span><span class="stat__label">crossed leaders in that run; crossings are a hard constraint in the router, not a cleanup pass</span></div><div class="stat reveal"><span class="stat__num">181</span><span class="stat__label">tool labels removed by one LABELREMOVE run on another live sheet, with zero office labels touched</span></div>
+  <p class="stats__note reveal">From the tool's own run logs. Ask and we'll walk you through the drawing.</p>
+</section>
+
+<section class="related">
+  <p class="section-label reveal"><span class="arrow">→</span> Pairs with</p>
+  <ul class="related__list reveal"><li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a><span>Reads the colored planting sketch and re-hatches every bed in the open DD drawing. A first draft you correct.</span></li><li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a><span>Upload the finished planting plan and get a per-plant report of what will thrive and what will sulk.</span></li><li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a><span>Upload the final vector CD set and get it back with every cross-reference clickable.</span></li></ul>
+  <nav class="pager reveal" aria-label="Other tools"><a class="pager__prev" href="/tools/sketch-to-schedule/">← Sketch to Schedule</a><a class="pager__next" href="/tools/dd-to-cd/">DD to CD Plant Placer →</a><a class="pager__all" href="/tools/">All tools</a></nav>
+</section>
+
+</main>
+
+<!-- ===== shared footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta">
+    <p class="section-label reveal"><span class="arrow">→</span> Contact</p>
+    <h2 class="contact__title reveal">Let's grow<br><em>something.</em></h2>
+    <div class="site-footer__actions reveal">
+      <a class="btn btn--primary" href="/book/" data-magnet>Book a call</a>
+      <a class="contact__email" href="mailto:hello@logicsystems.tech" data-magnet>hello@logicsystems.tech</a>
+    </div>
+    <p class="contact__note reveal">Send a sheet you'd like labeled, or an address you'd like researched. We'll run it and send the result back.</p>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col">
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="/tools/site-discovery/">Site Discovery</a></li>
+<li><a href="/tools/code-exhibit/">Code Exhibit</a></li>
+<li><a href="/tools/plant-imagery/">Plant Palette Imagery</a></li>
+<li><a href="/tools/bloom-chart/">Bloom Chart</a></li>
+<li><a href="/tools/seasonal-plans/">Seasonal Color Plans</a></li>
+<li><a href="/tools/sketch-to-schedule/">Sketch to Schedule</a></li>
+<li><a href="/tools/auto-label/">Auto-Label</a></li>
+<li><a href="/tools/dd-to-cd/">DD to CD Plant Placer</a></li>
+<li><a href="/tools/sun-shade/">Sun &amp; Shade Check</a></li>
+<li><a href="/tools/set-hyperlinks/">Set Hyperlinks</a></li>
+<li><a href="/tools/crm/">Relationship CRM</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="/app/">The app</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/customers/">Built inside Garrison Jones</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Trust</h3>
+      <ul>
+        <li><a href="/security/">Security &amp; data</a></li>
+        <li><a href="/legal/privacy/">Privacy policy</a></li>
+        <li><a href="/legal/terms/">Website terms</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__col">
+      <h3>Reach</h3>
+      <ul>
+        <li><a href="mailto:hello@logicsystems.tech">hello@logicsystems.tech</a></li>
+        <li><a href="/book/">Book a 30-minute call</a></li>
+        <li>Dallas, Texas · Central Time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact__meta reveal">
+    <span>Logic Systems</span>
+    <span>Dallas, Texas</span>
+    <span>© <span id="year">2026</span></span>
+  </div>
+  <canvas id="grassFooter" class="grass grass--footer" aria-hidden="true"></canvas>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
