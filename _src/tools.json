@@ -488,14 +488,23 @@
     "jump": [["How it works", "#how-it-works"], ["How it handles people's information", "#method"]],
     "limits": [
       "Research is limited to the public web and is cited; it will not scrape LinkedIn or any logged-in source.",
-      "This tool handles real people's information. We don't film it, and we'll talk through its data handling before you turn it on."
+      "This tool handles real people's information, so the film on this page shows it empty. We'll talk through its data handling before you turn it on."
     ],
     "requires": [
       "The Logic Systems desktop app on Windows and a license seat",
       "An internet connection; a Notion integration token if you want the sync"
     ],
     "film": null,
-    "film_pending": "Not filmed. The CRM holds real people's data, and a demo would show it.",
+    "film": {
+      "file": "crm.mp4",
+      "length": "32 s",
+      "caption": "A tour of an empty CRM: its four tabs and the ways to bring contacts in.",
+      "facts": [
+        "Recorded in the installed app with no people in it",
+        "Nobody is added and no research is run, so no person's details appear",
+        "Shown uncut"
+      ]
+    },
     "facts": [
       {"num": "688", "label": "people matched and 1 created when the same 80 MB Outlook export was imported a second time: the dedupe holds"}
     ],
